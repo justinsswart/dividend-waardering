@@ -4,28 +4,28 @@
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "AD.AS": {
   "url": "https://www.aholddelhaize.com/investors/share-information/dividend/",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "AKZA.AS": {
   "url": "https://www.akzonobel.com/en/investors/dividend",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "AMG.AS": {
   "url": "https://amg-nv.com/investors/",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "APAM.AS": {
   "url": "https://www.aperam.com/investors/equity-investors/dividend/",
@@ -49,73 +49,28 @@
     "payout": null
    }
   ],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "ASML.AS": {
   "url": "https://www.asml.com/en/investors/why-invest-in-asml/capital-return-and-financing",
   "fout": "HTTP Error 403: Forbidden",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "INGA.AS": {
   "url": "https://ing.com/investors/share-information/dividend-and-distribution-policy",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "KPN.AS": {
   "url": "https://ir.kpn.com/shareholder-center/dividends/default.aspx",
-  "fout": null,
-  "voorstel": {
-   "divs": {
-    "2026": 0.2,
-    "2027": 0.25
-   },
-   "g_na": null
-  },
-  "bewijs": [
-   {
-    "zin": "For 2026, KPN intends to pay a regular dividend of € 0.20 per share (+10% y-on-y) and execute a € 250m share buyback.",
-    "jaren": [
-     2026
-    ],
-    "bedragen": [
-     0.2
-    ],
-    "groei_pct": [
-     0.1
-    ],
-    "payout": null
-   },
-   {
-    "zin": "For 2027, dividend per share is expected to further grow by approximately 25% y-on-y to € 0.25.",
-    "jaren": [
-     2027
-    ],
-    "bedragen": [
-     0.25
-    ],
-    "groei_pct": [
-     0.25
-    ],
-    "payout": null
-   },
-   {
-    "zin": "This implies that for the years 2025-2027, Dividend Per Share is now expected to grow at a CAGR of ~14% vs.",
-    "jaren": [
-     2025,
-     2027
-    ],
-    "bedragen": [],
-    "groei_pct": [
-     0.14
-    ],
-    "payout": null
-   }
-  ],
-  "gecheckt": "2026-11-28"
+  "fout": "HTTP Error 403: Forbidden",
+  "voorstel": null,
+  "bewijs": [],
+  "gecheckt": "2026-12-01"
  },
  "LIGHT.AS": {
   "url": "https://www.signify.com/global/our-company/investors/shareholder-info/dividend-info",
@@ -135,34 +90,34 @@
     "payout": null
    }
   ],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "MT.AS": {
   "url": "https://corporate.arcelormittal.com/investors/equity-investors/dividends",
   "fout": "HTTP Error 403: Forbidden",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "PHIA.AS": {
   "url": "https://www.philips.com/a-w/about/investor/financial-information/dividend.html",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "RAND.AS": {
   "url": "https://www.randstad.com/investor-relations/share-information/dividend/",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  },
  "SHELL.AS": {
   "url": "https://www.shell.com/investors/dividends.html",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-11-28"
+  "gecheckt": "2026-12-01"
  }
 }

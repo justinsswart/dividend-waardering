@@ -1,16 +1,30 @@
 {
- "gescand": "2026-11-28T00:42:04+00:00",
+ "gescand": "2026-12-01T07:55:24+00:00",
  "signalen": {
+  "ASM.AS": {
+   "naam": "ASM International NV",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "JPMorgan ziet koopkansen na chipcrash: ASML en ASMI favoriet - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT29xajJRVXBwTUw1MWJGMWJjTUhyX3MxWHlRMnh1aGtJMF9CZWZhdlgtZEdKS0p2UXVGQ284WkNwU2tCbVZzMmJaMVZoOHdEdDdDU2F1NDZ6anpsZ1VRS3BObmFqQ3JaLTVhZHJFbG16Nzliam81SkhTb1hFVEw3c3VFM0pCMFJSWDBWQkdyRVpXa2ljNjJ0MEt3SnVNQ1hvQmlj?oc=5",
+     "datum": "Mon, 30 Nov 2026 09:28:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Kunnen een hoger dividend en institutionele herschikkingen het aandeel BlackRock ondersteunen? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmRrcEZUdXplNUE3U1BrTkhTeHcwRnRBbXBSOXdsVzFodl96Y05wNzhzZFVKeVVQM2tRNjIwN0pMbTZYUHlDT2RqbVdUbmRDbkhUZFRoTjJxeWlmMV9jeWQwQnBQY25JamZzOVdLRlJWZExTMU13RGFMdnJSYkJtNjl6cHdveWQtYTBOWC1HMFhFY2dhWWd0bmlOYXc?oc=5",
-     "datum": "Mon, 23 Nov 2026 19:55:44 GMT",
-     "bron": "Traders Union",
+     "titel": "JPMorgan ziet koopkansen na chipcrash: ASML en ASMI favoriet - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT29xajJRVXBwTUw1MWJGMWJjTUhyX3MxWHlRMnh1aGtJMF9CZWZhdlgtZEdKS0p2UXVGQ284WkNwU2tCbVZzMmJaMVZoOHdEdDdDU2F1NDZ6anpsZ1VRS3BObmFqQ3JaLTVhZHJFbG16Nzliam81SkhTb1hFVEw3c3VFM0pCMFJSWDBWQkdyRVpXa2ljNjJ0MEt3SnVNQ1hvQmlj?oc=5",
+     "datum": "Mon, 30 Nov 2026 09:28:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
@@ -57,18 +71,25 @@
     }
    ]
   },
-  "INGA.AS": {
-   "naam": "ING Groep N.V.",
-   "score": 6,
-   "niveau": "midden",
+  "HAL.AS": {
+   "naam": "HAL Trust",
+   "score": 3,
+   "niveau": "laag",
    "items": [
     {
-     "titel": "Kunnen een hoger dividend en institutionele herschikkingen het aandeel BlackRock ondersteunen? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmRrcEZUdXplNUE3U1BrTkhTeHcwRnRBbXBSOXdsVzFodl96Y05wNzhzZFVKeVVQM2tRNjIwN0pMbTZYUHlDT2RqbVdUbmRDbkhUZFRoTjJxeWlmMV9jeWQwQnBQY25JamZzOVdLRlJWZExTMU13RGFMdnJSYkJtNjl6cHdveWQtYTBOWC1HMFhFY2dhWWd0bmlOYXc?oc=5",
-     "datum": "Mon, 23 Nov 2026 19:55:44 GMT",
-     "bron": "Traders Union",
+     "titel": "Koers HAL Trust | Advies, nieuws, dividend en koersdoelen - IEX.nl",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuYmtpR3NiRjhLV3BxM3pzNE1PaUtCNlFhMU1PVEJOY0REdS1HLWtRdzhNN05YeFlPbUlNYUtQbjNmLTduUll1MXZzdHV6YjM0VkNRSkxSRy1UZVdGbjh3S2VZZw?oc=5",
+     "datum": "Thu, 26 Nov 2026 18:22:00 GMT",
+     "bron": "IEX.nl",
      "gewicht": 3
-    },
+    }
+   ]
+  },
+  "INGA.AS": {
+   "naam": "ING Groep N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
     {
      "titel": "Costco-aandeelkoers daalt licht terwijl beleggers de gevolgen van het speciale dividend voor het sentiment rond kapitaalteruggave afwegen - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3pzNWZKTk1ibUlxTTd3dTdDZWlWTjlBWUExWks4M09kV19ZVkJxRWRNVGhOOHZsRnA1cHp2RUUwZFM5XzFMdzZ4V1hOdDRkMk1BeTVaU2RMLS02VS1EeDBDa1M3N3EzdTd6NnBhRHc1NUU0UHhrbmFZRmphTXBKWDlfdkZUbm1rbUFGb19Lbw?oc=5",
@@ -94,16 +115,9 @@
   },
   "PHIA.AS": {
    "naam": "Koninklijke Philips N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
-    {
-     "titel": "Kunnen een hoger dividend en institutionele herschikkingen het aandeel BlackRock ondersteunen? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmRrcEZUdXplNUE3U1BrTkhTeHcwRnRBbXBSOXdsVzFodl96Y05wNzhzZFVKeVVQM2tRNjIwN0pMbTZYUHlDT2RqbVdUbmRDbkhUZFRoTjJxeWlmMV9jeWQwQnBQY25JamZzOVdLRlJWZExTMU13RGFMdnJSYkJtNjl6cHdveWQtYTBOWC1HMFhFY2dhWWd0bmlOYXc?oc=5",
-     "datum": "Mon, 23 Nov 2026 19:55:44 GMT",
-     "bron": "Traders Union",
-     "gewicht": 3
-    },
     {
      "titel": "Costco-aandeelkoers daalt licht terwijl beleggers de gevolgen van het speciale dividend voor het sentiment rond kapitaalteruggave afwegen - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3pzNWZKTk1ibUlxTTd3dTdDZWlWTjlBWUExWks4M09kV19ZVkJxRWRNVGhOOHZsRnA1cHp2RUUwZFM5XzFMdzZ4V1hOdDRkMk1BeTVaU2RMLS02VS1EeDBDa1M3N3EzdTd6NnBhRHc1NUU0UHhrbmFZRmphTXBKWDlfdkZUbm1rbUFGb19Lbw?oc=5",
@@ -115,49 +129,14 @@
   },
   "PRX.AS": {
    "naam": "Prosus N.V.",
-   "score": 6,
-   "niveau": "midden",
-   "items": [
-    {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
-     "gewicht": 3
-    },
-    {
-     "titel": "Degroof Petercam verlaagt koersdoel Prosus stevig - Beleggen.nl",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenM3WXFjTGNHcDBIcFV5R1EzOVNVUDlMa25mSk5CUHdDOUUxNDFrZmIwQmpLSDNTMmI0Q2J4RW81bi1fdjRiZnhreUJ6N1BpSVFnMGhNXzdTenZFLWlNZXVrYUtuRTd4aS1weEQ2ZHhna1RqUTBLa2JRTUFVS0tPZ1UyVTVkUWNvUFhodlVBeEd4RnlkdkI4?oc=5",
-     "datum": "Wed, 25 Nov 2026 09:20:47 GMT",
-     "bron": "Beleggen.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "SHELL.AS": {
-   "naam": "Shell plc",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
-     "gewicht": 3
-    }
-   ]
-  },
-  "UNA.AS": {
-   "naam": "Unilever PLC",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
+     "titel": "Degroof Petercam verlaagt koersdoel Prosus stevig - Beursgorilla.nl",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGNYUUJwMXlNMk1PcGNZTXRIV1RDZU90cG81eWc2NE95UDVfR3gxOHQxNlNXdXpkVUl0OWdHdHo2cWtxVHR6aXo5Q185aVlsc3QwTEw2MUpwRHU3V20za1pmNmJoQTB4Y2J3Rm80MVRHelgzaUkyRGFOR2U3U01LQjZDcFRCVS1uUFk4ZEZfT2YtYmprNTRDSVJfd1c?oc=5",
+     "datum": "Wed, 25 Nov 2026 09:19:34 GMT",
+     "bron": "Beursgorilla.nl",
      "gewicht": 3
     }
    ]
