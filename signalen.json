@@ -1,20 +1,6 @@
 {
- "gescand": "2026-12-01T07:55:24+00:00",
+ "gescand": "2026-12-02T14:37:53+00:00",
  "signalen": {
-  "ASM.AS": {
-   "naam": "ASM International NV",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "JPMorgan ziet koopkansen na chipcrash: ASML en ASMI favoriet - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT29xajJRVXBwTUw1MWJGMWJjTUhyX3MxWHlRMnh1aGtJMF9CZWZhdlgtZEdKS0p2UXVGQ284WkNwU2tCbVZzMmJaMVZoOHdEdDdDU2F1NDZ6anpsZ1VRS3BObmFqQ3JaLTVhZHJFbG16Nzliam81SkhTb1hFVEw3c3VFM0pCMFJSWDBWQkdyRVpXa2ljNjJ0MEt3SnVNQ1hvQmlj?oc=5",
-     "datum": "Mon, 30 Nov 2026 09:28:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
    "score": 3,
@@ -24,20 +10,6 @@
      "titel": "JPMorgan ziet koopkansen na chipcrash: ASML en ASMI favoriet - DividendNieuws.be",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT29xajJRVXBwTUw1MWJGMWJjTUhyX3MxWHlRMnh1aGtJMF9CZWZhdlgtZEdKS0p2UXVGQ284WkNwU2tCbVZzMmJaMVZoOHdEdDdDU2F1NDZ6anpsZ1VRS3BObmFqQ3JaLTVhZHJFbG16Nzliam81SkhTb1hFVEw3c3VFM0pCMFJSWDBWQkdyRVpXa2ljNjJ0MEt3SnVNQ1hvQmlj?oc=5",
      "datum": "Mon, 30 Nov 2026 09:28:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "ASRNL.AS": {
-   "naam": "ASR Nederland N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Waarom Ageas wél favoriet is en Munich Re niet voor 2027 - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVExIcHB6OGRrUnBubWN1Y2tqMkRTVHBmZHpwaU9oR1RqdUZ4dHpyV2lKaFF0Zmw2WEJGSGxsR1N0UFRjajJ5eEF6d3FqYjdaMkczaVJ3TEdVM0swX0syZ3hnRDVDb3lOb3RSRGxPQlVrdnBTYlFqNFktMVVpVDJyS3REVlZOSENSTm5oYlpzVjg0c2FhZWxhYg?oc=5",
-     "datum": "Fri, 27 Nov 2026 15:19:00 GMT",
      "bron": "DividendNieuws.be",
      "gewicht": 3
     }
@@ -57,20 +29,6 @@
     }
    ]
   },
-  "CMCOM.AS": {
-   "naam": "CM.com N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "ForFarmers ziet ruimte voor €200 miljoen aan overnames | CEO Talk - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWxnSjVMdl9HUV91Z1h0ZlV2dXZZRi1ua1RUSGZjdjI3LXZnN201c1pNcFNQZ2ZZSjhFdGpNeWZXNVFNVzd0bEZnQmRWZWtaTHh6QlNSSHE2VE1YY0t0V2xvWjBMdTIxLWZHUGN0ei1SWlczcld2UnBaRlROTWlyZDg3UXlqODRBT1NFUGZ6X2hTWGdoclA5TWJfbzNNR19JYXVnTA?oc=5",
-     "datum": "Thu, 26 Nov 2026 09:04:26 GMT",
-     "bron": "De AandeelHouder",
-     "gewicht": 3
-    }
-   ]
-  },
   "HAL.AS": {
    "naam": "HAL Trust",
    "score": 3,
@@ -85,72 +43,58 @@
     }
    ]
   },
-  "INGA.AS": {
-   "naam": "ING Groep N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Costco-aandeelkoers daalt licht terwijl beleggers de gevolgen van het speciale dividend voor het sentiment rond kapitaalteruggave afwegen - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3pzNWZKTk1ibUlxTTd3dTdDZWlWTjlBWUExWks4M09kV19ZVkJxRWRNVGhOOHZsRnA1cHp2RUUwZFM5XzFMdzZ4V1hOdDRkMk1BeTVaU2RMLS02VS1EeDBDa1M3N3EzdTd6NnBhRHc1NUU0UHhrbmFZRmphTXBKWDlfdkZUbm1rbUFGb19Lbw?oc=5",
-     "datum": "Tue, 24 Nov 2026 21:27:42 GMT",
-     "bron": "Traders Union",
-     "gewicht": 3
-    }
-   ]
-  },
-  "NN.AS": {
-   "naam": "NN Group N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Waarom Ageas wél favoriet is en Munich Re niet voor 2027 - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVExIcHB6OGRrUnBubWN1Y2tqMkRTVHBmZHpwaU9oR1RqdUZ4dHpyV2lKaFF0Zmw2WEJGSGxsR1N0UFRjajJ5eEF6d3FqYjdaMkczaVJ3TEdVM0swX0syZ3hnRDVDb3lOb3RSRGxPQlVrdnBTYlFqNFktMVVpVDJyS3REVlZOSENSTm5oYlpzVjg0c2FhZWxhYg?oc=5",
-     "datum": "Fri, 27 Nov 2026 15:19:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "PHIA.AS": {
-   "naam": "Koninklijke Philips N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Costco-aandeelkoers daalt licht terwijl beleggers de gevolgen van het speciale dividend voor het sentiment rond kapitaalteruggave afwegen - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3pzNWZKTk1ibUlxTTd3dTdDZWlWTjlBWUExWks4M09kV19ZVkJxRWRNVGhOOHZsRnA1cHp2RUUwZFM5XzFMdzZ4V1hOdDRkMk1BeTVaU2RMLS02VS1EeDBDa1M3N3EzdTd6NnBhRHc1NUU0UHhrbmFZRmphTXBKWDlfdkZUbm1rbUFGb19Lbw?oc=5",
-     "datum": "Tue, 24 Nov 2026 21:27:42 GMT",
-     "bron": "Traders Union",
-     "gewicht": 3
-    }
-   ]
-  },
   "PRX.AS": {
    "naam": "Prosus N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 9,
+   "niveau": "hoog",
    "items": [
     {
-     "titel": "Degroof Petercam verlaagt koersdoel Prosus stevig - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGNYUUJwMXlNMk1PcGNZTXRIV1RDZU90cG81eWc2NE95UDVfR3gxOHQxNlNXdXpkVUl0OWdHdHo2cWtxVHR6aXo5Q185aVlsc3QwTEw2MUpwRHU3V20za1pmNmJoQTB4Y2J3Rm80MVRHelgzaUkyRGFOR2U3U01LQjZDcFRCVS1uUFk4ZEZfT2YtYmprNTRDSVJfd1c?oc=5",
-     "datum": "Wed, 25 Nov 2026 09:19:34 GMT",
-     "bron": "Beursgorilla.nl",
+     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
+     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
+     "bron": "Morningstar",
+     "gewicht": 3
+    },
+    {
+     "titel": "Wat heeft Prosus bereikt met de overname van Thuisbezorgd? - beleggersvereniging VEB",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdW9HRkI0NmE1U1E1UXo4UnFHN0RxRkY0bGgxT3NROW9RMGI4Z2FYbVdHMWlmMFI3bktndWJHWGR3X0k3N1g2amF3d29Md2N3SlVwVFN1SVlpeGdYa0JFS0oxYUdqdkVyM1U3WkVHMWdpd2E5ZDRSU2N1YklPc2NRZE9oMndhR3NQYkdaZlp4X2MyZ2pqbHc?oc=5",
+     "datum": "Thu, 26 Nov 2026 21:50:12 GMT",
+     "bron": "beleggersvereniging VEB",
+     "gewicht": 3
+    },
+    {
+     "titel": "Beursblik: Degroof Petercam verlaagt koersdoelen D'Ieteren en Prosus - Beleggen.nl",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGVPbXpDejE1ZkR4VDdxVUlIM2k1Z0JXOWtMM2d5aTlvMlFHbDhzdi1kU295cXUxMTM4NVBhOUhVaEp1aVhSVEw4b3RwTFJxaDhDMV9yUF9GZ18taGFqTXk0VWVGamlvRkpaem1NTXpzMjJfUEJ3RXBzNmFxaFVsaWdMa3lBbjZEY0tVUGdlZFZpN3FfTDRvMWREMTJHVk1jS3RDY29qQ0FtQUdMamc?oc=5",
+     "datum": "Wed, 02 Dec 2026 09:04:27 GMT",
+     "bron": "Beleggen.nl",
      "gewicht": 3
     }
    ]
   },
-  "WHA.AS": {
-   "naam": "Wereldhave N.V.",
+  "SHELL.AS": {
+   "naam": "Shell plc",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Hoogste dividenden België (5% of meer) - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CMFdBSlJ3V0RjREQ5bVZ0V19aTEtZdEFKMVYweFg5VzF0RGZJbFVkWERBYnJINzdjRk1kYTJfZGdvcWptMEtuT252emNnMFR1VFU2YWZJY1RSVWh2RWFJ?oc=5",
-     "datum": "Wed, 25 Nov 2026 08:00:00 GMT",
-     "bron": "DividendNieuws.be",
+     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
+     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
+     "bron": "Morningstar",
+     "gewicht": 3
+    }
+   ]
+  },
+  "UNA.AS": {
+   "naam": "Unilever PLC",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
+     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
+     "bron": "Morningstar",
      "gewicht": 3
     }
    ]
