@@ -1,100 +1,107 @@
 {
- "gescand": "2026-12-02T14:37:53+00:00",
+ "gescand": "2026-12-03T19:04:51+00:00",
  "signalen": {
-  "ASML.AS": {
-   "naam": "ASML Holding N.V.",
+  "AVTX.AS": {
+   "naam": "Avantium N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "JPMorgan ziet koopkansen na chipcrash: ASML en ASMI favoriet - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT29xajJRVXBwTUw1MWJGMWJjTUhyX3MxWHlRMnh1aGtJMF9CZWZhdlgtZEdKS0p2UXVGQ284WkNwU2tCbVZzMmJaMVZoOHdEdDdDU2F1NDZ6anpsZ1VRS3BObmFqQ3JaLTVhZHJFbG16Nzliam81SkhTb1hFVEw3c3VFM0pCMFJSWDBWQkdyRVpXa2ljNjJ0MEt3SnVNQ1hvQmlj?oc=5",
-     "datum": "Mon, 30 Nov 2026 09:28:00 GMT",
-     "bron": "DividendNieuws.be",
+     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
+     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
+     "bron": "Beursgenoten",
      "gewicht": 3
     }
    ]
   },
-  "BESI.AS": {
-   "naam": "BE Semiconductor Industries N.V.",
+  "BFIT.AS": {
+   "naam": "Basic-Fit N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Melexis: hoog dividend, maar hoe houdbaar is het na de koersval? - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTJvU1Z5cTFVaUl1RFBaT0ptWS1kVGI4R0UzTjJHUEsxZ1M2MTVxSVVlOUtER215Y1ZXTlpVZmdRUndTWFdOX1lCTDJxQ0lJN2lvcHdmYWc4bmlzYUxQaDJnTy13SXBtVEZsVlk0MUxFZWJ5MFdSSVZna0UxSlU1STlJWUlOM0czOE0waFo4SEJVQQ?oc=5",
-     "datum": "Thu, 26 Nov 2026 10:00:00 GMT",
-     "bron": "DividendNieuws.be",
+     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
+     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
+     "bron": "Beursgenoten",
      "gewicht": 3
     }
    ]
   },
-  "HAL.AS": {
-   "naam": "HAL Trust",
+  "ECMPA.AS": {
+   "naam": "Eurocommercial Properties N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Koers HAL Trust | Advies, nieuws, dividend en koersdoelen - IEX.nl",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuYmtpR3NiRjhLV3BxM3pzNE1PaUtCNlFhMU1PVEJOY0REdS1HLWtRdzhNN05YeFlPbUlNYUtQbjNmLTduUll1MXZzdHV6YjM0VkNRSkxSRy1UZVdGbjh3S2VZZw?oc=5",
-     "datum": "Thu, 26 Nov 2026 18:22:00 GMT",
-     "bron": "IEX.nl",
+     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
+     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
+     "bron": "Beursgenoten",
+     "gewicht": 3
+    }
+   ]
+  },
+  "PNL.AS": {
+   "naam": "PostNL N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "ASR keerde 4,1 miljard dividend uit - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
+     "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
+     "bron": "De AandeelHouder",
      "gewicht": 3
     }
    ]
   },
   "PRX.AS": {
    "naam": "Prosus N.V.",
-   "score": 9,
-   "niveau": "hoog",
-   "items": [
-    {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
-     "gewicht": 3
-    },
-    {
-     "titel": "Wat heeft Prosus bereikt met de overname van Thuisbezorgd? - beleggersvereniging VEB",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdW9HRkI0NmE1U1E1UXo4UnFHN0RxRkY0bGgxT3NROW9RMGI4Z2FYbVdHMWlmMFI3bktndWJHWGR3X0k3N1g2amF3d29Md2N3SlVwVFN1SVlpeGdYa0JFS0oxYUdqdkVyM1U3WkVHMWdpd2E5ZDRSU2N1YklPc2NRZE9oMndhR3NQYkdaZlp4X2MyZ2pqbHc?oc=5",
-     "datum": "Thu, 26 Nov 2026 21:50:12 GMT",
-     "bron": "beleggersvereniging VEB",
-     "gewicht": 3
-    },
-    {
-     "titel": "Beursblik: Degroof Petercam verlaagt koersdoelen D'Ieteren en Prosus - Beleggen.nl",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGVPbXpDejE1ZkR4VDdxVUlIM2k1Z0JXOWtMM2d5aTlvMlFHbDhzdi1kU295cXUxMTM4NVBhOUhVaEp1aVhSVEw4b3RwTFJxaDhDMV9yUF9GZ18taGFqTXk0VWVGamlvRkpaem1NTXpzMjJfUEJ3RXBzNmFxaFVsaWdMa3lBbjZEY0tVUGdlZFZpN3FfTDRvMWREMTJHVk1jS3RDY29qQ0FtQUdMamc?oc=5",
-     "datum": "Wed, 02 Dec 2026 09:04:27 GMT",
-     "bron": "Beleggen.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "SHELL.AS": {
-   "naam": "Shell plc",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
+     "titel": "Degroof Petercam verlaagt koersdoelen D'Ieteren en Prosus - Belegger.nl",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY19LdUItNUQ4Nl9ZUkVJSENGRWdXeXBDTWkwQ2gtY1ZONEdDR2pQcldXZ2t0Wk03VURmSDNXY3VsYlQ2Z1ZCaVYyRHNTSHdNMTNxRXBJbVpZeUdWNmJ4Z1pWa2VtRF9ndUpTdlpmSlFsUWVjNEQ4TGF4N3VHamdabk16VmJvc3FROVlqUWFWUktRTzBJTlJBaGJKUzZjSEM1?oc=5",
+     "datum": "Wed, 02 Dec 2026 08:59:00 GMT",
+     "bron": "Belegger.nl",
      "gewicht": 3
     }
    ]
   },
-  "UNA.AS": {
-   "naam": "Unilever PLC",
+  "SBMO.AS": {
+   "naam": "SBM Offshore N.V.",
+   "score": 7,
+   "niveau": "midden",
+   "items": [
+    {
+     "titel": "Kroger verhoogt winstverwachting voor 2026 - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3FaSUhxUVk3emVlZlhoZHozckQ2VU5oSk9xRDJGWGlYRnM1V3VBbkx0LWpPNDR3cDlhRnhpQk1nSFZKTDNac283emY0ZHdxSTQ4a0ZsWkFXdkJNdEZ0ZThHcXF4MnJTb0NHV0NTUlVnZkpHd19BeHhmZElKNU5XNWlFWFNSRkFCNEdlNldvRFZtNUZ5WFZn?oc=5",
+     "datum": "Thu, 03 Dec 2026 12:24:26 GMT",
+     "bron": "De AandeelHouder",
+     "gewicht": 4
+    },
+    {
+     "titel": "ASR keerde 4,1 miljard dividend uit - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
+     "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
+     "bron": "De AandeelHouder",
+     "gewicht": 3
+    }
+   ]
+  },
+  "WKL.AS": {
+   "naam": "Wolters Kluwer N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Welke Europese aandelen keren in december dividend uit? - Morningstar",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMF9NRXlXcFBEd0dJTENnVGdrM2tQWFhVZmR2aWlBMXFmSkJhSmFhSmY5SmZHUllsZFhsRlZGdDgxSVNHckplZG95S3dpbzg1T081Yk94WENENjI2OE9RdkIzT2U1Sk9zekRZWXVlQUZSclBIUUNsQm9jajRka284d3ExQjVRcUFyUEwxSENzb2NGd1U3dXVndmh3?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:45:34 GMT",
-     "bron": "Morningstar",
+     "titel": "Vier dividend aandelen om te kopen voor 2027 - Beleggers Belangen",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak9rZzY0Zmo4VkNRMWxhYWczTFZ1YjNVMGdIcFplZm9KYmY4dnl3S2hTVFVUVm9pY1ZYOHlLcU9xWGVoYzRqbUI4ejJqWXdnS2h1SGlIWFJlYzI0WmM0U084UzdVZVpGRFhHbndmdzR0blR3RHdiQ2pmcFRUNVhEb0RWb1F6Vzdz?oc=5",
+     "datum": "Thu, 03 Dec 2026 07:47:00 GMT",
+     "bron": "Beleggers Belangen",
      "gewicht": 3
     }
    ]
