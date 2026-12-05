@@ -1,6 +1,27 @@
 {
- "gescand": "2026-12-03T19:04:51+00:00",
+ "gescand": "2026-12-05T00:06:56+00:00",
  "signalen": {
+  "ASML.AS": {
+   "naam": "ASML Holding N.V.",
+   "score": 8,
+   "niveau": "hoog",
+   "items": [
+    {
+     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
+     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
+     "bron": "Traders Union",
+     "gewicht": 5
+    },
+    {
+     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
+     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
+     "bron": "De AandeelHouder",
+     "gewicht": 3
+    }
+   ]
+  },
   "AVTX.AS": {
    "naam": "Avantium N.V.",
    "score": 3,
@@ -11,6 +32,20 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
      "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
      "bron": "Beursgenoten",
+     "gewicht": 3
+    }
+   ]
+  },
+  "BESI.AS": {
+   "naam": "BE Semiconductor Industries N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
+     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
+     "bron": "De AandeelHouder",
      "gewicht": 3
     }
    ]
@@ -29,17 +64,31 @@
     }
    ]
   },
-  "ECMPA.AS": {
-   "naam": "Eurocommercial Properties N.V.",
-   "score": 3,
-   "niveau": "laag",
+  "INGA.AS": {
+   "naam": "ING Groep N.V.",
+   "score": 5,
+   "niveau": "midden",
    "items": [
     {
-     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
-     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
-     "bron": "Beursgenoten",
-     "gewicht": 3
+     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
+     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
+     "bron": "Traders Union",
+     "gewicht": 5
+    }
+   ]
+  },
+  "PHIA.AS": {
+   "naam": "Koninklijke Philips N.V.",
+   "score": 5,
+   "niveau": "midden",
+   "items": [
+    {
+     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
+     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
+     "bron": "Traders Union",
+     "gewicht": 5
     }
    ]
   },
@@ -53,20 +102,6 @@
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
      "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
      "bron": "De AandeelHouder",
-     "gewicht": 3
-    }
-   ]
-  },
-  "PRX.AS": {
-   "naam": "Prosus N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Degroof Petercam verlaagt koersdoelen D'Ieteren en Prosus - Belegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY19LdUItNUQ4Nl9ZUkVJSENGRWdXeXBDTWkwQ2gtY1ZONEdDR2pQcldXZ2t0Wk03VURmSDNXY3VsYlQ2Z1ZCaVYyRHNTSHdNMTNxRXBJbVpZeUdWNmJ4Z1pWa2VtRF9ndUpTdlpmSlFsUWVjNEQ4TGF4N3VHamdabk16VmJvc3FROVlqUWFWUktRTzBJTlJBaGJKUzZjSEM1?oc=5",
-     "datum": "Wed, 02 Dec 2026 08:59:00 GMT",
-     "bron": "Belegger.nl",
      "gewicht": 3
     }
    ]
@@ -88,6 +123,20 @@
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
      "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
      "bron": "De AandeelHouder",
+     "gewicht": 3
+    }
+   ]
+  },
+  "VLK.AS": {
+   "naam": "Van Lanschot Kempen NV",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Insurance Outlook 2027: Higher Yields, Nuanced Opportunities - Investment Officer",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JS1lObVRDbUsyZktqcUJSYWdhUUJQR1B4RjYtMk5GVjVSYWJSVVEwMWtvdl9fWl9udGRkbjU1dDd5cG94MHJ4QndCclFxSktKaG5BdGtDZW51UXFVN2VyVl9FQ24yLUVxcVE?oc=5",
+     "datum": "Thu, 03 Dec 2026 21:58:44 GMT",
+     "bron": "Investment Officer",
      "gewicht": 3
     }
    ]
