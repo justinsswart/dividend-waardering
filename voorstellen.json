@@ -4,73 +4,56 @@
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "AD.AS": {
   "url": "https://www.aholddelhaize.com/investors/share-information/dividend/",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "AKZA.AS": {
   "url": "https://www.akzonobel.com/en/investors/dividend",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "AMG.AS": {
   "url": "https://amg-nv.com/investors/",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "APAM.AS": {
   "url": "https://www.aperam.com/investors/equity-investors/dividend/",
-  "fout": null,
-  "voorstel": {
-   "divs": {
-    "2026": 2.0
-   },
-   "g_na": null
-  },
-  "bewijs": [
-   {
-    "zin": "The Company proposes to maintain its base dividend at EUR 2.00/share, subject to shareholders approval at the next Annual General Meeting to be held on 05 May 2026.",
-    "jaren": [
-     2026
-    ],
-    "bedragen": [
-     2.0
-    ],
-    "groei_pct": [],
-    "payout": null
-   }
-  ],
-  "gecheckt": "2026-12-05"
+  "fout": "<urlopen error timed out>",
+  "voorstel": null,
+  "bewijs": [],
+  "gecheckt": "2026-12-08"
  },
  "ASML.AS": {
   "url": "https://www.asml.com/en/investors/why-invest-in-asml/capital-return-and-financing",
   "fout": "HTTP Error 403: Forbidden",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "INGA.AS": {
   "url": "https://ing.com/investors/share-information/dividend-and-distribution-policy",
   "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "KPN.AS": {
   "url": "https://ir.kpn.com/shareholder-center/dividends/default.aspx",
   "fout": "HTTP Error 403: Forbidden",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "LIGHT.AS": {
   "url": "https://www.signify.com/global/our-company/investors/shareholder-info/dividend-info",
@@ -90,34 +73,34 @@
     "payout": null
    }
   ],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "MT.AS": {
   "url": "https://corporate.arcelormittal.com/investors/equity-investors/dividends",
   "fout": "HTTP Error 403: Forbidden",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "PHIA.AS": {
   "url": "https://www.philips.com/a-w/about/investor/financial-information/dividend.html",
-  "fout": "HTTP Error 404: Not Found",
+  "fout": null,
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "RAND.AS": {
   "url": "https://www.randstad.com/investor-relations/share-information/dividend/",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  },
  "SHELL.AS": {
   "url": "https://www.shell.com/investors/dividends.html",
   "fout": "HTTP Error 404: Not Found",
   "voorstel": null,
   "bewijs": [],
-  "gecheckt": "2026-12-05"
+  "gecheckt": "2026-12-08"
  }
 }

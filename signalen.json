@@ -1,51 +1,65 @@
 {
- "gescand": "2026-12-05T00:06:56+00:00",
+ "gescand": "2026-12-08T05:49:48+00:00",
  "signalen": {
+  "AF.PA": {
+   "naam": "Air France-KLM SA",
+   "score": 4,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "KLM schrapt 92 kerstvluchten en legt een zwakke plek in de vloot bloot - www.debelegger.nl",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVNKcGtORC1Hc1hCTklXbWxsY3ljZmo2WFg4T1pPN0tyM2dwcjhjejliUVMydktiQjBaaGc5YW41Vk04RWtMTDJGVV95a1QzeG5wWE9QTW1DZ0xNaFZGNW1aVUFIOEdudmVaZnhEeFc3Tm9hRnk2bTZpUEJTRVZmNS1JSnF3VmY1TUU5aw?oc=5",
+     "datum": "Sat, 05 Dec 2026 14:55:04 GMT",
+     "bron": "www.debelegger.nl",
+     "gewicht": 4
+    }
+   ]
+  },
+  "ASM.AS": {
+   "naam": "ASM International NV",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
-   "score": 8,
-   "niveau": "hoog",
+   "score": 6,
+   "niveau": "midden",
    "items": [
     {
-     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
-     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
-     "bron": "Traders Union",
-     "gewicht": 5
+     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
+     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
+     "bron": "De AandeelHouder",
+     "gewicht": 3
     },
     {
-     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
-     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
-     "bron": "De AandeelHouder",
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
   },
-  "AVTX.AS": {
-   "naam": "Avantium N.V.",
+  "ASRNL.AS": {
+   "naam": "ASR Nederland N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
-     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
-     "bron": "Beursgenoten",
-     "gewicht": 3
-    }
-   ]
-  },
-  "BESI.AS": {
-   "naam": "BE Semiconductor Industries N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
-     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
-     "bron": "De AandeelHouder",
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
@@ -56,101 +70,122 @@
    "niveau": "laag",
    "items": [
     {
-     "titel": "Dividend op de agenda bij Ageas, ArcelorMittal en Coca-Cola Europacific Partners - Beursgenoten",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2dMRDBqYm9wZ1pET1ZrakZ6bGVfOXlnR3NKeEROLWtkSEFJSjJLTy1DdVZEOXdpMFpmdDJRSFZ0WGxxVEtOcFJtSGlJOFprZ2tmdWQxRkFvaHQyR2lhOVNjQjBJeU9SUmMtT3NTeVJXVEFZZFhKNzZ2OEtELVFRUzZEcnNjYXoxOHdUTlJ1U203SkFBQVQ2SkExT3RwcmRKWG00XzNqZjE0OHlsZzREaGJESFR2RjU3Vnp4WTVONWJvbjdDMDMw?oc=5",
-     "datum": "Tue, 01 Dec 2026 17:54:00 GMT",
-     "bron": "Beursgenoten",
+     "titel": "5 favoriete aandelen: ‘Dit vastgoedbedrijf biedt een dividendrendement van 7,5 procent’ - De Tijd",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUcxVjZGRUprY0xqWXBtR2cydE5iQ1pNd1dnb1ZaMV9SVWlEa1dEX2hWRko5UnhzYXVXajNVc3NvSzNsallGc0hRcVdZMjVXOEdNRUswQVA5V284c0tTZ3E5UnljV0k5SFd4UDJTTnFjX1lCekJuUTFtWko5cDdyS1RCY0JBZEM4THVadFRfOEN2eUtEUmRZN3p4cEJBaWQ4cUU0c3JqS3JpSjdNTEFzNWFtTUZ3MEQ4R2k0MXNmWUVMXzdncGpoeWdSSlhEbUVHVWk4b3NtNGZqZS1fWVc1MzRkcw?oc=5",
+     "datum": "Fri, 04 Dec 2026 18:00:00 GMT",
+     "bron": "De Tijd",
      "gewicht": 3
     }
    ]
   },
-  "INGA.AS": {
-   "naam": "ING Groep N.V.",
-   "score": 5,
-   "niveau": "midden",
-   "items": [
-    {
-     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
-     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
-     "bron": "Traders Union",
-     "gewicht": 5
-    }
-   ]
-  },
-  "PHIA.AS": {
-   "naam": "Koninklijke Philips N.V.",
-   "score": 5,
-   "niveau": "midden",
-   "items": [
-    {
-     "titel": "ASML-aandeel stijgt bijna 4% nadat het bedrijf recordomzet boekt en dividend verhoogt - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFVCQzNJWVdXWjdNTEEyUEJlenVERGFJd0IzVUl5Wk5ubDhKdC1QNkZzMGY0RVIzZWRULS00OGtyTGRqNXdGSWF4WEU4ejRzN2FUS2Rmc2dPcUxyM1dzdFo2MzRZSC02M2pKQ19nZEJWdGZ4eGFyX2dtYURxdldseXBHTHgycTYtYnZfRmJsMA?oc=5",
-     "datum": "Thu, 03 Dec 2026 15:37:41 GMT",
-     "bron": "Traders Union",
-     "gewicht": 5
-    }
-   ]
-  },
-  "PNL.AS": {
-   "naam": "PostNL N.V.",
+  "CRBN.AS": {
+   "naam": "Corbion N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "ASR keerde 4,1 miljard dividend uit - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
-     "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
-     "bron": "De AandeelHouder",
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "ECMPA.AS": {
+   "naam": "Eurocommercial Properties N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "5 favoriete aandelen: ‘Dit vastgoedbedrijf biedt een dividendrendement van 7,5 procent’ - De Tijd",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUcxVjZGRUprY0xqWXBtR2cydE5iQ1pNd1dnb1ZaMV9SVWlEa1dEX2hWRko5UnhzYXVXajNVc3NvSzNsallGc0hRcVdZMjVXOEdNRUswQVA5V284c0tTZ3E5UnljV0k5SFd4UDJTTnFjX1lCekJuUTFtWko5cDdyS1RCY0JBZEM4THVadFRfOEN2eUtEUmRZN3p4cEJBaWQ4cUU0c3JqS3JpSjdNTEFzNWFtTUZ3MEQ4R2k0MXNmWUVMXzdncGpoeWdSSlhEbUVHVWk4b3NtNGZqZS1fWVc1MzRkcw?oc=5",
+     "datum": "Fri, 04 Dec 2026 18:00:00 GMT",
+     "bron": "De Tijd",
+     "gewicht": 3
+    }
+   ]
+  },
+  "NN.AS": {
+   "naam": "NN Group N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "PHARM.AS": {
+   "naam": "Pharming Group N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "OUTLOOK THERAPEUTICS (OTLK): $ 0,43 · 4 dec 22:00 - www.debelegger.nl",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SaHRrdE1tU1hCd0g2Si0xV3gyOUw3ck4wX1U3Z1BYWFF5d3J2NkNUZld4ZmR4dktSN01IeGhXd2pMOUdrQ1VzMTRIVGt3dF9K?oc=5",
+     "datum": "Mon, 07 Dec 2026 13:20:12 GMT",
+     "bron": "www.debelegger.nl",
      "gewicht": 3
     }
    ]
   },
   "SBMO.AS": {
    "naam": "SBM Offshore N.V.",
-   "score": 7,
-   "niveau": "midden",
+   "score": 4,
+   "niveau": "laag",
    "items": [
     {
      "titel": "Kroger verhoogt winstverwachting voor 2026 - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3FaSUhxUVk3emVlZlhoZHozckQ2VU5oSk9xRDJGWGlYRnM1V3VBbkx0LWpPNDR3cDlhRnhpQk1nSFZKTDNac283emY0ZHdxSTQ4a0ZsWkFXdkJNdEZ0ZThHcXF4MnJTb0NHV0NTUlVnZkpHd19BeHhmZElKNU5XNWlFWFNSRkFCNEdlNldvRFZtNUZ5WFZn?oc=5",
-     "datum": "Thu, 03 Dec 2026 12:24:26 GMT",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2syOVhWM1l4SDlGeGNRelpxWk9Vek1FTU9ZX1JBdGt0UTZIeEZUdXdWTVR2YW5xMUp6NnRVMVp4SmxtclZMcnRNTEE0RjhUU29DT0lIZUJObDdVYnNVamhaaU0talZyRTRYNV94MFlIcUpvNWdKUDFCR21aUmdMa0drbkwxUnkwU051QUdvYlZuOTBhUWo4?oc=5",
+     "datum": "Thu, 03 Dec 2026 12:26:49 GMT",
      "bron": "De AandeelHouder",
      "gewicht": 4
-    },
-    {
-     "titel": "ASR keerde 4,1 miljard dividend uit - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kOW1OSFpJTG1NWklFNU1CeW5EaHBQNVlEZEJ6cVQzdlEwSV9teDM5RWtpZ0lTQXVqMWkzckZyRDNlMHk4NmhpbndYeVhCdVNfbnIzVmZkaVltaFY4TUVYVXZQSTF4UFFmVHhfSk4zODRJVnp1ajN0X25QWWFndw?oc=5",
-     "datum": "Thu, 03 Dec 2026 16:19:44 GMT",
-     "bron": "De AandeelHouder",
-     "gewicht": 3
     }
    ]
   },
-  "VLK.AS": {
-   "naam": "Van Lanschot Kempen NV",
+  "SHELL.AS": {
+   "naam": "Shell plc",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Insurance Outlook 2027: Higher Yields, Nuanced Opportunities - Investment Officer",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JS1lObVRDbUsyZktqcUJSYWdhUUJQR1B4RjYtMk5GVjVSYWJSVVEwMWtvdl9fWl9udGRkbjU1dDd5cG94MHJ4QndCclFxSktKaG5BdGtDZW51UXFVN2VyVl9FQ24yLUVxcVE?oc=5",
-     "datum": "Thu, 03 Dec 2026 21:58:44 GMT",
-     "bron": "Investment Officer",
+     "titel": "Shell stelt Q3-dividend vast op $ 0,3906 per aandeel Door Investing.com - Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzd0LUx2NUJIWjhxcFFRVElHdGx5WEN0TE5SV0FiSTA0aUEyYUl3UVdTbUJWYnNiTnhXZXhKRzN4SHFSX0ppZkRrMjNNVmlqMjlWYTFtckRiVDdsWjJfZDVQTVpWclphOGxyZjRuRWU1clI2SGhCbUMzVGd6QUVxY1lzNUEyWXZnUWlhWjBGSGFEQmVUVmpDNTdDNlJubUsyUHVCeXNpRUdETUFrZEE?oc=5",
+     "datum": "Tue, 08 Dec 2026 02:33:23 GMT",
+     "bron": "Investing.com",
      "gewicht": 3
     }
    ]
   },
   "WKL.AS": {
    "naam": "Wolters Kluwer N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 9,
+   "niveau": "hoog",
    "items": [
+    {
+     "titel": "Beste dividend aandelen voor december 2026 | Advies van experts - Beleggers Belangen",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UMExaVFQxZTBoNURSM1FIQkdzbk12bk90TDU0aFlzTUVwRHcwZWVBcHZEU1VmWmlGNlRUNTZTUU9zcXZRb2ZjNUZIOUFBdTBqUlhWYWUxa2djR3hWTzI5dF9QVE8yM0dKVjc3Y2ZYODg0bDROY21hS3BR?oc=5",
+     "datum": "Thu, 03 Dec 2026 05:00:00 GMT",
+     "bron": "Beleggers Belangen",
+     "gewicht": 3
+    },
     {
      "titel": "Vier dividend aandelen om te kopen voor 2027 - Beleggers Belangen",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak9rZzY0Zmo4VkNRMWxhYWczTFZ1YjNVMGdIcFplZm9KYmY4dnl3S2hTVFVUVm9pY1ZYOHlLcU9xWGVoYzRqbUI4ejJqWXdnS2h1SGlIWFJlYzI0WmM0U084UzdVZVpGRFhHbndmdzR0blR3RHdiQ2pmcFRUNVhEb0RWb1F6Vzdz?oc=5",
      "datum": "Thu, 03 Dec 2026 07:47:00 GMT",
      "bron": "Beleggers Belangen",
+     "gewicht": 3
+    },
+    {
+     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
+     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]

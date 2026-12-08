@@ -1,6 +1,6 @@
 {
  "params": {
-  "rf": 0.03284,
+  "rf": 0.03285,
   "erp": 0.05,
   "r_min": 0.065,
   "r_max": 0.12,
@@ -12,21 +12,21 @@
   "mos_max": 0.4
  },
  "markt": {
-  "rf": 0.03284,
-  "rf_laatst": 0.03309,
+  "rf": 0.03285,
+  "rf_laatst": 0.03265,
   "waarnemingen": 130,
-  "van": "2026-06-05",
-  "tot": "2026-12-03",
+  "van": "2026-06-08",
+  "tot": "2026-12-04",
   "bron": "ECB Data Portal, spotrente AAA-staatsobligaties eurozone, 10 jaar",
-  "opgehaald": "2026-12-05"
+  "opgehaald": "2026-12-08"
  },
- "bijgewerkt": "2026-12-05T00:05:38+00:00",
+ "bijgewerkt": "2026-12-08T05:48:30+00:00",
  "aandelen": [
   {
    "ticker": "NSI.AS",
    "naam": "NSI N.V.",
    "sector": "Real Estate",
-   "koers": 17.22,
+   "koers": 17.12,
    "valuta": "EUR",
    "d0": 1.57,
    "g3": -0.1009,
@@ -63,14 +63,14 @@
     "2025": 1.57,
     "2026": 1.58
    },
-   "mcap": 336150080,
-   "opgehaald": "2026-12-05T00:04:12+00:00",
+   "mcap": 334198016,
+   "opgehaald": "2026-12-08T05:46:35+00:00",
    "r": 0.0701,
-   "g1": 0.0633,
-   "fair": 36.097,
-   "pv_div": 14.844,
-   "pv_terminal": 21.252,
-   "koopprijs": 22.091,
+   "g1": 0.0636,
+   "fair": 36.16,
+   "pv_div": 14.866,
+   "pv_terminal": 21.295,
+   "koopprijs": 22.13,
    "mos": 0.388,
    "kwaliteit": 4,
    "checks": {
@@ -79,10 +79,10 @@
     "verlagingen": 5,
     "diepste_verlaging": -0.788
    },
-   "upside": 1.0962,
-   "korting_tov_koop": 0.2829,
-   "yield_nu": 0.0918,
-   "yoc_koop": 0.0715,
+   "upside": 1.1122,
+   "korting_tov_koop": 0.2927,
+   "yield_nu": 0.0923,
+   "yoc_koop": 0.0714,
    "d0_norm": 1.58,
    "special_div": false,
    "vlag": null,
@@ -90,43 +90,43 @@
    "pad": [
     [
      2026,
-     1.68
+     1.6805
     ],
     [
      2027,
-     1.7862
+     1.7874
     ],
     [
      2028,
-     1.8992
+     1.9011
     ],
     [
      2029,
-     2.0194
+     2.022
     ],
     [
      2030,
-     2.1472
+     2.1506
     ],
     [
      2031,
-     2.2644
+     2.2686
     ],
     [
      2032,
-     2.3685
+     2.3733
     ],
     [
      2033,
-     2.4568
+     2.4622
     ],
     [
      2034,
-     2.5272
+     2.5329
     ],
     [
      2035,
-     2.5778
+     2.5836
     ]
    ],
    "guidance_type": null,
@@ -137,19 +137,19 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-01-28",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 54,
+    "dagen_tot": 51,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "nsi.nl/investor-relations - jaarcijfers 28 januari 2026, dividendbesluit 17 april 2026",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0595,
+   "inkoop_rend": 0.0598,
    "netto_inkoop": 20000000,
    "g1_kaal": 0.0,
    "houdbare_groei": null,
    "roe": null,
-   "fair_laag": 28.931,
-   "fair_hoog": 46.277,
+   "fair_laag": 28.983,
+   "fair_hoog": 46.359,
    "payout_stabiel": null,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -158,13 +158,13 @@
    "d0_netto": 1.58,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.745,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 36.097,
+   "fair_ddm": 36.16,
    "waardering_bron": "dividendmodel",
    "bvps": 31.311,
    "ri_afwijking": null,
@@ -182,7 +182,7 @@
    "ticker": "AD.AS",
    "naam": "Koninklijke Ahold Delhaize N.V.",
    "sector": "Consumer Defensive",
-   "koers": 35.68,
+   "koers": 36.13,
    "valuta": "EUR",
    "d0": 1.18,
    "g3": 0.0639,
@@ -210,14 +210,14 @@
     "2025": 1.18,
     "2026": 1.24
    },
-   "mcap": 31149068288,
-   "opgehaald": "2026-12-05T00:03:44+00:00",
+   "mcap": 31541923840,
+   "opgehaald": "2026-12-08T05:45:58+00:00",
    "r": 0.065,
-   "g1": 0.0849,
-   "fair": 46.766,
-   "pv_div": 14.182,
-   "pv_terminal": 32.584,
-   "koopprijs": 37.179,
+   "g1": 0.0845,
+   "fair": 46.657,
+   "pv_div": 14.16,
+   "pv_terminal": 32.497,
+   "koopprijs": 37.092,
    "mos": 0.205,
    "kwaliteit": 65,
    "checks": {
@@ -227,10 +227,10 @@
     "verlagingen": 1,
     "diepste_verlaging": -0.667
    },
-   "upside": 0.3107,
-   "korting_tov_koop": 0.042,
-   "yield_nu": 0.0331,
-   "yoc_koop": 0.0317,
+   "upside": 0.2914,
+   "korting_tov_koop": 0.0266,
+   "yield_nu": 0.0327,
+   "yoc_koop": 0.0318,
    "d0_norm": 1.18,
    "special_div": false,
    "vlag": null,
@@ -242,39 +242,39 @@
     ],
     [
      2027,
-     1.5724
+     1.5717
     ],
     [
      2028,
-     1.7059
+     1.7045
     ],
     [
      2029,
-     1.8508
+     1.8485
     ],
     [
      2030,
-     2.008
+     2.0047
     ],
     [
      2031,
-     2.1525
+     2.1482
     ],
     [
      2032,
-     2.2794
+     2.2743
     ],
     [
      2033,
-     2.3842
+     2.3785
     ],
     [
      2034,
-     2.4629
+     2.4567
     ],
     [
      2035,
-     2.5121
+     2.5059
     ]
    ],
    "guidance_type": "payout",
@@ -285,19 +285,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-17",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 74,
+    "dagen_tot": 71,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "aholddelhaize.com/investors - payout ratio circa 40-50%",
     "status": "verouderd"
    },
    "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": 0.0322,
+   "inkoop_rend": 0.0318,
    "netto_inkoop": 1002333333,
    "g1_kaal": 0.05,
-   "houdbare_groei": 0.0119,
+   "houdbare_groei": 0.0111,
    "roe": 0.16149001,
-   "fair_laag": 37.292,
-   "fair_hoog": 60.306,
+   "fair_laag": 37.207,
+   "fair_hoog": 60.163,
    "payout_stabiel": 0.8762,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -306,13 +306,13 @@
    "d0_netto": 1.18,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.602,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 46.766,
+   "fair_ddm": 46.657,
    "waardering_bron": "dividendmodel",
    "bvps": 16.615,
    "ri_afwijking": null,
@@ -322,7 +322,7 @@
    "op_rendementsvloer": true,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 2.58,
+   "eps_nu": 2.55,
    "eps_fwd": 2.89852,
    "dekking_wpa": 2.46
   },
@@ -330,7 +330,7 @@
    "ticker": "LIGHT.AS",
    "naam": "Signify N.V.",
    "sector": "Industrials",
-   "koers": 14.86,
+   "koers": 14.93,
    "valuta": "EUR",
    "d0": 1.56,
    "g3": 0.0247,
@@ -349,26 +349,26 @@
     "2025": 1.56,
     "2026": 1.57
    },
-   "mcap": 1774946432,
-   "opgehaald": "2026-12-05T00:04:09+00:00",
+   "mcap": 1773947520,
+   "opgehaald": "2026-12-08T05:46:31+00:00",
    "r": 0.083,
    "g1": 0.02,
-   "fair": 19.746,
+   "fair": 19.743,
    "pv_div": 11.384,
-   "pv_terminal": 8.362,
-   "koopprijs": 14.809,
+   "pv_terminal": 8.359,
+   "koopprijs": 14.807,
    "mos": 0.25,
    "kwaliteit": 50,
    "checks": {
     "payout": 1.128,
-    "fcf_dekking": 2.82,
+    "fcf_dekking": 2.84,
     "netdebt_ebitda": 1.96,
     "verlagingen": 0
    },
-   "upside": 0.3288,
-   "korting_tov_koop": -0.0034,
-   "yield_nu": 0.105,
-   "yoc_koop": 0.1053,
+   "upside": 0.3224,
+   "korting_tov_koop": -0.0082,
+   "yield_nu": 0.1045,
+   "yoc_koop": 0.1054,
    "d0_norm": 1.56,
    "special_div": false,
    "vlag": null,
@@ -423,7 +423,7 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-05",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 62,
+    "dagen_tot": 59,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "signify.com/global/our-company/investors/shareholder-info/dividend-info",
     "status": "verouderd"
@@ -432,10 +432,10 @@
    "inkoop_rend": 0.0329,
    "netto_inkoop": 58333333,
    "g1_kaal": 0.02,
-   "houdbare_groei": -0.0298,
+   "houdbare_groei": -0.0299,
    "roe": 0.06221,
-   "fair_laag": 16.417,
-   "fair_hoog": 24.339,
+   "fair_laag": 16.415,
+   "fair_hoog": 24.335,
    "payout_stabiel": 0.6785,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -444,13 +444,13 @@
    "d0_netto": 1.56,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.004,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 19.746,
+   "fair_ddm": 19.743,
    "waardering_bron": "dividendmodel",
    "bvps": 22.622,
    "ri_afwijking": null,
@@ -468,7 +468,7 @@
    "ticker": "WKL.AS",
    "naam": "Wolters Kluwer N.V.",
    "sector": "Industrials",
-   "koers": 91.94,
+   "koers": 92.5,
    "valuta": "EUR",
    "d0": 2.43,
    "g3": 0.1354,
@@ -505,14 +505,14 @@
     "2025": 2.43,
     "2026": 2.6
    },
-   "mcap": 20447303680,
-   "opgehaald": "2026-12-05T00:04:24+00:00",
+   "mcap": 20571846656,
+   "opgehaald": "2026-12-08T05:46:51+00:00",
    "r": 0.0739,
-   "g1": 0.1374,
-   "fair": 97.741,
-   "pv_div": 28.32,
-   "pv_terminal": 69.421,
-   "koopprijs": 87.967,
+   "g1": 0.1371,
+   "fair": 97.553,
+   "pv_div": 28.283,
+   "pv_terminal": 69.27,
+   "koopprijs": 87.798,
    "mos": 0.1,
    "kwaliteit": 100,
    "checks": {
@@ -521,10 +521,10 @@
     "netdebt_ebitda": 2.08,
     "verlagingen": 0
    },
-   "upside": 0.0631,
-   "korting_tov_koop": -0.0432,
-   "yield_nu": 0.0264,
-   "yoc_koop": 0.0276,
+   "upside": 0.0546,
+   "korting_tov_koop": -0.0508,
+   "yield_nu": 0.0263,
+   "yoc_koop": 0.0277,
    "d0_norm": 2.43,
    "special_div": false,
    "vlag": null,
@@ -536,39 +536,39 @@
     ],
     [
      2027,
-     2.8664
+     2.8654
     ],
     [
      2028,
-     3.2603
+     3.2582
     ],
     [
      2029,
-     3.7084
+     3.7049
     ],
     [
      2030,
-     4.2181
+     4.2128
     ],
     [
      2031,
-     4.6988
+     4.6916
     ],
     [
      2032,
-     5.1238
+     5.115
     ],
     [
      2033,
-     5.467
+     5.4569
     ],
     [
      2034,
-     5.7047
+     5.6938
     ],
     [
      2035,
-     5.8188
+     5.8077
     ]
    ],
    "guidance_type": "dps",
@@ -579,19 +579,19 @@
     "laatste_soort": "jaarcijfers",
     "volgende_cijfers": "2027-02-24",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 81,
+    "dagen_tot": 78,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "wolterskluwer.com/en/investors/equity-and-debt-information/dividend-policy",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": 0.0505,
+   "inkoop_rend": 0.0502,
    "netto_inkoop": 1032000000,
    "g1_kaal": 0.08,
-   "houdbare_groei": -0.3277,
+   "houdbare_groei": -0.3357,
    "roe": 1.46141,
-   "fair_laag": 77.951,
-   "fair_hoog": 125.977,
+   "fair_laag": 77.803,
+   "fair_hoog": 125.73,
    "payout_stabiel": 0.9863,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -600,13 +600,13 @@
    "d0_netto": 2.43,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.822,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 97.741,
+   "fair_ddm": 97.553,
    "waardering_bron": "dividendmodel",
    "bvps": 4.211,
    "ri_afwijking": null,
@@ -616,7 +616,7 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 5.85,
+   "eps_nu": 5.81,
    "eps_fwd": 6.20963,
    "dekking_wpa": 2.56
   },
@@ -624,7 +624,7 @@
    "ticker": "NN.AS",
    "naam": "NN Group N.V.",
    "sector": "Financial Services",
-   "koers": 80.4,
+   "koers": 81.02,
    "valuta": "EUR",
    "d0": 3.54,
    "g3": 0.1141,
@@ -646,14 +646,14 @@
     "2025": 3.54,
     "2026": 4.05
    },
-   "mcap": 20761100288,
-   "opgehaald": "2026-12-05T00:04:11+00:00",
+   "mcap": 20921196544,
+   "opgehaald": "2026-12-08T05:46:34+00:00",
    "r": 0.0722,
-   "g1": 0.0854,
-   "fair": 87.563,
-   "pv_div": 39.783,
-   "pv_terminal": 79.802,
-   "koopprijs": 74.078,
+   "g1": 0.0852,
+   "fair": 87.557,
+   "pv_div": 39.742,
+   "pv_terminal": 79.667,
+   "koopprijs": 74.073,
    "mos": 0.154,
    "kwaliteit": 82,
    "checks": {
@@ -662,9 +662,9 @@
     "netdebt_ebitda": -10.7,
     "verlagingen": 0
    },
-   "upside": 0.0891,
-   "korting_tov_koop": -0.0786,
-   "yield_nu": 0.0483,
+   "upside": 0.0807,
+   "korting_tov_koop": -0.0857,
+   "yield_nu": 0.0479,
    "yoc_koop": 0.0524,
    "d0_norm": 3.88,
    "special_div": false,
@@ -673,43 +673,43 @@
    "pad": [
     [
      2026,
-     4.2113
+     4.2105
     ],
     [
      2027,
-     4.571
+     4.5691
     ],
     [
      2028,
-     4.9613
+     4.9583
     ],
     [
      2029,
-     5.385
+     5.3806
     ],
     [
      2030,
-     5.8449
+     5.8389
     ],
     [
      2031,
-     6.2676
+     6.2601
     ],
     [
      2032,
-     6.6389
+     6.6302
     ],
     [
      2033,
-     6.9453
+     6.9356
     ],
     [
      2034,
-     7.1751
+     7.1647
     ],
     [
      2035,
-     7.3186
+     7.308
     ]
    ],
    "guidance_type": "groei",
@@ -720,19 +720,19 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-02-11",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 68,
+    "dagen_tot": 65,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "nn-group.com/investors/share-information/dividend-policy-and-dividend-history",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0234,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0232,
    "netto_inkoop": 486333333,
    "g1_kaal": 0.06,
-   "houdbare_groei": 0.0128,
+   "houdbare_groei": 0.0131,
    "roe": 0.08754,
-   "fair_laag": 94.274,
-   "fair_hoog": 155.935,
+   "fair_laag": 94.138,
+   "fair_hoog": 155.699,
    "payout_stabiel": 0.7715,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -741,13 +741,13 @@
    "d0_netto": 3.88,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.787,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": true,
-   "fair_ri": 87.563,
-   "ri_overwinst": 7.272,
-   "fair_ddm": 119.585,
+   "fair_ri": 87.557,
+   "ri_overwinst": 7.266,
+   "fair_ddm": 119.409,
    "waardering_bron": "residual income (laagste van twee)",
    "bvps": 80.291,
    "ri_afwijking": 0.0,
@@ -757,169 +757,15 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 6.68,
+   "eps_nu": 6.78,
    "eps_fwd": 8.92845,
    "dekking_wpa": 2.3
-  },
-  {
-   "ticker": "SHELL.AS",
-   "naam": "Shell plc",
-   "sector": "Energy",
-   "koers": 45.085,
-   "valuta": "EUR",
-   "d0": 1.32231,
-   "g3": 0.1309,
-   "g5": 0.0923,
-   "payout": 0.2624,
-   "beta": -0.209,
-   "cuts_sinds_2010": 2,
-   "div_hist": {
-    "2005": 0.37804,
-    "2006": 0.79877,
-    "2007": 0.95719,
-    "2008": 0.99409,
-    "2009": 1.29324,
-    "2010": 1.27275,
-    "2011": 1.25188,
-    "2012": 1.36442,
-    "2013": 1.3421,
-    "2014": 1.4172,
-    "2015": 1.60222,
-    "2016": 1.7024,
-    "2017": 1.74399,
-    "2018": 1.73599,
-    "2019": 1.7166,
-    "2020": 0.85035,
-    "2021": 0.75719,
-    "2022": 0.91417,
-    "2023": 1.14225,
-    "2024": 1.2706,
-    "2025": 1.32231,
-    "2026": 1.42554
-   },
-   "mcap": 253594550272,
-   "opgehaald": "2026-12-05T00:04:18+00:00",
-   "r": 0.0696,
-   "g1": 0.1059,
-   "fair": 50.414,
-   "pv_div": 15.047,
-   "pv_terminal": 35.367,
-   "koopprijs": 40.079,
-   "mos": 0.205,
-   "kwaliteit": 65,
-   "checks": {
-    "payout": 0.262,
-    "fcf_dekking": 3.91,
-    "netdebt_ebitda": 0.59,
-    "verlagingen": 2,
-    "diepste_verlaging": -0.559,
-    "plafond": "dividend ooit gehalveerd",
-    "zonder_plafond": 72
-   },
-   "upside": 0.1182,
-   "korting_tov_koop": -0.111,
-   "yield_nu": 0.0293,
-   "yoc_koop": 0.033,
-   "d0_norm": 1.32231,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     1.4624
-    ],
-    [
-     2027,
-     1.6172
-    ],
-    [
-     2028,
-     1.7885
-    ],
-    [
-     2029,
-     1.978
-    ],
-    [
-     2030,
-     2.1874
-    ],
-    [
-     2031,
-     2.3815
-    ],
-    [
-     2032,
-     2.5519
-    ],
-    [
-     2033,
-     2.6907
-    ],
-    [
-     2034,
-     2.7907
-    ],
-    [
-     2035,
-     2.8465
-    ]
-   ],
-   "guidance_type": "groei",
-   "guidance_bron": "shell.com/investors/dividends",
-   "guidance_notitie": "Beleid van circa 4% jaarlijkse groei plus inkoop. Geen bedrag per aandeel afgegeven.",
-   "agenda": {
-    "laatste_cijfers": "2026-10-29",
-    "laatste_soort": "Q3",
-    "volgende_cijfers": "2027-02-04",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 61,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "shell.com/investors/dividends",
-    "status": "verouderd"
-   },
-   "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0596,
-   "netto_inkoop": 15124000000,
-   "g1_kaal": 0.04,
-   "houdbare_groei": 0.0341,
-   "roe": 0.17432,
-   "fair_laag": 39.484,
-   "fair_hoog": 66.161,
-   "payout_stabiel": 0.8853,
-   "land": "GB",
-   "bron_tarief": 0.0,
-   "bron_verlies": 0.0,
-   "bron_notitie": "Geen bronbelasting op dividend.",
-   "d0_netto": 1.32231,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.735,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 50.414,
-   "waardering_bron": "dividendmodel",
-   "bvps": 30.829075,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 0.5766,
-   "beta_r2": 0.136,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 4.96,
-   "eps_fwd": 5.100853,
-   "dekking_wpa": 3.86
   },
   {
    "ticker": "ACOMO.AS",
    "naam": "Acomo N.V.",
    "sector": "Consumer Defensive",
-   "koers": 23.7,
+   "koers": 22.75,
    "valuta": "EUR",
    "d0": 1.3,
    "g3": 0.0738,
@@ -953,14 +799,14 @@
     "2025": 1.3,
     "2026": 1.4
    },
-   "mcap": 703966976,
-   "opgehaald": "2026-12-05T00:03:43+00:00",
+   "mcap": 675748864,
+   "opgehaald": "2026-12-08T05:45:57+00:00",
    "r": 0.065,
    "g1": 0.02,
-   "fair": 30.779,
+   "fair": 30.776,
    "pv_div": 11.126,
-   "pv_terminal": 19.653,
-   "koopprijs": 20.776,
+   "pv_terminal": 19.65,
+   "koopprijs": 20.774,
    "mos": 0.325,
    "kwaliteit": 25,
    "checks": {
@@ -971,9 +817,9 @@
     "plafond": "negatieve vrije kasstroom",
     "zonder_plafond": 52
    },
-   "upside": 0.2987,
-   "korting_tov_koop": -0.1234,
-   "yield_nu": 0.0591,
+   "upside": 0.3528,
+   "korting_tov_koop": -0.0869,
+   "yield_nu": 0.0615,
    "yoc_koop": 0.0674,
    "d0_norm": 1.4,
    "special_div": false,
@@ -1034,14 +880,14 @@
     "guidance_bron": "Acomo jaarcijfers 2025 (05-03-2026) en halfjaarcijfers 2026 (28-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": -0.0001,
    "netto_inkoop": -42000,
    "g1_kaal": 0.02,
    "houdbare_groei": 0.0494,
    "roe": 0.13793999,
-   "fair_laag": 24.311,
-   "fair_hoog": 40.08,
+   "fair_laag": 24.309,
+   "fair_hoog": 40.075,
    "payout_stabiel": 0.855,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1050,13 +896,13 @@
    "d0_netto": 1.4,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.621,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 30.779,
+   "fair_ddm": 30.776,
    "waardering_bron": "dividendmodel",
    "bvps": 14.974,
    "ri_afwijking": null,
@@ -1071,10 +917,164 @@
    "dekking_wpa": 1.56
   },
   {
+   "ticker": "SHELL.AS",
+   "naam": "Shell plc",
+   "sector": "Energy",
+   "koers": 45.635,
+   "valuta": "EUR",
+   "d0": 1.3173,
+   "g3": 0.1309,
+   "g5": 0.0916,
+   "payout": 0.2624,
+   "beta": -0.209,
+   "cuts_sinds_2010": 2,
+   "div_hist": {
+    "2005": 0.37666,
+    "2006": 0.79584,
+    "2007": 0.95368,
+    "2008": 0.99044,
+    "2009": 1.2885,
+    "2010": 1.26919,
+    "2011": 1.24728,
+    "2012": 1.35936,
+    "2013": 1.3421,
+    "2014": 1.4172,
+    "2015": 1.59951,
+    "2016": 1.7024,
+    "2017": 1.73906,
+    "2018": 1.72941,
+    "2019": 1.71331,
+    "2020": 0.84976,
+    "2021": 0.75432,
+    "2022": 0.9107,
+    "2023": 1.13792,
+    "2024": 1.26578,
+    "2025": 1.3173,
+    "2026": 1.42014
+   },
+   "mcap": 256595591168,
+   "opgehaald": "2026-12-08T05:46:43+00:00",
+   "r": 0.0696,
+   "g1": 0.1051,
+   "fair": 49.974,
+   "pv_div": 14.935,
+   "pv_terminal": 35.039,
+   "koopprijs": 39.729,
+   "mos": 0.205,
+   "kwaliteit": 65,
+   "checks": {
+    "payout": 0.262,
+    "fcf_dekking": 3.92,
+    "netdebt_ebitda": 0.59,
+    "verlagingen": 2,
+    "diepste_verlaging": -0.56,
+    "plafond": "dividend ooit gehalveerd",
+    "zonder_plafond": 72
+   },
+   "upside": 0.0951,
+   "korting_tov_koop": -0.1294,
+   "yield_nu": 0.0289,
+   "yoc_koop": 0.0332,
+   "d0_norm": 1.3173,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     1.4557
+    ],
+    [
+     2027,
+     1.6087
+    ],
+    [
+     2028,
+     1.7778
+    ],
+    [
+     2029,
+     1.9646
+    ],
+    [
+     2030,
+     2.1711
+    ],
+    [
+     2031,
+     2.3623
+    ],
+    [
+     2032,
+     2.5301
+    ],
+    [
+     2033,
+     2.6668
+    ],
+    [
+     2034,
+     2.7656
+    ],
+    [
+     2035,
+     2.8209
+    ]
+   ],
+   "guidance_type": "groei",
+   "guidance_bron": "shell.com/investors/dividends",
+   "guidance_notitie": "Beleid van circa 4% jaarlijkse groei plus inkoop. Geen bedrag per aandeel afgegeven.",
+   "agenda": {
+    "laatste_cijfers": "2026-10-29",
+    "laatste_soort": "Q3",
+    "volgende_cijfers": "2027-02-04",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 58,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "shell.com/investors/dividends",
+    "status": "verouderd"
+   },
+   "override_gewijzigd": "2026-08-15T19:33:40+00:00",
+   "inkoop_rend": 0.0589,
+   "netto_inkoop": 15124000000,
+   "g1_kaal": 0.04,
+   "houdbare_groei": 0.0341,
+   "roe": 0.17432,
+   "fair_laag": 39.141,
+   "fair_hoog": 65.581,
+   "payout_stabiel": 0.8853,
+   "land": "GB",
+   "bron_tarief": 0.0,
+   "bron_verlies": 0.0,
+   "bron_notitie": "Geen bronbelasting op dividend.",
+   "d0_netto": 1.3173,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": true,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.735,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 49.974,
+   "waardering_bron": "dividendmodel",
+   "bvps": 30.829075,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 0.5766,
+   "beta_r2": 0.136,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 4.96,
+   "eps_fwd": 5.100853,
+   "dekking_wpa": 3.87
+  },
+  {
    "ticker": "INGA.AS",
    "naam": "ING Groep N.V.",
    "sector": "Financial Services",
-   "koers": 27.5,
+   "koers": 27.555,
    "valuta": "EUR",
    "d0": 1.221,
    "g3": 0.1457,
@@ -1103,14 +1103,14 @@
     "2025": 1.221,
     "2026": 1.308
    },
-   "mcap": 77753794560,
-   "opgehaald": "2026-12-05T00:04:06+00:00",
-   "r": 0.0861,
-   "g1": 0.0917,
-   "fair": 28.075,
-   "pv_div": 13.433,
-   "pv_terminal": 28.62,
-   "koopprijs": 23.583,
+   "mcap": 77909303296,
+   "opgehaald": "2026-12-08T05:46:27+00:00",
+   "r": 0.0862,
+   "g1": 0.0916,
+   "fair": 28.074,
+   "pv_div": 13.427,
+   "pv_terminal": 28.595,
+   "koopprijs": 23.582,
    "mos": 0.16,
    "kwaliteit": 80,
    "checks": {
@@ -1118,9 +1118,9 @@
     "fcf_dekking": "n.v.t. (financiele instelling)",
     "verlagingen": 0
    },
-   "upside": 0.0209,
-   "korting_tov_koop": -0.1424,
-   "yield_nu": 0.0444,
+   "upside": 0.0188,
+   "korting_tov_koop": -0.1442,
+   "yield_nu": 0.0443,
    "yoc_koop": 0.0518,
    "d0_norm": 1.221,
    "special_div": false,
@@ -1133,39 +1133,39 @@
     ],
     [
      2027,
-     1.6288
+     1.6286
     ],
     [
      2028,
-     1.7782
+     1.7778
     ],
     [
      2029,
-     1.9414
+     1.9408
     ],
     [
      2030,
-     2.1195
+     2.1186
     ],
     [
      2031,
-     2.2835
+     2.2824
     ],
     [
      2032,
-     2.4275
+     2.4261
     ],
     [
      2033,
-     2.5457
+     2.5442
     ],
     [
      2034,
-     2.6332
+     2.6315
     ],
     [
      2035,
-     2.6858
+     2.6841
     ]
    ],
    "guidance_type": "payout",
@@ -1176,19 +1176,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-01-28",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 54,
+    "dagen_tot": 51,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "ing.com/investors/share-information/dividend-and-distribution-policy",
     "status": "verouderd"
    },
    "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": 0.0474,
+   "inkoop_rend": 0.0473,
    "netto_inkoop": 3684333333,
    "g1_kaal": 0.04,
-   "houdbare_groei": -0.0067,
+   "houdbare_groei": -0.0071,
    "roe": 0.17757,
-   "fair_laag": 33.704,
-   "fair_hoog": 53.966,
+   "fair_laag": 33.679,
+   "fair_hoog": 53.924,
    "payout_stabiel": 0.8874,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1197,13 +1197,13 @@
    "d0_netto": 1.221,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.066,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": true,
-   "fair_ri": 28.075,
-   "ri_overwinst": 10.499,
-   "fair_ddm": 42.053,
+   "fair_ri": 28.074,
+   "ri_overwinst": 10.498,
+   "fair_ddm": 42.022,
    "waardering_bron": "residual income (laagste van twee)",
    "bvps": 17.576,
    "ri_afwijking": 0.0,
@@ -1213,7 +1213,7 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 2.34,
+   "eps_nu": 2.33,
    "eps_fwd": 2.9838,
    "dekking_wpa": 2.44
   },
@@ -1221,7 +1221,7 @@
    "ticker": "ECMPA.AS",
    "naam": "Eurocommercial Properties N.V.",
    "sector": "Real Estate",
-   "koers": 27.05,
+   "koers": 27.3,
    "valuta": "EUR",
    "d0": 1.8,
    "g3": 0.0627,
@@ -1236,14 +1236,14 @@
     "2025": 1.8,
     "2026": 1.83
    },
-   "mcap": 1629509888,
-   "opgehaald": "2026-12-05T00:03:59+00:00",
+   "mcap": 1644570112,
+   "opgehaald": "2026-12-08T05:46:17+00:00",
    "r": 0.0731,
-   "g1": 0.0235,
-   "fair": 31.977,
-   "pv_div": 14.285,
-   "pv_terminal": 17.692,
-   "koopprijs": 22.448,
+   "g1": 0.0234,
+   "fair": 31.953,
+   "pv_div": 14.278,
+   "pv_terminal": 17.675,
+   "koopprijs": 22.431,
    "mos": 0.298,
    "kwaliteit": 34,
    "checks": {
@@ -1252,9 +1252,9 @@
     "netdebt_ebitda": 8.21,
     "verlagingen": 0
    },
-   "upside": 0.1822,
-   "korting_tov_koop": -0.1701,
-   "yield_nu": 0.068,
+   "upside": 0.1705,
+   "korting_tov_koop": -0.1783,
+   "yield_nu": 0.0674,
    "yoc_koop": 0.082,
    "d0_norm": 1.84,
    "special_div": false,
@@ -1263,43 +1263,43 @@
    "pad": [
     [
      2026,
-     1.8832
+     1.883
     ],
     [
      2027,
-     1.9274
+     1.927
     ],
     [
      2028,
-     1.9727
+     1.9721
     ],
     [
      2029,
-     2.019
+     2.0182
     ],
     [
      2030,
-     2.0664
+     2.0654
     ],
     [
      2031,
-     2.1135
+     2.1123
     ],
     [
      2032,
-     2.1602
+     2.1588
     ],
     [
      2033,
-     2.2064
+     2.2049
     ],
     [
      2034,
-     2.252
+     2.2505
     ],
     [
      2035,
-     2.2971
+     2.2955
     ]
    ],
    "guidance_type": "groei",
@@ -1310,19 +1310,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-03-03",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 88,
+    "dagen_tot": 85,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "eurocommercialproperties.com/investors - halfjaarlijkse uitkering juli en januari",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0034,
+   "inkoop_rend": 0.0033,
    "netto_inkoop": 5488667,
    "g1_kaal": 0.02,
    "houdbare_groei": 0.015,
    "roe": 0.08537,
-   "fair_laag": 25.788,
-   "fair_hoog": 40.751,
+   "fair_laag": 25.769,
+   "fair_hoog": 40.719,
    "payout_stabiel": 0.7657,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1331,13 +1331,13 @@
    "d0_netto": 1.84,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.805,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 31.977,
+   "fair_ddm": 31.953,
    "waardering_bron": "dividendmodel",
    "bvps": 39.789,
    "ri_afwijking": null,
@@ -1355,7 +1355,7 @@
    "ticker": "KPN.AS",
    "naam": "Koninklijke KPN N.V.",
    "sector": "Communication Services",
-   "koers": 4.449,
+   "koers": 4.485,
    "valuta": "EUR",
    "d0": 0.175,
    "g3": 0.0798,
@@ -1364,11 +1364,11 @@
    "beta": 0.259,
    "cuts_sinds_2010": 2,
    "div_hist": {
-    "2000": 0.06817,
-    "2004": 0.20827,
-    "2005": 0.26978,
+    "2000": 0.0684,
+    "2004": 0.20826,
+    "2005": 0.26987,
     "2006": 0.29102,
-    "2007": 0.33167,
+    "2007": 0.33164,
     "2008": 0.33952,
     "2009": 0.38196,
     "2010": 0.44259,
@@ -1388,14 +1388,14 @@
     "2025": 0.175,
     "2026": 0.189
    },
-   "mcap": 16782168064,
-   "opgehaald": "2026-12-05T00:04:08+00:00",
-   "r": 0.0742,
-   "g1": 0.0659,
-   "fair": 5.263,
+   "mcap": 16917965824,
+   "opgehaald": "2026-12-08T05:46:30+00:00",
+   "r": 0.0741,
+   "g1": 0.0658,
+   "fair": 5.265,
    "pv_div": 2.017,
-   "pv_terminal": 3.246,
-   "koopprijs": 3.679,
+   "pv_terminal": 3.248,
+   "koopprijs": 3.681,
    "mos": 0.301,
    "kwaliteit": 33,
    "checks": {
@@ -1405,10 +1405,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.955
    },
-   "upside": 0.1829,
-   "korting_tov_koop": -0.1732,
-   "yield_nu": 0.0393,
-   "yoc_koop": 0.0476,
+   "upside": 0.174,
+   "korting_tov_koop": -0.1794,
+   "yield_nu": 0.039,
+   "yoc_koop": 0.0475,
    "d0_norm": 0.175,
    "special_div": false,
    "vlag": null,
@@ -1424,7 +1424,7 @@
     ],
     [
      2028,
-     0.2665
+     0.2664
     ],
     [
      2029,
@@ -1432,27 +1432,27 @@
     ],
     [
      2030,
-     0.3027
+     0.3026
     ],
     [
      2031,
-     0.3199
+     0.3198
     ],
     [
      2032,
-     0.3351
+     0.335
     ],
     [
      2033,
-     0.348
+     0.3478
     ],
     [
      2034,
-     0.3581
+     0.3579
     ],
     [
      2035,
-     0.3653
+     0.3651
     ]
    ],
    "guidance_type": "dps",
@@ -1463,19 +1463,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-01-28",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 54,
+    "dagen_tot": 51,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "ir.kpn.com/shareholder-center/dividends",
     "status": "verouderd"
    },
    "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": 0.0149,
+   "inkoop_rend": 0.0148,
    "netto_inkoop": 250000000,
    "g1_kaal": 0.05,
    "houdbare_groei": -0.035,
    "roe": 0.27262,
-   "fair_laag": 4.348,
-   "fair_hoog": 6.548,
+   "fair_laag": 4.351,
+   "fair_hoog": 6.552,
    "payout_stabiel": 0.9266,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1484,13 +1484,13 @@
    "d0_netto": 0.175,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.828,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.825,
    "beta_herkomst": "sector",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 5.263,
+   "fair_ddm": 5.265,
    "waardering_bron": "dividendmodel",
    "bvps": 0.857,
    "ri_afwijking": null,
@@ -1508,7 +1508,7 @@
    "ticker": "WHA.AS",
    "naam": "Wereldhave N.V.",
    "sector": "Real Estate",
-   "koers": 17.94,
+   "koers": 17.86,
    "valuta": "EUR",
    "d0": 1.25,
    "g3": 0.0435,
@@ -1538,14 +1538,14 @@
     "2025": 1.25,
     "2026": 1.3
    },
-   "mcap": 836757568,
-   "opgehaald": "2026-12-05T00:04:23+00:00",
-   "r": 0.0719,
+   "mcap": 833026240,
+   "opgehaald": "2026-12-08T05:46:50+00:00",
+   "r": 0.072,
    "g1": 0.02,
-   "fair": 22.566,
+   "fair": 22.563,
    "pv_div": 9.993,
-   "pv_terminal": 12.573,
-   "koopprijs": 14.623,
+   "pv_terminal": 12.57,
+   "koopprijs": 14.621,
    "mos": 0.352,
    "kwaliteit": 16,
    "checks": {
@@ -1555,9 +1555,9 @@
     "verlagingen": 3,
     "diepste_verlaging": -0.802
    },
-   "upside": 0.2579,
-   "korting_tov_koop": -0.1849,
-   "yield_nu": 0.0725,
+   "upside": 0.2633,
+   "korting_tov_koop": -0.1814,
+   "yield_nu": 0.0728,
    "yoc_koop": 0.0889,
    "d0_norm": 1.3,
    "special_div": false,
@@ -1611,9 +1611,9 @@
    "agenda": {
     "laatste_cijfers": "2014-02-06",
     "laatste_soort": "jaarcijfers",
-    "volgende_cijfers": "2027-02-12",
+    "volgende_cijfers": "2027-02-16",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 69,
+    "dagen_tot": 70,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "wereldhave.com/investors - jaarcijfers 10 februari 2026",
     "status": "vers"
@@ -1624,8 +1624,8 @@
    "g1_kaal": 0.02,
    "houdbare_groei": 0.0191,
    "roe": 0.06337,
-   "fair_laag": 18.177,
-   "fair_hoog": 28.795,
+   "fair_laag": 18.174,
+   "fair_hoog": 28.789,
    "payout_stabiel": 0.6844,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1634,13 +1634,13 @@
    "d0_netto": 1.3,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.782,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 22.566,
+   "fair_ddm": 22.563,
    "waardering_bron": "dividendmodel",
    "bvps": 23.0,
    "ri_afwijking": null,
@@ -1658,7 +1658,7 @@
    "ticker": "ABN.AS",
    "naam": "ABN AMRO Bank N.V.",
    "sector": "Financial Services",
-   "koers": 38.73,
+   "koers": 38.92,
    "valuta": "EUR",
    "d0": 1.29,
    "g3": 0.1152,
@@ -1678,14 +1678,14 @@
     "2025": 1.29,
     "2026": 1.6848
    },
-   "mcap": 31562461184,
-   "opgehaald": "2026-12-05T00:03:43+00:00",
+   "mcap": 31717298176,
+   "opgehaald": "2026-12-08T05:45:57+00:00",
    "r": 0.0815,
-   "g1": 0.0539,
-   "fair": 38.608,
-   "pv_div": 15.59,
-   "pv_terminal": 31.188,
-   "koopprijs": 28.956,
+   "g1": 0.0538,
+   "fair": 38.605,
+   "pv_div": 15.584,
+   "pv_terminal": 31.161,
+   "koopprijs": 28.954,
    "mos": 0.25,
    "kwaliteit": 50,
    "checks": {
@@ -1694,9 +1694,9 @@
     "verlagingen": 1,
     "diepste_verlaging": -0.514
    },
-   "upside": -0.0032,
-   "korting_tov_koop": -0.2524,
-   "yield_nu": 0.0333,
+   "upside": -0.0081,
+   "korting_tov_koop": -0.2561,
+   "yield_nu": 0.0331,
    "yoc_koop": 0.0446,
    "d0_norm": 1.29,
    "special_div": false,
@@ -1709,39 +1709,39 @@
     ],
     [
      2027,
-     2.0312
+     2.031
     ],
     [
      2028,
-     2.1407
+     2.1403
     ],
     [
      2029,
-     2.2561
+     2.2554
     ],
     [
      2030,
-     2.3777
+     2.3768
     ],
     [
      2031,
-     2.4898
+     2.4886
     ],
     [
      2032,
-     2.5903
+     2.5888
     ],
     [
      2033,
-     2.6772
+     2.6756
     ],
     [
      2034,
-     2.7489
+     2.7472
     ],
     [
      2035,
-     2.8039
+     2.8022
     ]
    ],
    "guidance_type": "payout",
@@ -1752,19 +1752,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-10",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 67,
+    "dagen_tot": 64,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "abnamro.com/en/investor-relations/information/dividend-policy-and-payments",
     "status": "verouderd"
    },
    "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": 0.0132,
+   "inkoop_rend": 0.0131,
    "netto_inkoop": 416666667,
    "g1_kaal": 0.04,
-   "houdbare_groei": 0.0424,
+   "houdbare_groei": 0.0423,
    "roe": 0.104090005,
-   "fair_laag": 37.531,
-   "fair_hoog": 59.985,
+   "fair_laag": 37.506,
+   "fair_hoog": 59.94,
    "payout_stabiel": 0.8079,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1773,13 +1773,13 @@
    "d0_netto": 1.29,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.973,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": true,
-   "fair_ri": 38.608,
-   "ri_overwinst": 4.651,
-   "fair_ddm": 46.778,
+   "fair_ri": 38.605,
+   "ri_overwinst": 4.648,
+   "fair_ddm": 46.745,
    "waardering_bron": "residual income (laagste van twee)",
    "bvps": 33.957,
    "ri_afwijking": 0.0,
@@ -1789,15 +1789,154 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 3.2,
+   "eps_nu": 3.18,
    "eps_fwd": 3.85457,
    "dekking_wpa": 2.99
+  },
+  {
+   "ticker": "ASRNL.AS",
+   "naam": "ASR Nederland N.V.",
+   "sector": "Financial Services",
+   "koers": 82.32,
+   "valuta": "EUR",
+   "d0": 3.23,
+   "g3": 0.0778,
+   "g5": 0.1051,
+   "payout": 0.66339993,
+   "beta": 0.468,
+   "cuts_sinds_2010": 0,
+   "div_hist": {
+    "2017": 1.27,
+    "2018": 2.28,
+    "2019": 1.79,
+    "2020": 1.96,
+    "2021": 2.1,
+    "2022": 2.58,
+    "2023": 2.8,
+    "2024": 2.97,
+    "2025": 3.23,
+    "2026": 3.53
+   },
+   "mcap": 16591560704,
+   "opgehaald": "2026-12-08T05:46:07+00:00",
+   "r": 0.0713,
+   "g1": 0.07,
+   "fair": 69.139,
+   "pv_div": 32.8,
+   "pv_terminal": 71.074,
+   "koopprijs": 60.151,
+   "mos": 0.13,
+   "kwaliteit": 90,
+   "checks": {
+    "payout": 0.43,
+    "fcf_dekking": "n.v.t. (financiele instelling)",
+    "netdebt_ebitda": -9.46,
+    "verlagingen": 0
+   },
+   "upside": -0.1601,
+   "korting_tov_koop": -0.2693,
+   "yield_nu": 0.0414,
+   "yoc_koop": 0.0567,
+   "d0_norm": 3.41,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     3.6487
+    ],
+    [
+     2027,
+     3.9041
+    ],
+    [
+     2028,
+     4.1774
+    ],
+    [
+     2029,
+     4.4698
+    ],
+    [
+     2030,
+     4.7827
+    ],
+    [
+     2031,
+     5.0697
+    ],
+    [
+     2032,
+     5.3231
+    ],
+    [
+     2033,
+     5.5361
+    ],
+    [
+     2034,
+     5.7022
+    ],
+    [
+     2035,
+     5.8162
+    ]
+   ],
+   "guidance_type": "groei",
+   "guidance_bron": "asrnederland.nl/investor-relations/aandeelhouders/dividendbeleid + dividendinfo.nl",
+   "guidance_notitie": "Progressief beleid met 'mid-to-high single digit' groei per jaar, aangekondigd na de Aegon NL-transactie en op de Capital Markets Day van 27 juni 2024 verlengd. Payout 45-55% van het netto operationeel resultaat; over 2025 uitgekomen op 43%. Boekjaar 2025: interim 1,27 + slot 2,14 = 3,41 (2024: 3,12). Winst per aandeel hier op het operationeel resultaat van 7,93 gezet, niet op de IFRS-winst van 2,16 - die laatste schommelt met marktwaarderingen en gaf ten onrechte een dekkingswaarschuwing. Voorwaarde: geen dividend als de solvabiliteit onder 140% zakt. Inkoop 175 mln in 2025, 225 mln voorzien in 2026.",
+   "agenda": {
+    "laatste_cijfers": null,
+    "laatste_soort": null,
+    "volgende_cijfers": "2027-02-17",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 71,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "asrnederland.nl/investor-relations/aandeelhouders/dividendbeleid + dividendinfo.nl",
+    "status": "vers"
+   },
+   "override_gewijzigd": "2026-08-15T11:50:50+00:00",
+   "inkoop_rend": -0.0029,
+   "netto_inkoop": -48666667,
+   "g1_kaal": 0.07,
+   "houdbare_groei": 0.0697,
+   "roe": 0.122250006,
+   "fair_laag": 81.478,
+   "fair_hoog": 136.157,
+   "payout_stabiel": 0.8364,
+   "land": "NL",
+   "bron_tarief": 0.15,
+   "bron_verlies": 0.0,
+   "bron_notitie": null,
+   "d0_netto": 3.41,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": false,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.77,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": true,
+   "fair_ri": 69.139,
+   "ri_overwinst": 17.162,
+   "fair_ddm": 103.874,
+   "waardering_bron": "residual income (laagste van twee)",
+   "bvps": 51.977,
+   "ri_afwijking": 0.0,
+   "ri_conflict": false,
+   "beta_regressie": 0.6103,
+   "beta_r2": 0.1743,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 7.93,
+   "eps_fwd": 7.93,
+   "dekking_wpa": 2.33
   },
   {
    "ticker": "HYDRA.AS",
    "naam": "Hydratec Industries NV",
    "sector": "Industrials",
-   "koers": 188.0,
+   "koers": 190.0,
    "valuta": "EUR",
    "d0": 6.0,
    "g3": 0.0887,
@@ -1824,14 +1963,14 @@
     "2025": 6.0,
     "2026": 68.0
    },
-   "mcap": 244371424,
-   "opgehaald": "2026-12-05T00:04:05+00:00",
+   "mcap": 246971120,
+   "opgehaald": "2026-12-08T05:46:26+00:00",
    "r": 0.0766,
    "g1": 0.0,
-   "fair": 153.938,
-   "pv_div": 55.103,
-   "pv_terminal": 98.835,
-   "koopprijs": 138.544,
+   "fair": 153.911,
+   "pv_div": 55.101,
+   "pv_terminal": 98.81,
+   "koopprijs": 138.52,
    "mos": 0.1,
    "kwaliteit": 100,
    "checks": {
@@ -1840,10 +1979,10 @@
     "netdebt_ebitda": -1.91,
     "verlagingen": 0
    },
-   "upside": -0.1812,
-   "korting_tov_koop": -0.2631,
-   "yield_nu": 0.0426,
-   "yoc_koop": 0.0577,
+   "upside": -0.1899,
+   "korting_tov_koop": -0.2709,
+   "yield_nu": 0.0421,
+   "yoc_koop": 0.0578,
    "d0_norm": 8.0,
    "special_div": false,
    "vlag": null,
@@ -1903,14 +2042,14 @@
     "guidance_bron": "Hydratec dividendaankondiging (betaald 21-05-2026) en halfjaarbericht 2026 (30-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.0,
    "houdbare_groei": 0.1267,
    "roe": 0.20299,
-   "fair_laag": 121.394,
-   "fair_hoog": 200.875,
+   "fair_laag": 121.375,
+   "fair_hoog": 200.833,
    "payout_stabiel": 0.9015,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -1919,13 +2058,13 @@
    "d0_netto": 8.0,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.875,
    "beta_herkomst": "sector",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 153.938,
+   "fair_ddm": 153.911,
    "waardering_bron": "dividendmodel",
    "bvps": 128.174,
    "ri_afwijking": null,
@@ -1940,149 +2079,10 @@
    "dekking_wpa": 2.66
   },
   {
-   "ticker": "ASRNL.AS",
-   "naam": "ASR Nederland N.V.",
-   "sector": "Financial Services",
-   "koers": 81.86,
-   "valuta": "EUR",
-   "d0": 3.23,
-   "g3": 0.0778,
-   "g5": 0.1051,
-   "payout": 0.66339993,
-   "beta": 0.468,
-   "cuts_sinds_2010": 0,
-   "div_hist": {
-    "2017": 1.27,
-    "2018": 2.28,
-    "2019": 1.79,
-    "2020": 1.96,
-    "2021": 2.1,
-    "2022": 2.58,
-    "2023": 2.8,
-    "2024": 2.97,
-    "2025": 3.23,
-    "2026": 3.53
-   },
-   "mcap": 16498847744,
-   "opgehaald": "2026-12-05T00:03:52+00:00",
-   "r": 0.0713,
-   "g1": 0.07,
-   "fair": 69.143,
-   "pv_div": 32.802,
-   "pv_terminal": 71.092,
-   "koopprijs": 60.154,
-   "mos": 0.13,
-   "kwaliteit": 90,
-   "checks": {
-    "payout": 0.43,
-    "fcf_dekking": "n.v.t. (financiele instelling)",
-    "netdebt_ebitda": -9.46,
-    "verlagingen": 0
-   },
-   "upside": -0.1554,
-   "korting_tov_koop": -0.2652,
-   "yield_nu": 0.0417,
-   "yoc_koop": 0.0567,
-   "d0_norm": 3.41,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     3.6487
-    ],
-    [
-     2027,
-     3.9041
-    ],
-    [
-     2028,
-     4.1774
-    ],
-    [
-     2029,
-     4.4698
-    ],
-    [
-     2030,
-     4.7827
-    ],
-    [
-     2031,
-     5.0697
-    ],
-    [
-     2032,
-     5.3231
-    ],
-    [
-     2033,
-     5.5361
-    ],
-    [
-     2034,
-     5.7022
-    ],
-    [
-     2035,
-     5.8162
-    ]
-   ],
-   "guidance_type": "groei",
-   "guidance_bron": "asrnederland.nl/investor-relations/aandeelhouders/dividendbeleid + dividendinfo.nl",
-   "guidance_notitie": "Progressief beleid met 'mid-to-high single digit' groei per jaar, aangekondigd na de Aegon NL-transactie en op de Capital Markets Day van 27 juni 2024 verlengd. Payout 45-55% van het netto operationeel resultaat; over 2025 uitgekomen op 43%. Boekjaar 2025: interim 1,27 + slot 2,14 = 3,41 (2024: 3,12). Winst per aandeel hier op het operationeel resultaat van 7,93 gezet, niet op de IFRS-winst van 2,16 - die laatste schommelt met marktwaarderingen en gaf ten onrechte een dekkingswaarschuwing. Voorwaarde: geen dividend als de solvabiliteit onder 140% zakt. Inkoop 175 mln in 2025, 225 mln voorzien in 2026.",
-   "agenda": {
-    "laatste_cijfers": null,
-    "laatste_soort": null,
-    "volgende_cijfers": "2027-02-17",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 74,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "asrnederland.nl/investor-relations/aandeelhouders/dividendbeleid + dividendinfo.nl",
-    "status": "vers"
-   },
-   "override_gewijzigd": "2026-08-15T11:50:50+00:00",
-   "inkoop_rend": -0.0029,
-   "netto_inkoop": -48666667,
-   "g1_kaal": 0.07,
-   "houdbare_groei": 0.0697,
-   "roe": 0.122250006,
-   "fair_laag": 81.492,
-   "fair_hoog": 136.187,
-   "payout_stabiel": 0.8364,
-   "land": "NL",
-   "bron_tarief": 0.15,
-   "bron_verlies": 0.0,
-   "bron_notitie": null,
-   "d0_netto": 3.41,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.77,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": true,
-   "fair_ri": 69.143,
-   "ri_overwinst": 17.166,
-   "fair_ddm": 103.894,
-   "waardering_bron": "residual income (laagste van twee)",
-   "bvps": 51.977,
-   "ri_afwijking": 0.0,
-   "ri_conflict": false,
-   "beta_regressie": 0.6103,
-   "beta_r2": 0.1743,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 7.93,
-   "eps_fwd": 7.93,
-   "dekking_wpa": 2.33
-  },
-  {
    "ticker": "CTPNV.AS",
    "naam": "CTP N.V.",
    "sector": "Real Estate",
-   "koers": 13.28,
+   "koers": 13.3,
    "valuta": "EUR",
    "d0": 0.61,
    "g3": 0.151,
@@ -2098,14 +2098,14 @@
     "2025": 0.61,
     "2026": 0.665
    },
-   "mcap": 6495939584,
-   "opgehaald": "2026-12-05T00:03:58+00:00",
+   "mcap": 6505722880,
+   "opgehaald": "2026-12-08T05:46:15+00:00",
    "r": 0.0766,
    "g1": 0.05,
-   "fair": 12.144,
-   "pv_div": 5.405,
-   "pv_terminal": 6.74,
-   "koopprijs": 8.525,
+   "fair": 12.142,
+   "pv_div": 5.404,
+   "pv_terminal": 6.738,
+   "koopprijs": 8.524,
    "mos": 0.298,
    "kwaliteit": 34,
    "checks": {
@@ -2114,8 +2114,8 @@
     "netdebt_ebitda": 12.58,
     "verlagingen": 0
    },
-   "upside": -0.0855,
-   "korting_tov_koop": -0.358,
+   "upside": -0.087,
+   "korting_tov_koop": -0.3591,
    "yield_nu": 0.0474,
    "yoc_koop": 0.0739,
    "d0_norm": 0.63,
@@ -2172,7 +2172,7 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-25",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 82,
+    "dagen_tot": 79,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "ctp.eu/investors - AVA 20 mei 2026, slotdividend 0,32 per aandeel",
     "status": "vers"
@@ -2183,8 +2183,8 @@
    "g1_kaal": 0.05,
    "houdbare_groei": 0.0164,
    "roe": 0.06333,
-   "fair_laag": 9.806,
-   "fair_hoog": 15.452,
+   "fair_laag": 9.805,
+   "fair_hoog": 15.449,
    "payout_stabiel": 0.6842,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -2193,13 +2193,13 @@
    "d0_netto": 0.63,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.876,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 12.144,
+   "fair_ddm": 12.142,
    "waardering_bron": "dividendmodel",
    "bvps": 18.149,
    "ri_afwijking": null,
@@ -2217,7 +2217,7 @@
    "ticker": "UNA.AS",
    "naam": "Unilever PLC",
    "sector": "Consumer Defensive",
-   "koers": 61.38,
+   "koers": 61.92,
    "valuta": "EUR",
    "d0": 2.0376,
    "g3": 0.0199,
@@ -2233,14 +2233,14 @@
     "2025": 2.0376,
     "2026": 1.8656
    },
-   "mcap": 132173717504,
-   "opgehaald": "2026-12-05T00:04:21+00:00",
+   "mcap": 133336530944,
+   "opgehaald": "2026-12-08T05:46:47+00:00",
    "r": 0.065,
-   "g1": 0.0419,
-   "fair": 45.802,
-   "pv_div": 16.346,
-   "pv_terminal": 29.456,
-   "koopprijs": 38.611,
+   "g1": 0.0418,
+   "fair": 45.769,
+   "pv_div": 16.338,
+   "pv_terminal": 29.431,
+   "koopprijs": 38.583,
    "mos": 0.157,
    "kwaliteit": 81,
    "checks": {
@@ -2249,10 +2249,10 @@
     "netdebt_ebitda": 2.41,
     "verlagingen": 0
    },
-   "upside": -0.2538,
-   "korting_tov_koop": -0.371,
-   "yield_nu": 0.0304,
-   "yoc_koop": 0.0483,
+   "upside": -0.2608,
+   "korting_tov_koop": -0.3769,
+   "yield_nu": 0.0301,
+   "yoc_koop": 0.0484,
    "d0_norm": 1.8656,
    "special_div": false,
    "vlag": null,
@@ -2260,43 +2260,43 @@
    "pad": [
     [
      2026,
-     1.9437
+     1.9435
     ],
     [
      2027,
-     2.0251
+     2.0247
     ],
     [
      2028,
-     2.1099
+     2.1093
     ],
     [
      2029,
-     2.1983
+     2.1974
     ],
     [
      2030,
-     2.2903
+     2.2892
     ],
     [
      2031,
-     2.3762
+     2.3748
     ],
     [
      2032,
-     2.455
+     2.4534
     ],
     [
      2033,
-     2.5255
+     2.5238
     ],
     [
      2034,
-     2.5871
+     2.5853
     ],
     [
      2035,
-     2.6388
+     2.637
     ]
    ],
    "guidance_type": "groei",
@@ -2307,19 +2307,19 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-02-11",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 68,
+    "dagen_tot": 65,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "unilever.com/investors/investor-centre/dividends - kwartaaldividend Q1 2026 vastgesteld op 0,4664 per aandeel Euronext Amsterdam",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0114,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0113,
    "netto_inkoop": 1508333333,
    "g1_kaal": 0.03,
-   "houdbare_groei": 0.0347,
+   "houdbare_groei": 0.0342,
    "roe": 0.31869,
-   "fair_laag": 36.191,
-   "fair_hoog": 59.603,
+   "fair_laag": 36.166,
+   "fair_hoog": 59.558,
    "payout_stabiel": 0.9372,
    "land": "GB",
    "bron_tarief": 0.0,
@@ -2328,13 +2328,13 @@
    "d0_netto": 1.8656,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.603,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 45.802,
+   "fair_ddm": 45.769,
    "waardering_bron": "dividendmodel",
    "bvps": 7.521,
    "ri_afwijking": null,
@@ -2352,7 +2352,7 @@
    "ticker": "AGN.AS",
    "naam": "Aegon Ltd.",
    "sector": "Financial Services",
-   "koers": 7.936,
+   "koers": 7.922,
    "valuta": "EUR",
    "d0": 0.38,
    "g3": 0.2386,
@@ -2387,14 +2387,14 @@
     "2025": 0.38,
     "2026": 0.42
    },
-   "mcap": 11559623680,
-   "opgehaald": "2026-12-05T00:03:46+00:00",
-   "r": 0.0818,
-   "g1": 0.144,
-   "fair": 7.005,
-   "pv_div": 5.046,
-   "pv_terminal": 10.773,
-   "koopprijs": 4.918,
+   "mcap": 11539231744,
+   "opgehaald": "2026-12-08T05:46:00+00:00",
+   "r": 0.0819,
+   "g1": 0.1441,
+   "fair": 7.004,
+   "pv_div": 5.049,
+   "pv_terminal": 10.779,
+   "koopprijs": 4.917,
    "mos": 0.298,
    "kwaliteit": 34,
    "checks": {
@@ -2403,10 +2403,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.786
    },
-   "upside": -0.1173,
-   "korting_tov_koop": -0.3804,
-   "yield_nu": 0.0504,
-   "yoc_koop": 0.0813,
+   "upside": -0.1159,
+   "korting_tov_koop": -0.3793,
+   "yield_nu": 0.0505,
+   "yoc_koop": 0.0814,
    "d0_norm": 0.4,
    "special_div": false,
    "vlag": null,
@@ -2418,39 +2418,39 @@
     ],
     [
      2027,
-     0.5235
+     0.5236
     ],
     [
      2028,
-     0.5988
+     0.599
     ],
     [
      2029,
-     0.685
+     0.6853
     ],
     [
      2030,
-     0.7837
+     0.7841
     ],
     [
      2031,
-     0.8771
+     0.8776
     ],
     [
      2032,
-     0.9598
+     0.9605
     ],
     [
      2033,
-     1.0266
+     1.0274
     ],
     [
      2034,
-     1.0726
+     1.0734
     ],
     [
      2035,
-     1.0941
+     1.0949
     ]
    ],
    "guidance_type": "groei",
@@ -2461,19 +2461,19 @@
     "laatste_soort": "jaarcijfers",
     "volgende_cijfers": "2027-02-18",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 75,
+    "dagen_tot": 72,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "aegon.com Group Dividend Policy (pdf, januari 2024) + dividendhistorie",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0734,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0735,
    "netto_inkoop": 848666667,
    "g1_kaal": 0.06,
    "houdbare_groei": -0.0667,
    "roe": 0.110690005,
-   "fair_laag": 12.486,
-   "fair_hoog": 20.595,
+   "fair_laag": 12.493,
+   "fair_hoog": 20.605,
    "payout_stabiel": 0.8193,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -2482,13 +2482,13 @@
    "d0_netto": 0.4,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.98,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": true,
-   "fair_ri": 7.005,
-   "ri_overwinst": 1.001,
-   "fair_ddm": 15.819,
+   "fair_ri": 7.004,
+   "ri_overwinst": 1.0,
+   "fair_ddm": 15.827,
    "waardering_bron": "residual income (laagste van twee)",
    "bvps": 6.004,
    "ri_afwijking": 0.0,
@@ -2503,10 +2503,157 @@
    "dekking_wpa": 2.45
   },
   {
+   "ticker": "KENDR.AS",
+   "naam": "Kendrion N.V.",
+   "sector": "Industrials",
+   "koers": 18.4,
+   "valuta": "EUR",
+   "d0": 1.45,
+   "g3": 0.2809,
+   "g5": null,
+   "payout": 0.6195,
+   "beta": 0.908,
+   "cuts_sinds_2010": 2,
+   "div_hist": {
+    "2001": 3.7614,
+    "2008": 0.38,
+    "2009": 0.97,
+    "2011": 0.59,
+    "2012": 0.62,
+    "2013": 0.58,
+    "2014": 0.55,
+    "2015": 0.78,
+    "2016": 0.78,
+    "2017": 0.78,
+    "2018": 0.87,
+    "2019": 0.87,
+    "2021": 0.4,
+    "2022": 0.69,
+    "2023": 0.72,
+    "2024": 0.45,
+    "2025": 1.45,
+    "2026": 0.7
+   },
+   "mcap": 278884160,
+   "opgehaald": "2026-12-08T05:46:29+00:00",
+   "r": 0.0767,
+   "g1": 0.0347,
+   "fair": 15.471,
+   "pv_div": 5.612,
+   "pv_terminal": 9.859,
+   "koopprijs": 11.093,
+   "mos": 0.283,
+   "kwaliteit": 39,
+   "checks": {
+    "payout": 0.609,
+    "netdebt_ebitda": 1.14,
+    "verlagingen": 2,
+    "diepste_verlaging": -0.54
+   },
+   "upside": -0.1592,
+   "korting_tov_koop": -0.3971,
+   "yield_nu": 0.038,
+   "yoc_koop": 0.0631,
+   "d0_norm": 0.7,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     0.7243
+    ],
+    [
+     2027,
+     0.7494
+    ],
+    [
+     2028,
+     0.7753
+    ],
+    [
+     2029,
+     0.8022
+    ],
+    [
+     2030,
+     0.83
+    ],
+    [
+     2031,
+     0.8563
+    ],
+    [
+     2032,
+     0.881
+    ],
+    [
+     2033,
+     0.9038
+    ],
+    [
+     2034,
+     0.9245
+    ],
+    [
+     2035,
+     0.943
+    ]
+   ],
+   "guidance_type": "groei",
+   "guidance_bron": "Kendrion persbericht jaarcijfers 2025 (27-02-2026), dividend betaald 22-04-2026",
+   "guidance_notitie": "Boekjaar 2025: 0,70 per aandeel in contanten, betaald op 22 april 2026. Dat is 61% van de genormaliseerde nettowinst voor amortisatie van 1,15 per aandeel (2024: 0,76). Uit het jaarbericht: omzet 245,5 mln (-1%, maar +8% in Q4), aangepaste ebitda 38,1 mln met marge 15,5% - daarmee is het margedoel van 15-18% een jaar eerder gehaald dan gepland. Nettowinst 19,5 mln tegen een verlies van 4,5 mln in 2024. Nettoschuld teruggebracht naar iets meer dan 30 mln, van 103 mln eind 2024. Er loopt een inkoopprogramma van 10 mln, waarvan circa 7 mln was uitgevoerd. APART GEHOUDEN: in november 2025 is een speciaal dividend uitgekeerd na de verkoop van de Chinese activiteiten. Dat is eenmalig en zit hier niet in. Doelen: omzetgroei 5-8% per jaar afhankelijk van de markt, ebitda-marge 15-18%, rendement op investeringen 23-27%; de CEO rekent op verdere winstgroei in 2026. Groei 3% is mijn eigen aanname, ruim onder de eigen omzetdoelstelling omdat dit een cyclische toeleverancier is die in 2024 nog verlies leed. De halfjaarcijfers 2026 verschijnen pas op 26 augustus 2026 en konden hier dus niet in.",
+   "agenda": {
+    "laatste_cijfers": "2017-11-08",
+    "laatste_soort": "Q3",
+    "volgende_cijfers": null,
+    "volgende_soort": null,
+    "dagen_tot": null,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "Kendrion persbericht jaarcijfers 2025 (27-02-2026), dividend betaald 22-04-2026",
+    "status": "vers"
+   },
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0045,
+   "netto_inkoop": 1250000,
+   "g1_kaal": 0.03,
+   "houdbare_groei": 0.0356,
+   "roe": 0.112040006,
+   "fair_laag": 12.243,
+   "fair_hoog": 20.107,
+   "payout_stabiel": 0.8215,
+   "land": "NL",
+   "bron_tarief": 0.15,
+   "bron_verlies": 0.0,
+   "bron_notitie": null,
+   "d0_netto": 0.7,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": false,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.877,
+   "beta_herkomst": "eigen",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 15.471,
+   "waardering_bron": "dividendmodel",
+   "bvps": 9.98,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 0.809,
+   "beta_r2": 0.2057,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 1.15,
+   "eps_fwd": 1.15,
+   "dekking_wpa": 1.64
+  },
+  {
    "ticker": "HEIO.AS",
    "naam": "Heineken Holding N.V.",
    "sector": "Consumer Defensive",
-   "koers": 83.5,
+   "koers": 84.25,
    "valuta": "EUR",
    "d0": 1.91,
    "g3": 0.0937,
@@ -2538,14 +2685,14 @@
     "2025": 1.91,
     "2026": 2.0867
    },
-   "mcap": 22769328128,
-   "opgehaald": "2026-12-05T00:04:04+00:00",
+   "mcap": 22973843456,
+   "opgehaald": "2026-12-08T05:46:24+00:00",
    "r": 0.0701,
-   "g1": 0.065,
-   "fair": 56.753,
-   "pv_div": 17.986,
-   "pv_terminal": 38.766,
-   "koopprijs": 50.226,
+   "g1": 0.0648,
+   "fair": 56.669,
+   "pv_div": 17.968,
+   "pv_terminal": 38.701,
+   "koopprijs": 50.152,
    "mos": 0.115,
    "kwaliteit": 95,
    "checks": {
@@ -2554,10 +2701,10 @@
     "netdebt_ebitda": 3.13,
     "verlagingen": 0
    },
-   "upside": -0.3203,
-   "korting_tov_koop": -0.3985,
-   "yield_nu": 0.0228,
-   "yoc_koop": 0.0378,
+   "upside": -0.3274,
+   "korting_tov_koop": -0.4047,
+   "yield_nu": 0.0226,
+   "yoc_koop": 0.0379,
    "d0_norm": 1.9,
    "special_div": false,
    "vlag": null,
@@ -2565,43 +2712,43 @@
    "pad": [
     [
      2026,
-     2.0236
+     2.0231
     ],
     [
      2027,
-     2.1551
+     2.1543
     ],
     [
      2028,
-     2.2953
+     2.2939
     ],
     [
      2029,
-     2.4445
+     2.4425
     ],
     [
      2030,
-     2.6035
+     2.6008
     ],
     [
      2031,
-     2.7494
+     2.7461
     ],
     [
      2032,
-     2.8786
+     2.8749
     ],
     [
      2033,
-     2.9881
+     2.9839
     ],
     [
      2034,
-     3.0747
+     3.0703
     ],
     [
      2035,
-     3.1362
+     3.1317
     ]
    ],
    "guidance_type": "groei",
@@ -2612,19 +2759,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-10",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 67,
+    "dagen_tot": 64,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "heinekenholding.com/investors/share-information/dividend + AVA 23 april 2026",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0235,
+   "inkoop_rend": 0.0233,
    "netto_inkoop": 535000000,
    "g1_kaal": 0.04,
-   "houdbare_groei": 0.0135,
+   "houdbare_groei": 0.0131,
    "roe": 0.12321,
-   "fair_laag": 44.51,
-   "fair_hoog": 74.405,
+   "fair_laag": 44.445,
+   "fair_hoog": 74.292,
    "payout_stabiel": 0.8377,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -2633,13 +2780,13 @@
    "d0_netto": 1.9,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.746,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 56.753,
+   "fair_ddm": 56.669,
    "waardering_bron": "dividendmodel",
    "bvps": 33.346,
    "ri_afwijking": null,
@@ -2654,459 +2801,10 @@
    "dekking_wpa": 2.41
   },
   {
-   "ticker": "KENDR.AS",
-   "naam": "Kendrion N.V.",
-   "sector": "Industrials",
-   "koers": 18.58,
-   "valuta": "EUR",
-   "d0": 1.45,
-   "g3": 0.2809,
-   "g5": null,
-   "payout": 0.6195,
-   "beta": 0.908,
-   "cuts_sinds_2010": 2,
-   "div_hist": {
-    "2001": 3.7614,
-    "2008": 0.38,
-    "2009": 0.97,
-    "2011": 0.59,
-    "2012": 0.62,
-    "2013": 0.58,
-    "2014": 0.55,
-    "2015": 0.78,
-    "2016": 0.78,
-    "2017": 0.78,
-    "2018": 0.87,
-    "2019": 0.87,
-    "2021": 0.4,
-    "2022": 0.69,
-    "2023": 0.72,
-    "2024": 0.45,
-    "2025": 1.45,
-    "2026": 0.7
-   },
-   "mcap": 281612384,
-   "opgehaald": "2026-12-05T00:04:08+00:00",
-   "r": 0.0767,
-   "g1": 0.0346,
-   "fair": 15.464,
-   "pv_div": 5.609,
-   "pv_terminal": 9.855,
-   "koopprijs": 11.088,
-   "mos": 0.283,
-   "kwaliteit": 39,
-   "checks": {
-    "payout": 0.609,
-    "netdebt_ebitda": 1.14,
-    "verlagingen": 2,
-    "diepste_verlaging": -0.54
-   },
-   "upside": -0.1677,
-   "korting_tov_koop": -0.4032,
-   "yield_nu": 0.0377,
-   "yoc_koop": 0.0631,
-   "d0_norm": 0.7,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     0.7242
-    ],
-    [
-     2027,
-     0.7492
-    ],
-    [
-     2028,
-     0.7751
-    ],
-    [
-     2029,
-     0.8019
-    ],
-    [
-     2030,
-     0.8296
-    ],
-    [
-     2031,
-     0.8558
-    ],
-    [
-     2032,
-     0.8804
-    ],
-    [
-     2033,
-     0.9032
-    ],
-    [
-     2034,
-     0.9238
-    ],
-    [
-     2035,
-     0.9423
-    ]
-   ],
-   "guidance_type": "groei",
-   "guidance_bron": "Kendrion persbericht jaarcijfers 2025 (27-02-2026), dividend betaald 22-04-2026",
-   "guidance_notitie": "Boekjaar 2025: 0,70 per aandeel in contanten, betaald op 22 april 2026. Dat is 61% van de genormaliseerde nettowinst voor amortisatie van 1,15 per aandeel (2024: 0,76). Uit het jaarbericht: omzet 245,5 mln (-1%, maar +8% in Q4), aangepaste ebitda 38,1 mln met marge 15,5% - daarmee is het margedoel van 15-18% een jaar eerder gehaald dan gepland. Nettowinst 19,5 mln tegen een verlies van 4,5 mln in 2024. Nettoschuld teruggebracht naar iets meer dan 30 mln, van 103 mln eind 2024. Er loopt een inkoopprogramma van 10 mln, waarvan circa 7 mln was uitgevoerd. APART GEHOUDEN: in november 2025 is een speciaal dividend uitgekeerd na de verkoop van de Chinese activiteiten. Dat is eenmalig en zit hier niet in. Doelen: omzetgroei 5-8% per jaar afhankelijk van de markt, ebitda-marge 15-18%, rendement op investeringen 23-27%; de CEO rekent op verdere winstgroei in 2026. Groei 3% is mijn eigen aanname, ruim onder de eigen omzetdoelstelling omdat dit een cyclische toeleverancier is die in 2024 nog verlies leed. De halfjaarcijfers 2026 verschijnen pas op 26 augustus 2026 en konden hier dus niet in.",
-   "agenda": {
-    "laatste_cijfers": "2017-11-08",
-    "laatste_soort": "Q3",
-    "volgende_cijfers": null,
-    "volgende_soort": null,
-    "dagen_tot": null,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "Kendrion persbericht jaarcijfers 2025 (27-02-2026), dividend betaald 22-04-2026",
-    "status": "vers"
-   },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0044,
-   "netto_inkoop": 1250000,
-   "g1_kaal": 0.03,
-   "houdbare_groei": 0.0356,
-   "roe": 0.112040006,
-   "fair_laag": 12.238,
-   "fair_hoog": 20.098,
-   "payout_stabiel": 0.8215,
-   "land": "NL",
-   "bron_tarief": 0.15,
-   "bron_verlies": 0.0,
-   "bron_notitie": null,
-   "d0_netto": 0.7,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.877,
-   "beta_herkomst": "eigen",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 15.464,
-   "waardering_bron": "dividendmodel",
-   "bvps": 9.98,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 0.809,
-   "beta_r2": 0.2057,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 1.15,
-   "eps_fwd": 1.15,
-   "dekking_wpa": 1.64
-  },
-  {
-   "ticker": "RAND.AS",
-   "naam": "Randstad N.V.",
-   "sector": "Industrials",
-   "koers": 42.34,
-   "valuta": "EUR",
-   "d0": 1.62,
-   "g3": -0.3132,
-   "g5": null,
-   "payout": 0.8351,
-   "beta": 0.931,
-   "cuts_sinds_2010": 1,
-   "div_hist": {
-    "2001": 0.5,
-    "2002": 0.32468,
-    "2003": 0.36391,
-    "2004": 0.25,
-    "2005": 0.66,
-    "2006": 0.84,
-    "2007": 1.25,
-    "2008": 1.25,
-    "2011": 1.18,
-    "2012": 1.25,
-    "2013": 1.25,
-    "2014": 0.95,
-    "2015": 1.29,
-    "2016": 1.68,
-    "2017": 1.89,
-    "2018": 2.76,
-    "2019": 3.38,
-    "2021": 3.24,
-    "2022": 5.0,
-    "2023": 2.85,
-    "2024": 3.55,
-    "2025": 1.62,
-    "2026": 1.62
-   },
-   "mcap": 7428580864,
-   "opgehaald": "2026-12-05T00:04:16+00:00",
-   "r": 0.0778,
-   "g1": 0.022,
-   "fair": 30.653,
-   "pv_div": 12.217,
-   "pv_terminal": 18.436,
-   "koopprijs": 23.818,
-   "mos": 0.223,
-   "kwaliteit": 59,
-   "checks": {
-    "payout": 0.643,
-    "fcf_dekking": 1.34,
-    "netdebt_ebitda": 2.36,
-    "verlagingen": 1,
-    "diepste_verlaging": -0.544
-   },
-   "upside": -0.276,
-   "korting_tov_koop": -0.4375,
-   "yield_nu": 0.0383,
-   "yoc_koop": 0.068,
-   "d0_norm": 1.62,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     1.6556
-    ],
-    [
-     2027,
-     1.692
-    ],
-    [
-     2028,
-     1.7291
-    ],
-    [
-     2029,
-     1.7671
-    ],
-    [
-     2030,
-     1.806
-    ],
-    [
-     2031,
-     1.8449
-    ],
-    [
-     2032,
-     1.884
-    ],
-    [
-     2033,
-     1.9232
-    ],
-    [
-     2034,
-     1.9624
-    ],
-    [
-     2035,
-     2.0017
-    ]
-   ],
-   "guidance_type": null,
-   "guidance_bron": "randstad.com/investor-relations - dividendvoorstel februari 2026, jaarcijfers 2025",
-   "guidance_notitie": "Bodemdividend van 1,62 per aandeel sinds 2018, payout-beleid 40-55% van de aangepaste nettowinst. Over boekjaar 2025 exact het minimum: 1,62 (geen speciaal dividend). Winst per aandeel 2025: 2,52 (2024: 2,30), payout 64%. Extra uitkeringen - speciaal dividend of inkoop - alleen als de nettoschuld/ebitda onder 1,0 blijft; over 2024 was dat 1,27 extra. Groei op nul gezet: het reguliere dividend staat al acht jaar stil en de extra's zijn per definitie incidenteel, dus horen niet als structurele groei in dit model. Het model leidde eerder -31% groei af doordat het weggevallen speciale dividenden als een daling las.",
-   "agenda": {
-    "laatste_cijfers": "2026-10-20",
-    "laatste_soort": "Q3",
-    "volgende_cijfers": "2027-02-17",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 74,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "randstad.com/investor-relations - dividendvoorstel februari 2026, jaarcijfers 2025",
-    "status": "verouderd"
-   },
-   "override_gewijzigd": "2026-08-15T12:12:09+00:00",
-   "inkoop_rend": 0.0215,
-   "netto_inkoop": 159666667,
-   "g1_kaal": 0.0,
-   "houdbare_groei": -0.0101,
-   "roe": 0.08777001,
-   "fair_laag": 24.446,
-   "fair_hoog": 39.529,
-   "payout_stabiel": 0.7721,
-   "land": "NL",
-   "bron_tarief": 0.15,
-   "bron_verlies": 0.0,
-   "bron_notitie": null,
-   "d0_netto": 1.62,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.9,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 30.653,
-   "waardering_bron": "dividendmodel",
-   "bvps": 22.938,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 0.8503,
-   "beta_r2": 0.1948,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 2.52,
-   "eps_fwd": 2.52,
-   "dekking_wpa": 1.56
-  },
-  {
-   "ticker": "SBMO.AS",
-   "naam": "SBM Offshore N.V.",
-   "sector": "Energy",
-   "koers": 36.22,
-   "valuta": "EUR",
-   "d0": 0.8606,
-   "g3": -0.0198,
-   "g5": 0.0293,
-   "payout": 0.1093,
-   "beta": 0.628,
-   "cuts_sinds_2010": 2,
-   "div_hist": {
-    "2004": 0.2919,
-    "2005": 0.33115,
-    "2006": 0.63286,
-    "2007": 0.55927,
-    "2008": 0.58969,
-    "2009": 0.4213,
-    "2010": 0.48077,
-    "2011": 0.47096,
-    "2016": 0.19391,
-    "2017": 0.21238,
-    "2018": 0.2019,
-    "2019": 0.3302,
-    "2020": 0.745,
-    "2021": 0.7439,
-    "2022": 0.9137,
-    "2023": 0.9959,
-    "2024": 0.7651,
-    "2025": 0.8606,
-    "2026": 1.0084
-   },
-   "mcap": 5944627200,
-   "opgehaald": "2026-12-05T00:04:17+00:00",
-   "r": 0.072,
-   "g1": 0.0465,
-   "fair": 26.374,
-   "pv_div": 8.642,
-   "pv_terminal": 17.731,
-   "koopprijs": 20.334,
-   "mos": 0.229,
-   "kwaliteit": 57,
-   "checks": {
-    "payout": 0.109,
-    "fcf_dekking": 12.55,
-    "netdebt_ebitda": 3.26,
-    "verlagingen": 2,
-    "diepste_verlaging": -0.549
-   },
-   "upside": -0.2718,
-   "korting_tov_koop": -0.4386,
-   "yield_nu": 0.0276,
-   "yoc_koop": 0.0492,
-   "d0_norm": 1.0,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     1.0465
-    ],
-    [
-     2027,
-     1.0952
-    ],
-    [
-     2028,
-     1.1462
-    ],
-    [
-     2029,
-     1.1995
-    ],
-    [
-     2030,
-     1.2554
-    ],
-    [
-     2031,
-     1.3071
-    ],
-    [
-     2032,
-     1.3541
-    ],
-    [
-     2033,
-     1.3955
-    ],
-    [
-     2034,
-     1.4308
-    ],
-    [
-     2035,
-     1.4595
-    ]
-   ],
-   "guidance_type": "groei",
-   "guidance_bron": "SBM Offshore jaarcijfers 2025 (26-02-2026), Q1-update (07-05-2026) en halfjaarcijfers 2026",
-   "guidance_notitie": "Beleid herzien naar halfjaarlijkse uitkering. Over boekjaar 2025 alleen 100 mln USD (0,5009 per aandeel, betaald 13-05-2026); daarbovenop een interim over H1 2026 van 100 mln USD (0,5075 per aandeel, betaald 03-09-2026). De ingevoerde 1,00 is dus de nieuwe jaarlijkse loopsnelheid van twee halfjaarlijkse uitkeringen, niet het boekjaartotaal 2025 - anders halveert de basis. Beleid: een stabiele jaarlijkse uitkering die over de tijd groeit, met minimaal 2,1 mld USD naar aandeelhouders in de zes jaar tot 2031. Inkoopprogramma van 270 mln USD, aandelen worden ingetrokken; bij de halfjaarcijfers was dat circa 44% voltooid. De omzetguidance voor 2026 is in stappen verhoogd van 6,5 mld naar circa 7,6 mld USD en de ebitda naar circa 1,9 mld. Nettoschuld daalde 43% na de verkoop van FPSO ONE GUYANA. SBM is in maart 2026 opgenomen in de AEX. Groei 3% is mijn eigen aanname bij 'groeit over de tijd'. Let op: de uitkering luidt in dollars, dus het bedrag in euro beweegt mee met de wisselkoers. OPEN PUNT 18-08-2026: SBM Offshore rapporteert de winst in dollars en het dividend in euro's; de payout-check in de kwaliteitsscore vermengt nu een euro-dividend met een winst per aandeel uit de databron waarvan de valuta niet apart geverifieerd is. Bewust GEEN wpa vastgezet totdat dat is uitgezocht - de huidige payout van 11% in de score kan te optimistisch zijn.",
-   "agenda": {
-    "laatste_cijfers": "2011-03-04",
-    "laatste_soort": "jaarcijfers",
-    "volgende_cijfers": "2027-02-18",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 75,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "SBM Offshore jaarcijfers 2025 (26-02-2026), Q1-update (07-05-2026) en halfjaarcijfers 2026",
-    "status": "vers"
-   },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0158,
-   "netto_inkoop": 93666667,
-   "g1_kaal": 0.03,
-   "houdbare_groei": 0.1381,
-   "roe": 0.18027,
-   "fair_laag": 20.711,
-   "fair_hoog": 34.54,
-   "payout_stabiel": 0.8891,
-   "land": "NL",
-   "bron_tarief": 0.15,
-   "bron_verlies": 0.0,
-   "bron_notitie": null,
-   "d0_netto": 1.0,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.783,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 26.374,
-   "waardering_bron": "dividendmodel",
-   "bvps": 23.980347,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 0.702,
-   "beta_r2": 0.1484,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 4.57,
-   "eps_fwd": 3.7157965,
-   "dekking_wpa": 4.57
-  },
-  {
    "ticker": "NEDAP.AS",
    "naam": "Nedap N.V.",
    "sector": "Technology",
-   "koers": 93.5,
+   "koers": 92.2,
    "valuta": "EUR",
    "d0": 3.2,
    "g3": 0.0217,
@@ -3143,14 +2841,14 @@
     "2025": 3.2,
     "2026": 3.7
    },
-   "mcap": 618095424,
-   "opgehaald": "2026-12-05T00:04:10+00:00",
+   "mcap": 609501568,
+   "opgehaald": "2026-12-08T05:46:32+00:00",
    "r": 0.0711,
    "g1": 0.03,
-   "fair": 67.348,
-   "pv_div": 29.851,
-   "pv_terminal": 37.498,
-   "koopprijs": 52.33,
+   "fair": 67.337,
+   "pv_div": 29.849,
+   "pv_terminal": 37.488,
+   "koopprijs": 52.321,
    "mos": 0.223,
    "kwaliteit": 59,
    "checks": {
@@ -3159,9 +2857,9 @@
     "netdebt_ebitda": 0.02,
     "verlagingen": 0
    },
-   "upside": -0.2797,
-   "korting_tov_koop": -0.4403,
-   "yield_nu": 0.0396,
+   "upside": -0.2697,
+   "korting_tov_koop": -0.4325,
+   "yield_nu": 0.0401,
    "yoc_koop": 0.0707,
    "d0_norm": 3.7,
    "special_div": false,
@@ -3222,14 +2920,14 @@
     "guidance_bron": "Nedap jaarcijfers 2025 (24-02-2026) en halfjaarcijfers 2026",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": -0.0027,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": -0.0028,
    "netto_inkoop": -1678000,
    "g1_kaal": 0.03,
    "houdbare_groei": 0.0018,
    "roe": 0.36967,
-   "fair_laag": 54.28,
-   "fair_hoog": 85.871,
+   "fair_laag": 54.272,
+   "fair_hoog": 85.854,
    "payout_stabiel": 0.9459,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -3238,13 +2936,13 @@
    "d0_netto": 3.7,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.765,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 67.348,
+   "fair_ddm": 67.337,
    "waardering_bron": "dividendmodel",
    "bvps": 12.113,
    "ri_afwijking": null,
@@ -3259,166 +2957,312 @@
    "dekking_wpa": 1.01
   },
   {
-   "ticker": "VPK.AS",
-   "naam": "Koninklijke Vopak N.V.",
+   "ticker": "SBMO.AS",
+   "naam": "SBM Offshore N.V.",
    "sector": "Energy",
-   "koers": 56.0,
+   "koers": 36.3,
    "valuta": "EUR",
-   "d0": 1.6,
-   "g3": 0.0858,
-   "g5": 0.0683,
-   "payout": 0.4369,
-   "beta": 0.695,
-   "cuts_sinds_2010": 0,
+   "d0": 0.8606,
+   "g3": -0.0198,
+   "g5": 0.0293,
+   "payout": 0.1093,
+   "beta": 0.628,
+   "cuts_sinds_2010": 2,
    "div_hist": {
-    "2000": 0.605,
-    "2001": 0.625,
-    "2003": 0.25,
-    "2004": 0.25,
-    "2005": 0.25,
-    "2006": 0.3,
-    "2007": 0.375,
-    "2008": 0.475,
-    "2009": 0.55,
-    "2010": 0.625,
-    "2011": 0.7,
-    "2012": 0.8,
-    "2013": 0.88,
-    "2014": 0.9,
-    "2015": 0.9,
-    "2016": 1.0,
-    "2017": 1.05,
-    "2018": 1.05,
-    "2019": 1.1,
-    "2020": 1.15,
-    "2021": 1.2,
-    "2022": 1.25,
-    "2023": 1.3,
-    "2024": 1.5,
-    "2025": 1.6,
-    "2026": 2.52
+    "2004": 0.2919,
+    "2005": 0.33115,
+    "2006": 0.63286,
+    "2007": 0.55927,
+    "2008": 0.58969,
+    "2009": 0.4197,
+    "2010": 0.48077,
+    "2011": 0.47096,
+    "2016": 0.19318,
+    "2017": 0.21158,
+    "2018": 0.2019,
+    "2019": 0.3302,
+    "2020": 0.745,
+    "2021": 0.7439,
+    "2022": 0.9137,
+    "2023": 0.9959,
+    "2024": 0.7651,
+    "2025": 0.8606,
+    "2026": 1.0084
    },
-   "mcap": 6381827584,
-   "opgehaald": "2026-12-05T00:04:22+00:00",
-   "r": 0.0688,
-   "g1": 0.0634,
-   "fair": 41.544,
-   "pv_div": 17.027,
-   "pv_terminal": 24.517,
-   "koopprijs": 31.158,
-   "mos": 0.25,
-   "kwaliteit": 50,
+   "mcap": 5957756928,
+   "opgehaald": "2026-12-08T05:46:42+00:00",
+   "r": 0.072,
+   "g1": 0.0464,
+   "fair": 26.352,
+   "pv_div": 8.638,
+   "pv_terminal": 17.714,
+   "koopprijs": 20.317,
+   "mos": 0.229,
+   "kwaliteit": 57,
    "checks": {
-    "payout": 0.529,
-    "netdebt_ebitda": 4.41,
-    "verlagingen": 0,
-    "plafond": "schuld boven 4x ebitda",
-    "zonder_plafond": 57
+    "payout": 0.109,
+    "fcf_dekking": 12.55,
+    "netdebt_ebitda": 3.26,
+    "verlagingen": 2,
+    "diepste_verlaging": -0.551
    },
-   "upside": -0.2581,
-   "korting_tov_koop": -0.4436,
-   "yield_nu": 0.0321,
-   "yoc_koop": 0.0578,
-   "d0_norm": 1.8,
+   "upside": -0.274,
+   "korting_tov_koop": -0.4403,
+   "yield_nu": 0.0275,
+   "yoc_koop": 0.0492,
+   "d0_norm": 1.0,
    "special_div": false,
    "vlag": null,
    "handmatig": true,
    "pad": [
     [
      2026,
-     1.9141
+     1.0464
     ],
     [
      2027,
-     2.0355
+     1.095
     ],
     [
      2028,
-     2.1645
+     1.1459
     ],
     [
      2029,
-     2.3017
+     1.1991
     ],
     [
      2030,
-     2.4476
+     1.2547
     ],
     [
      2031,
-     2.5815
+     1.3063
     ],
     [
      2032,
-     2.7004
+     1.3532
     ],
     [
      2033,
-     2.8013
+     1.3946
     ],
     [
      2034,
-     2.8816
+     1.4298
     ],
     [
      2035,
-     2.9392
+     1.4584
     ]
    ],
    "guidance_type": "groei",
-   "guidance_bron": "vopak.com/investors - jaarcijfers 2025, nieuw kapitaalbeleid april 2026",
-   "guidance_notitie": "Boekjaar 2025: 1,80 per aandeel, een recordniveau en de zevende verhoging op rij. Beleid: 25-75% van de nettowinst als cashdividend, feitelijk rond 45-50%, met stabiel tot groeiend als doel. Aangescherpt kapitaalbeleid: tot en met 2030 circa 1,7 mld uitkeren aan aandeelhouders met een jaarlijks stijgend dividend, plus een inkoopprogramma van 500 mln. Vanaf 2026 halfjaarlijkse uitkering in plaats van jaarlijks; eerste interim 0,72. H1 2026: winst per aandeel 1,63 tegen 2,74 een jaar eerder, maar dat vergelijkingscijfer was opgestuwd door een boekwinst; bezettingsgraad 91% en de vrije kasstroom wordt op circa 820 mln geraamd. Winst per aandeel op 3,40 gezet, de verwachting voor 2026. Groei 4% als eigen aanname.",
+   "guidance_bron": "SBM Offshore jaarcijfers 2025 (26-02-2026), Q1-update (07-05-2026) en halfjaarcijfers 2026",
+   "guidance_notitie": "Beleid herzien naar halfjaarlijkse uitkering. Over boekjaar 2025 alleen 100 mln USD (0,5009 per aandeel, betaald 13-05-2026); daarbovenop een interim over H1 2026 van 100 mln USD (0,5075 per aandeel, betaald 03-09-2026). De ingevoerde 1,00 is dus de nieuwe jaarlijkse loopsnelheid van twee halfjaarlijkse uitkeringen, niet het boekjaartotaal 2025 - anders halveert de basis. Beleid: een stabiele jaarlijkse uitkering die over de tijd groeit, met minimaal 2,1 mld USD naar aandeelhouders in de zes jaar tot 2031. Inkoopprogramma van 270 mln USD, aandelen worden ingetrokken; bij de halfjaarcijfers was dat circa 44% voltooid. De omzetguidance voor 2026 is in stappen verhoogd van 6,5 mld naar circa 7,6 mld USD en de ebitda naar circa 1,9 mld. Nettoschuld daalde 43% na de verkoop van FPSO ONE GUYANA. SBM is in maart 2026 opgenomen in de AEX. Groei 3% is mijn eigen aanname bij 'groeit over de tijd'. Let op: de uitkering luidt in dollars, dus het bedrag in euro beweegt mee met de wisselkoers. OPEN PUNT 18-08-2026: SBM Offshore rapporteert de winst in dollars en het dividend in euro's; de payout-check in de kwaliteitsscore vermengt nu een euro-dividend met een winst per aandeel uit de databron waarvan de valuta niet apart geverifieerd is. Bewust GEEN wpa vastgezet totdat dat is uitgezocht - de huidige payout van 11% in de score kan te optimistisch zijn.",
    "agenda": {
-    "laatste_cijfers": "2026-07-29",
-    "laatste_soort": "halfjaarcijfers",
-    "volgende_cijfers": "2027-02-17",
+    "laatste_cijfers": "2011-03-04",
+    "laatste_soort": "jaarcijfers",
+    "volgende_cijfers": "2027-02-18",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 74,
+    "dagen_tot": 72,
     "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "vopak.com/investors - jaarcijfers 2025, nieuw kapitaalbeleid april 2026",
+    "guidance_bron": "SBM Offshore jaarcijfers 2025 (26-02-2026), Q1-update (07-05-2026) en halfjaarcijfers 2026",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.022,
-   "netto_inkoop": 140300000,
-   "g1_kaal": 0.04,
-   "houdbare_groei": null,
-   "roe": null,
-   "fair_laag": 33.285,
-   "fair_hoog": 53.282,
-   "payout_stabiel": null,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0157,
+   "netto_inkoop": 93666667,
+   "g1_kaal": 0.03,
+   "houdbare_groei": 0.1381,
+   "roe": 0.18027,
+   "fair_laag": 20.695,
+   "fair_hoog": 34.51,
+   "payout_stabiel": 0.8891,
    "land": "NL",
    "bron_tarief": 0.15,
    "bron_verlies": 0.0,
    "bron_notitie": null,
-   "d0_netto": 1.8,
+   "d0_netto": 1.0,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.72,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.783,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 41.544,
+   "fair_ddm": 26.352,
    "waardering_bron": "dividendmodel",
-   "bvps": 28.791,
+   "bvps": 23.980347,
    "ri_afwijking": null,
    "ri_conflict": false,
-   "beta_regressie": 0.4455,
-   "beta_r2": 0.0747,
+   "beta_regressie": 0.702,
+   "beta_r2": 0.1484,
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 3.4,
-   "eps_fwd": 3.4,
-   "dekking_wpa": 1.89
+   "eps_nu": 4.57,
+   "eps_fwd": 3.7157965,
+   "dekking_wpa": 4.57
+  },
+  {
+   "ticker": "RAND.AS",
+   "naam": "Randstad N.V.",
+   "sector": "Industrials",
+   "koers": 42.62,
+   "valuta": "EUR",
+   "d0": 1.62,
+   "g3": -0.3132,
+   "g5": null,
+   "payout": 0.8351,
+   "beta": 0.931,
+   "cuts_sinds_2010": 1,
+   "div_hist": {
+    "2001": 0.5,
+    "2002": 0.32398,
+    "2003": 0.36318,
+    "2004": 0.25,
+    "2005": 0.66,
+    "2006": 0.84,
+    "2007": 1.25,
+    "2008": 1.25,
+    "2011": 1.18,
+    "2012": 1.25,
+    "2013": 1.25,
+    "2014": 0.95,
+    "2015": 1.29,
+    "2016": 1.68,
+    "2017": 1.89,
+    "2018": 2.76,
+    "2019": 3.38,
+    "2021": 3.24,
+    "2022": 5.0,
+    "2023": 2.85,
+    "2024": 3.55,
+    "2025": 1.62,
+    "2026": 1.62
+   },
+   "mcap": 7477706752,
+   "opgehaald": "2026-12-08T05:46:40+00:00",
+   "r": 0.0779,
+   "g1": 0.0219,
+   "fair": 30.629,
+   "pv_div": 12.211,
+   "pv_terminal": 18.418,
+   "koopprijs": 23.799,
+   "mos": 0.223,
+   "kwaliteit": 59,
+   "checks": {
+    "payout": 0.643,
+    "fcf_dekking": 1.34,
+    "netdebt_ebitda": 2.36,
+    "verlagingen": 1,
+    "diepste_verlaging": -0.544
+   },
+   "upside": -0.2813,
+   "korting_tov_koop": -0.4416,
+   "yield_nu": 0.038,
+   "yoc_koop": 0.0681,
+   "d0_norm": 1.62,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     1.6554
+    ],
+    [
+     2027,
+     1.6916
+    ],
+    [
+     2028,
+     1.7286
+    ],
+    [
+     2029,
+     1.7664
+    ],
+    [
+     2030,
+     1.805
+    ],
+    [
+     2031,
+     1.8438
+    ],
+    [
+     2032,
+     1.8828
+    ],
+    [
+     2033,
+     1.9219
+    ],
+    [
+     2034,
+     1.961
+    ],
+    [
+     2035,
+     2.0002
+    ]
+   ],
+   "guidance_type": null,
+   "guidance_bron": "randstad.com/investor-relations - dividendvoorstel februari 2026, jaarcijfers 2025",
+   "guidance_notitie": "Bodemdividend van 1,62 per aandeel sinds 2018, payout-beleid 40-55% van de aangepaste nettowinst. Over boekjaar 2025 exact het minimum: 1,62 (geen speciaal dividend). Winst per aandeel 2025: 2,52 (2024: 2,30), payout 64%. Extra uitkeringen - speciaal dividend of inkoop - alleen als de nettoschuld/ebitda onder 1,0 blijft; over 2024 was dat 1,27 extra. Groei op nul gezet: het reguliere dividend staat al acht jaar stil en de extra's zijn per definitie incidenteel, dus horen niet als structurele groei in dit model. Het model leidde eerder -31% groei af doordat het weggevallen speciale dividenden als een daling las.",
+   "agenda": {
+    "laatste_cijfers": "2026-10-20",
+    "laatste_soort": "Q3",
+    "volgende_cijfers": "2027-02-17",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 71,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "randstad.com/investor-relations - dividendvoorstel februari 2026, jaarcijfers 2025",
+    "status": "verouderd"
+   },
+   "override_gewijzigd": "2026-08-15T12:12:09+00:00",
+   "inkoop_rend": 0.0214,
+   "netto_inkoop": 159666667,
+   "g1_kaal": 0.0,
+   "houdbare_groei": -0.0103,
+   "roe": 0.08777001,
+   "fair_laag": 24.428,
+   "fair_hoog": 39.496,
+   "payout_stabiel": 0.7721,
+   "land": "NL",
+   "bron_tarief": 0.15,
+   "bron_verlies": 0.0,
+   "bron_notitie": null,
+   "d0_netto": 1.62,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": true,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.9,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 30.629,
+   "waardering_bron": "dividendmodel",
+   "bvps": 22.938,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 0.8503,
+   "beta_r2": 0.1948,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 2.52,
+   "eps_fwd": 2.52,
+   "dekking_wpa": 1.56
   },
   {
    "ticker": "TWEKA.AS",
    "naam": "TKH Group N.V.",
    "sector": "Technology",
-   "koers": 46.66,
+   "koers": 46.26,
    "valuta": "EUR",
    "d0": 1.5,
    "g3": 0.0,
@@ -3455,14 +3299,14 @@
     "2025": 1.5,
     "2026": 1.35
    },
-   "mcap": 1862442112,
-   "opgehaald": "2026-12-05T00:04:20+00:00",
+   "mcap": 1845034496,
+   "opgehaald": "2026-12-08T05:46:45+00:00",
    "r": 0.0863,
-   "g1": 0.0396,
-   "fair": 30.572,
-   "pv_div": 10.567,
-   "pv_terminal": 20.006,
-   "koopprijs": 25.589,
+   "g1": 0.0397,
+   "fair": 30.586,
+   "pv_div": 10.571,
+   "pv_terminal": 20.015,
+   "koopprijs": 25.6,
    "mos": 0.163,
    "kwaliteit": 79,
    "checks": {
@@ -3471,10 +3315,10 @@
     "netdebt_ebitda": 2.75,
     "verlagingen": 0
    },
-   "upside": -0.3448,
-   "korting_tov_koop": -0.4516,
-   "yield_nu": 0.0289,
-   "yoc_koop": 0.0528,
+   "upside": -0.3388,
+   "korting_tov_koop": -0.4466,
+   "yield_nu": 0.0292,
+   "yoc_koop": 0.0527,
    "d0_norm": 1.35,
    "special_div": false,
    "vlag": null,
@@ -3482,43 +3326,43 @@
    "pad": [
     [
      2026,
-     1.4034
+     1.4036
     ],
     [
      2027,
-     1.4589
+     1.4592
     ],
     [
      2028,
-     1.5167
+     1.5171
     ],
     [
      2029,
-     1.5767
+     1.5773
     ],
     [
      2030,
-     1.639
+     1.6399
     ],
     [
      2031,
-     1.6975
+     1.6985
     ],
     [
      2032,
-     1.7514
+     1.7525
     ],
     [
      2033,
-     1.8001
+     1.8013
     ],
     [
      2034,
-     1.8431
+     1.8444
     ],
     [
      2035,
-     1.88
+     1.8813
     ]
    ],
    "guidance_type": "groei",
@@ -3529,19 +3373,19 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-03-04",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 89,
+    "dagen_tot": 86,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "tkhgroup.com/investors - jaarcijfers 4 maart 2026, AVA 13 mei 2026",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0092,
+   "inkoop_rend": 0.0093,
    "netto_inkoop": 17095000,
    "g1_kaal": 0.03,
    "houdbare_groei": 0.0447,
    "roe": 0.1496,
-   "fair_laag": 24.116,
-   "fair_hoog": 39.869,
+   "fair_laag": 24.127,
+   "fair_hoog": 39.885,
    "payout_stabiel": 0.8663,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -3550,13 +3394,13 @@
    "d0_netto": 1.35,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.069,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 30.572,
+   "fair_ddm": 30.586,
    "waardering_bron": "dividendmodel",
    "bvps": 22.57,
    "ri_afwijking": null,
@@ -3574,7 +3418,7 @@
    "ticker": "PHIA.AS",
    "naam": "Koninklijke Philips N.V.",
    "sector": "Healthcare",
-   "koers": 27.76,
+   "koers": 27.9,
    "valuta": "EUR",
    "d0": 0.85,
    "g3": 0.0261,
@@ -3584,7 +3428,7 @@
    "cuts_sinds_2010": 0,
    "div_hist": {
     "2001": 0.3266,
-    "2002": 0.45226,
+    "2002": 0.45178,
     "2003": 0.3266,
     "2004": 0.3266,
     "2005": 0.36289,
@@ -3607,14 +3451,14 @@
     "2025": 0.85,
     "2026": 0.85
    },
-   "mcap": 27138566144,
-   "opgehaald": "2026-12-05T00:04:14+00:00",
-   "r": 0.0783,
+   "mcap": 27275429888,
+   "opgehaald": "2026-12-08T05:46:37+00:00",
+   "r": 0.0785,
    "g1": 0.0132,
-   "fair": 16.79,
-   "pv_div": 6.154,
-   "pv_terminal": 10.635,
-   "koopprijs": 14.96,
+   "fair": 16.761,
+   "pv_div": 6.148,
+   "pv_terminal": 10.613,
+   "koopprijs": 14.934,
    "mos": 0.109,
    "kwaliteit": 97,
    "checks": {
@@ -3623,10 +3467,10 @@
     "netdebt_ebitda": 2.45,
     "verlagingen": 0
    },
-   "upside": -0.3952,
-   "korting_tov_koop": -0.4611,
-   "yield_nu": 0.0306,
-   "yoc_koop": 0.0568,
+   "upside": -0.3992,
+   "korting_tov_koop": -0.4647,
+   "yield_nu": 0.0305,
+   "yoc_koop": 0.0569,
    "d0_norm": 0.85,
    "special_div": false,
    "vlag": null,
@@ -3681,7 +3525,7 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-09",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 66,
+    "dagen_tot": 63,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "philips.com/investor-relations - dividendvoorstel bij de jaarcijfers, AVA mei 2026",
     "status": "verouderd"
@@ -3692,8 +3536,8 @@
    "g1_kaal": 0.0,
    "houdbare_groei": 0.0077,
    "roe": 0.08607,
-   "fair_laag": 13.281,
-   "fair_hoog": 21.837,
+   "fair_laag": 13.26,
+   "fair_hoog": 21.798,
    "payout_stabiel": 0.7676,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -3702,13 +3546,13 @@
    "d0_netto": 0.85,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.909,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.913,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 16.79,
+   "fair_ddm": 16.761,
    "waardering_bron": "dividendmodel",
    "bvps": 11.845,
    "ri_afwijking": null,
@@ -3726,7 +3570,7 @@
    "ticker": "HEIA.AS",
    "naam": "Heineken N.V.",
    "sector": "Consumer Defensive",
-   "koers": 87.44,
+   "koers": 88.04,
    "valuta": "EUR",
    "d0": 1.91,
    "g3": 0.0937,
@@ -3762,14 +3606,14 @@
     "2025": 1.91,
     "2026": 0.76
    },
-   "mcap": 48780677120,
-   "opgehaald": "2026-12-05T00:04:03+00:00",
+   "mcap": 49115402240,
+   "opgehaald": "2026-12-08T05:46:23+00:00",
    "r": 0.0687,
-   "g1": 0.0519,
-   "fair": 53.102,
-   "pv_div": 17.09,
-   "pv_terminal": 36.011,
-   "koopprijs": 46.995,
+   "g1": 0.0518,
+   "fair": 53.058,
+   "pv_div": 17.081,
+   "pv_terminal": 35.977,
+   "koopprijs": 46.956,
    "mos": 0.115,
    "kwaliteit": 95,
    "checks": {
@@ -3778,10 +3622,10 @@
     "netdebt_ebitda": 3.22,
     "verlagingen": 0
    },
-   "upside": -0.3927,
-   "korting_tov_koop": -0.4625,
-   "yield_nu": 0.0217,
-   "yoc_koop": 0.0404,
+   "upside": -0.3973,
+   "korting_tov_koop": -0.4666,
+   "yield_nu": 0.0216,
+   "yoc_koop": 0.0405,
    "d0_norm": 1.9,
    "special_div": false,
    "vlag": null,
@@ -3789,43 +3633,43 @@
    "pad": [
     [
      2026,
-     1.9986
+     1.9984
     ],
     [
      2027,
-     2.1023
+     2.1019
     ],
     [
      2028,
-     2.2114
+     2.2107
     ],
     [
      2029,
-     2.3261
+     2.3252
     ],
     [
      2030,
-     2.4468
+     2.4456
     ],
     [
      2031,
-     2.5581
+     2.5566
     ],
     [
      2032,
-     2.6583
+     2.6565
     ],
     [
      2033,
-     2.7453
+     2.7434
     ],
     [
      2034,
-     2.8177
+     2.8157
     ],
     [
      2035,
-     2.8741
+     2.872
     ]
    ],
    "guidance_type": "groei",
@@ -3836,19 +3680,19 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-02-10",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 67,
+    "dagen_tot": 64,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "theheinekencompany.com/investors + persbericht jaarcijfers 11 februari 2026",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": 0.0113,
+   "inkoop_rend": 0.0112,
    "netto_inkoop": 549333333,
    "g1_kaal": 0.04,
    "houdbare_groei": 0.0418,
    "roe": 0.121309996,
-   "fair_laag": 41.652,
-   "fair_hoog": 69.617,
+   "fair_laag": 41.619,
+   "fair_hoog": 69.557,
    "payout_stabiel": 0.8351,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -3857,13 +3701,13 @@
    "d0_netto": 1.9,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.717,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 53.102,
+   "fair_ddm": 53.058,
    "waardering_bron": "dividendmodel",
    "bvps": 34.867,
    "ri_afwijking": null,
@@ -3878,323 +3722,166 @@
    "dekking_wpa": 2.41
   },
   {
-   "ticker": "REN.AS",
-   "naam": "RELX PLC",
-   "sector": "Industrials",
-   "koers": 38.92,
+   "ticker": "VPK.AS",
+   "naam": "Koninklijke Vopak N.V.",
+   "sector": "Energy",
+   "koers": 58.4,
    "valuta": "EUR",
-   "d0": 0.77096,
-   "g3": 0.0789,
-   "g5": 0.0707,
-   "payout": 0.5409,
-   "beta": 0.259,
+   "d0": 1.6,
+   "g3": 0.0858,
+   "g5": 0.0683,
+   "payout": 0.4369,
+   "beta": 0.695,
    "cuts_sinds_2010": 0,
    "div_hist": {
-    "2000": 0.18026,
-    "2001": 0.21031,
-    "2002": 0.22533,
-    "2003": 0.21782,
-    "2004": 0.23284,
-    "2005": 0.3638,
-    "2006": 0.27715,
-    "2007": 0.31395,
-    "2008": 1.42523,
-    "2009": 0.25813,
-    "2010": 0.26138,
-    "2011": 0.26853,
-    "2012": 0.29649,
-    "2013": 0.30494,
-    "2014": 0.34135,
-    "2015": 0.39979,
-    "2016": 0.41,
-    "2017": 0.433,
-    "2018": 0.456,
-    "2019": 0.51917,
-    "2020": 0.54794,
-    "2021": 0.57192,
-    "2022": 0.61389,
-    "2023": 0.67024,
-    "2024": 0.7194,
-    "2025": 0.77096,
-    "2026": 0.82611
+    "2000": 0.605,
+    "2001": 0.625,
+    "2003": 0.25,
+    "2004": 0.25,
+    "2005": 0.25,
+    "2006": 0.3,
+    "2007": 0.375,
+    "2008": 0.475,
+    "2009": 0.55,
+    "2010": 0.625,
+    "2011": 0.7,
+    "2012": 0.8,
+    "2013": 0.88,
+    "2014": 0.9,
+    "2015": 0.9,
+    "2016": 1.0,
+    "2017": 1.05,
+    "2018": 1.05,
+    "2019": 1.1,
+    "2020": 1.15,
+    "2021": 1.2,
+    "2022": 1.25,
+    "2023": 1.3,
+    "2024": 1.5,
+    "2025": 1.6,
+    "2026": 2.52
    },
-   "mcap": 67443466240,
-   "opgehaald": "2026-12-05T00:04:16+00:00",
-   "r": 0.0731,
-   "g1": 0.078,
-   "fair": 24.524,
-   "pv_div": 7.693,
-   "pv_terminal": 16.831,
-   "koopprijs": 20.527,
-   "mos": 0.163,
-   "kwaliteit": 79,
+   "mcap": 6693121536,
+   "opgehaald": "2026-12-08T05:46:49+00:00",
+   "r": 0.0688,
+   "g1": 0.0623,
+   "fair": 41.28,
+   "pv_div": 16.944,
+   "pv_terminal": 24.336,
+   "koopprijs": 30.96,
+   "mos": 0.25,
+   "kwaliteit": 50,
    "checks": {
-    "payout": 0.534,
-    "fcf_dekking": 1.65,
-    "netdebt_ebitda": 2.64,
-    "verlagingen": 0
+    "payout": 0.529,
+    "netdebt_ebitda": 4.41,
+    "verlagingen": 0,
+    "plafond": "schuld boven 4x ebitda",
+    "zonder_plafond": 57
    },
-   "upside": -0.3699,
-   "korting_tov_koop": -0.4726,
-   "yield_nu": 0.02,
-   "yoc_koop": 0.038,
-   "d0_norm": 0.779,
+   "upside": -0.2932,
+   "korting_tov_koop": -0.4699,
+   "yield_nu": 0.0308,
+   "yoc_koop": 0.0581,
+   "d0_norm": 1.8,
    "special_div": false,
    "vlag": null,
    "handmatig": true,
    "pad": [
     [
      2026,
-     0.8398
+     1.9122
     ],
     [
      2027,
-     0.9053
+     2.0313
     ],
     [
      2028,
-     0.9759
+     2.1579
     ],
     [
      2029,
-     1.052
+     2.2923
     ],
     [
      2030,
-     1.1341
+     2.4352
     ],
     [
      2031,
-     1.2094
+     2.5663
     ],
     [
      2032,
-     1.2756
+     2.6827
     ],
     [
      2033,
-     1.3307
+     2.7818
     ],
     [
      2034,
-     1.3728
+     2.861
     ],
     [
      2035,
-     1.4003
+     2.9182
     ]
    ],
    "guidance_type": "groei",
-   "guidance_bron": "relx.com/investors/shareholder-information/dividend-information + jaarcijfers 12 februari 2026",
-   "guidance_notitie": "Boekjaar 2025: interim 19,5p + slot 48,0p = 67,5p (2024: 63,0p), +7%. In euro voor houders via Euroclear Nederland: 0,226 + 0,553 = 0,779 per aandeel. Interim 2026 al vastgesteld op 20,9p (+7,2%). Beleid: dividend groeit op lange termijn ongeveer in lijn met de aangepaste winst per aandeel, met een payout van circa de helft. Vijfjaars dividendgroei 8,1%, laatste jaar 7,7%; 6% als eigen aanname, iets conservatiever. Inkoop 1,5 mld pond in 2025, 2,25 mld voorzien in 2026. Nettoschuld/ebitda 2,0x, kasstroomconversie 99%. LET OP: notering in pond, uitkering in euro tegen de dan geldende koers - je loopt valutarisico op het dividend. Winst per aandeel 18-08-2026 vastgezet op de toenmalige databronwaarde, zodat de kwaliteitsscore niet stil verschuift bij een volgende fetch zonder nieuwe controle.",
+   "guidance_bron": "vopak.com/investors - jaarcijfers 2025, nieuw kapitaalbeleid april 2026",
+   "guidance_notitie": "Boekjaar 2025: 1,80 per aandeel, een recordniveau en de zevende verhoging op rij. Beleid: 25-75% van de nettowinst als cashdividend, feitelijk rond 45-50%, met stabiel tot groeiend als doel. Aangescherpt kapitaalbeleid: tot en met 2030 circa 1,7 mld uitkeren aan aandeelhouders met een jaarlijks stijgend dividend, plus een inkoopprogramma van 500 mln. Vanaf 2026 halfjaarlijkse uitkering in plaats van jaarlijks; eerste interim 0,72. H1 2026: winst per aandeel 1,63 tegen 2,74 een jaar eerder, maar dat vergelijkingscijfer was opgestuwd door een boekwinst; bezettingsgraad 91% en de vrije kasstroom wordt op circa 820 mln geraamd. Winst per aandeel op 3,40 gezet, de verwachting voor 2026. Groei 4% als eigen aanname.",
    "agenda": {
-    "laatste_cijfers": null,
-    "laatste_soort": null,
-    "volgende_cijfers": "2027-02-11",
+    "laatste_cijfers": "2026-07-29",
+    "laatste_soort": "halfjaarcijfers",
+    "volgende_cijfers": "2027-02-17",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 68,
+    "dagen_tot": 71,
     "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "relx.com/investors/shareholder-information/dividend-information + jaarcijfers 12 februari 2026",
+    "guidance_bron": "vopak.com/investors - jaarcijfers 2025, nieuw kapitaalbeleid april 2026",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0167,
-   "netto_inkoop": 1123666667,
-   "g1_kaal": 0.06,
-   "houdbare_groei": 0.0207,
-   "roe": 1.31864,
-   "fair_laag": 19.24,
-   "fair_hoog": 32.139,
-   "payout_stabiel": 0.9848,
-   "land": "GB",
-   "bron_tarief": 0.0,
-   "bron_verlies": 0.0,
-   "bron_notitie": "Geen bronbelasting op dividend.",
-   "d0_netto": 0.779,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.806,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 24.524,
-   "waardering_bron": "dividendmodel",
-   "bvps": 0.8441272,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 0.6381,
-   "beta_r2": 0.1657,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 1.46,
-   "eps_fwd": 1.46,
-   "dekking_wpa": 1.87
-  },
-  {
-   "ticker": "SLIGR.AS",
-   "naam": "Sligro Food Group N.V.",
-   "sector": "Consumer Defensive",
-   "koers": 9.4,
-   "valuta": "EUR",
-   "d0": 0.5,
-   "g3": 0.1856,
-   "g5": -0.1007,
-   "payout": 0.8333,
-   "beta": 0.998,
-   "cuts_sinds_2010": 4,
-   "div_hist": {
-    "1999": 0.305,
-    "2000": 0.4,
-    "2001": 0.4,
-    "2002": 0.525,
-    "2003": 0.75,
-    "2004": 0.45,
-    "2005": 0.5,
-    "2006": 0.5,
-    "2007": 0.575,
-    "2008": 0.65,
-    "2009": 0.65,
-    "2010": 1.0,
-    "2011": 0.7,
-    "2012": 1.05,
-    "2013": 1.05,
-    "2014": 1.45,
-    "2015": 1.1,
-    "2016": 1.25,
-    "2017": 1.35,
-    "2018": 9.02,
-    "2019": 1.4,
-    "2020": 0.85,
-    "2022": 0.3,
-    "2023": 0.55,
-    "2024": 0.3,
-    "2025": 0.5,
-    "2026": 0.4
-   },
-   "mcap": 414646368,
-   "opgehaald": "2026-12-05T00:04:19+00:00",
-   "r": 0.0667,
-   "g1": 0.0008,
-   "fair": 7.628,
-   "pv_div": 3.618,
-   "pv_terminal": 4.01,
-   "koopprijs": 4.943,
-   "mos": 0.352,
-   "kwaliteit": 16,
-   "checks": {
-    "payout": 0.735,
-    "fcf_dekking": 1.91,
-    "netdebt_ebitda": 5.76,
-    "verlagingen": 4,
-    "diepste_verlaging": -0.786
-   },
-   "upside": -0.1885,
-   "korting_tov_koop": -0.4742,
-   "yield_nu": 0.0532,
-   "yoc_koop": 0.1012,
-   "d0_norm": 0.5,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     0.5004
-    ],
-    [
-     2027,
-     0.5008
-    ],
-    [
-     2028,
-     0.5012
-    ],
-    [
-     2029,
-     0.5016
-    ],
-    [
-     2030,
-     0.502
-    ],
-    [
-     2031,
-     0.5043
-    ],
-    [
-     2032,
-     0.5086
-    ],
-    [
-     2033,
-     0.5149
-    ],
-    [
-     2034,
-     0.5232
-    ],
-    [
-     2035,
-     0.5337
-    ]
-   ],
-   "guidance_type": null,
-   "guidance_bron": "Sligro persbericht jaarcijfers 2025 (05-02-2026), dividendpagina en halfjaarcijfers 2026 (23-07-2026)",
-   "guidance_notitie": "Boekjaar 2025: 0,50 per aandeel (interim 0,40 plus slot 0,10), gelijk aan het voorgaande boekjaar qua slotdeel. Beleid van de eigen site: een regulier dividend van circa 60% van de winst na belasting exclusief bijzondere posten, in contanten, in twee termijnen, waarbij het interim in principe de helft is van het reguliere dividend van het jaar ervoor; daarnaast kan een variabel dividend volgen als kapitaalratio en liquiditeit dat toelaten. Uit het jaarbericht: omzet 2,67 mld, ebit 54 mln (+11 mln), nettowinst 30 mln (+6 mln). Bij circa 44,3 mln aandelen komt de winst per aandeel op circa 0,68, waarmee de payout op 74% ligt - boven het eigen beleid van 60%. Halfjaar 2026 is zwak: omzet vrijwel vlak, ebit gezakt naar 2 mln en een NETTOVERLIES van 2 mln (verlies per aandeel 0,05, tegen +0,03 vorig jaar). Sligro wint wel marktaandeel, maar volumes dalen door voorzichtige consumenten terwijl loon- en transportkosten circa 4% stijgen. Het interim-dividend over 2026 is VERLAAGD van 0,40 naar 0,30. Er loopt een inkoopprogramma van 26 mln (5% van de aandelen, worden ingetrokken) tot 14 november 2026; dat verhoogt het dividend per aandeel en zit als opslag in de groeivoet. Mijn eigen basisaanname is 0% groei: de richting van het dividend is nu omlaag, niet omhoog.",
-   "agenda": {
-    "laatste_cijfers": null,
-    "laatste_soort": null,
-    "volgende_cijfers": "2027-02-04",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 61,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "Sligro persbericht jaarcijfers 2025 (05-02-2026), dividendpagina en halfjaarcijfers 2026 (23-07-2026)",
-    "status": "vers"
-   },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0008,
-   "netto_inkoop": 333333,
-   "g1_kaal": 0.0,
-   "houdbare_groei": 0.0144,
-   "roe": 0.05702,
-   "fair_laag": 6.181,
-   "fair_hoog": 9.672,
-   "payout_stabiel": 0.6492,
+   "override_gewijzigd": "2026-08-15T19:33:40+00:00",
+   "inkoop_rend": 0.021,
+   "netto_inkoop": 140300000,
+   "g1_kaal": 0.04,
+   "houdbare_groei": null,
+   "roe": null,
+   "fair_laag": 33.076,
+   "fair_hoog": 52.938,
+   "payout_stabiel": null,
    "land": "NL",
    "bron_tarief": 0.15,
    "bron_verlies": 0.0,
    "bron_notitie": null,
-   "d0_netto": 0.5,
+   "d0_netto": 1.8,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.678,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.72,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 7.628,
+   "fair_ddm": 41.28,
    "waardering_bron": "dividendmodel",
-   "bvps": 11.125,
+   "bvps": 28.791,
    "ri_afwijking": null,
    "ri_conflict": false,
-   "beta_regressie": 0.6294,
-   "beta_r2": 0.1091,
+   "beta_regressie": 0.4455,
+   "beta_r2": 0.0747,
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 0.68,
-   "eps_fwd": 0.68,
-   "dekking_wpa": 1.36
+   "eps_nu": 3.4,
+   "eps_fwd": 3.4,
+   "dekking_wpa": 1.89
   },
   {
    "ticker": "PNL.AS",
    "naam": "PostNL N.V.",
    "sector": "Industrials",
-   "koers": 0.802,
+   "koers": 0.796,
    "valuta": "EUR",
    "d0": 0.04,
    "g3": -0.557,
@@ -4225,9 +3912,9 @@
     "2025": 0.04,
     "2026": 0.04
    },
-   "mcap": 414313184,
-   "opgehaald": "2026-12-05T00:04:14+00:00",
-   "r": 0.0755,
+   "mcap": 404909792,
+   "opgehaald": "2026-12-08T05:46:38+00:00",
+   "r": 0.0756,
    "g1": 0.0,
    "fair": 0.624,
    "pv_div": 0.277,
@@ -4237,14 +3924,14 @@
    "kwaliteit": 24,
    "checks": {
     "payout": 0.8,
-    "fcf_dekking": 6.06,
+    "fcf_dekking": 6.16,
     "netdebt_ebitda": 4.53,
     "verlagingen": 4,
     "diepste_verlaging": -0.842
    },
-   "upside": -0.2217,
-   "korting_tov_koop": -0.477,
-   "yield_nu": 0.0499,
+   "upside": -0.2159,
+   "korting_tov_koop": -0.4731,
+   "yield_nu": 0.0503,
    "yoc_koop": 0.0954,
    "d0_norm": 0.04,
    "special_div": false,
@@ -4300,12 +3987,12 @@
     "laatste_soort": "jaarcijfers",
     "volgende_cijfers": "2027-02-22",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 79,
+    "dagen_tot": 76,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "PostNL jaarcijfers 2025 (23-02-2026), dividendaankondiging (14-04-2026) en halfjaarcijfers 2026 (03-08-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.0,
@@ -4321,7 +4008,7 @@
    "d0_netto": 0.04,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.854,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
@@ -4342,10 +4029,166 @@
    "dekking_wpa": 1.25
   },
   {
+   "ticker": "REN.AS",
+   "naam": "RELX PLC",
+   "sector": "Industrials",
+   "koers": 39.12,
+   "valuta": "EUR",
+   "d0": 0.76813,
+   "g3": 0.0789,
+   "g5": 0.0707,
+   "payout": 0.5409,
+   "beta": 0.259,
+   "cuts_sinds_2010": 0,
+   "div_hist": {
+    "2000": 0.18026,
+    "2001": 0.21031,
+    "2002": 0.22533,
+    "2003": 0.21782,
+    "2004": 0.23284,
+    "2005": 0.36336,
+    "2006": 0.27715,
+    "2007": 0.31395,
+    "2008": 1.42523,
+    "2009": 0.25813,
+    "2010": 0.26138,
+    "2011": 0.26853,
+    "2012": 0.29649,
+    "2013": 0.30494,
+    "2014": 0.34135,
+    "2015": 0.39979,
+    "2016": 0.41,
+    "2017": 0.433,
+    "2018": 0.456,
+    "2019": 0.51726,
+    "2020": 0.54593,
+    "2021": 0.56982,
+    "2022": 0.61164,
+    "2023": 0.66778,
+    "2024": 0.71676,
+    "2025": 0.76813,
+    "2026": 0.82308
+   },
+   "mcap": 67790045184,
+   "opgehaald": "2026-12-08T05:46:41+00:00",
+   "r": 0.0731,
+   "g1": 0.0779,
+   "fair": 24.504,
+   "pv_div": 7.689,
+   "pv_terminal": 16.814,
+   "koopprijs": 20.51,
+   "mos": 0.163,
+   "kwaliteit": 79,
+   "checks": {
+    "payout": 0.534,
+    "fcf_dekking": 1.65,
+    "netdebt_ebitda": 2.64,
+    "verlagingen": 0
+   },
+   "upside": -0.3736,
+   "korting_tov_koop": -0.4757,
+   "yield_nu": 0.0199,
+   "yoc_koop": 0.038,
+   "d0_norm": 0.779,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     0.8397
+    ],
+    [
+     2027,
+     0.9051
+    ],
+    [
+     2028,
+     0.9756
+    ],
+    [
+     2029,
+     1.0516
+    ],
+    [
+     2030,
+     1.1335
+    ],
+    [
+     2031,
+     1.2087
+    ],
+    [
+     2032,
+     1.2748
+    ],
+    [
+     2033,
+     1.3298
+    ],
+    [
+     2034,
+     1.3718
+    ],
+    [
+     2035,
+     1.3993
+    ]
+   ],
+   "guidance_type": "groei",
+   "guidance_bron": "relx.com/investors/shareholder-information/dividend-information + jaarcijfers 12 februari 2026",
+   "guidance_notitie": "Boekjaar 2025: interim 19,5p + slot 48,0p = 67,5p (2024: 63,0p), +7%. In euro voor houders via Euroclear Nederland: 0,226 + 0,553 = 0,779 per aandeel. Interim 2026 al vastgesteld op 20,9p (+7,2%). Beleid: dividend groeit op lange termijn ongeveer in lijn met de aangepaste winst per aandeel, met een payout van circa de helft. Vijfjaars dividendgroei 8,1%, laatste jaar 7,7%; 6% als eigen aanname, iets conservatiever. Inkoop 1,5 mld pond in 2025, 2,25 mld voorzien in 2026. Nettoschuld/ebitda 2,0x, kasstroomconversie 99%. LET OP: notering in pond, uitkering in euro tegen de dan geldende koers - je loopt valutarisico op het dividend. Winst per aandeel 18-08-2026 vastgezet op de toenmalige databronwaarde, zodat de kwaliteitsscore niet stil verschuift bij een volgende fetch zonder nieuwe controle.",
+   "agenda": {
+    "laatste_cijfers": null,
+    "laatste_soort": null,
+    "volgende_cijfers": "2027-02-11",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 65,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "relx.com/investors/shareholder-information/dividend-information + jaarcijfers 12 februari 2026",
+    "status": "vers"
+   },
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0166,
+   "netto_inkoop": 1123666667,
+   "g1_kaal": 0.06,
+   "houdbare_groei": 0.0207,
+   "roe": 1.31864,
+   "fair_laag": 19.224,
+   "fair_hoog": 32.111,
+   "payout_stabiel": 0.9848,
+   "land": "GB",
+   "bron_tarief": 0.0,
+   "bron_verlies": 0.0,
+   "bron_notitie": "Geen bronbelasting op dividend.",
+   "d0_netto": 0.779,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": true,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.806,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 24.504,
+   "waardering_bron": "dividendmodel",
+   "bvps": 0.8441272,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 0.6381,
+   "beta_r2": 0.1657,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 1.46,
+   "eps_fwd": 1.46,
+   "dekking_wpa": 1.87
+  },
+  {
    "ticker": "UMG.AS",
    "naam": "Universal Music Group N.V.",
    "sector": "Communication Services",
-   "koers": 17.52,
+   "koers": 17.38,
    "valuta": "EUR",
    "d0": 0.52,
    "g3": 0.0573,
@@ -4361,14 +4204,14 @@
     "2025": 0.52,
     "2026": 0.52
    },
-   "mcap": 31504650240,
-   "opgehaald": "2026-12-05T00:04:20+00:00",
-   "r": 0.08,
+   "mcap": 31252897792,
+   "opgehaald": "2026-12-08T05:46:46+00:00",
+   "r": 0.0799,
    "g1": 0.02,
-   "fair": 10.422,
-   "pv_div": 3.849,
-   "pv_terminal": 6.573,
-   "koopprijs": 9.036,
+   "fair": 10.424,
+   "pv_div": 3.85,
+   "pv_terminal": 6.574,
+   "koopprijs": 9.038,
    "mos": 0.133,
    "kwaliteit": 89,
    "checks": {
@@ -4377,9 +4220,9 @@
     "netdebt_ebitda": 2.27,
     "verlagingen": 0
    },
-   "upside": -0.4051,
-   "korting_tov_koop": -0.4843,
-   "yield_nu": 0.0297,
+   "upside": -0.4002,
+   "korting_tov_koop": -0.48,
+   "yield_nu": 0.0299,
    "yoc_koop": 0.0575,
    "d0_norm": 0.52,
    "special_div": false,
@@ -4435,7 +4278,7 @@
     "laatste_soort": "jaarcijfers",
     "volgende_cijfers": "2027-03-04",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 89,
+    "dagen_tot": 86,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "investors.universalmusic.com - jaarcijfers 5 maart 2026, halfjaarcijfers 30 juli 2026",
     "status": "vers"
@@ -4446,8 +4289,8 @@
    "g1_kaal": 0.02,
    "houdbare_groei": 0.0356,
    "roe": 0.076680005,
-   "fair_laag": 8.254,
-   "fair_hoog": 13.538,
+   "fair_laag": 8.256,
+   "fair_hoog": 13.54,
    "payout_stabiel": 0.7392,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -4456,13 +4299,13 @@
    "d0_netto": 0.52,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.943,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.942,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 10.422,
+   "fair_ddm": 10.424,
    "waardering_bron": "dividendmodel",
    "bvps": 2.0,
    "ri_afwijking": null,
@@ -4477,10 +4320,167 @@
    "dekking_wpa": 1.87
   },
   {
+   "ticker": "SLIGR.AS",
+   "naam": "Sligro Food Group N.V.",
+   "sector": "Consumer Defensive",
+   "koers": 9.53,
+   "valuta": "EUR",
+   "d0": 0.5,
+   "g3": 0.1856,
+   "g5": -0.1007,
+   "payout": 0.8333,
+   "beta": 0.998,
+   "cuts_sinds_2010": 4,
+   "div_hist": {
+    "1999": 0.305,
+    "2000": 0.4,
+    "2001": 0.4,
+    "2002": 0.525,
+    "2003": 0.75,
+    "2004": 0.45,
+    "2005": 0.5,
+    "2006": 0.5,
+    "2007": 0.575,
+    "2008": 0.65,
+    "2009": 0.65,
+    "2010": 1.0,
+    "2011": 0.7,
+    "2012": 1.05,
+    "2013": 1.05,
+    "2014": 1.45,
+    "2015": 1.1,
+    "2016": 1.25,
+    "2017": 1.35,
+    "2018": 9.02,
+    "2019": 1.4,
+    "2020": 0.85,
+    "2022": 0.3,
+    "2023": 0.55,
+    "2024": 0.3,
+    "2025": 0.5,
+    "2026": 0.4
+   },
+   "mcap": 420380832,
+   "opgehaald": "2026-12-08T05:46:44+00:00",
+   "r": 0.0668,
+   "g1": 0.0008,
+   "fair": 7.627,
+   "pv_div": 3.618,
+   "pv_terminal": 4.009,
+   "koopprijs": 4.942,
+   "mos": 0.352,
+   "kwaliteit": 16,
+   "checks": {
+    "payout": 0.735,
+    "fcf_dekking": 1.91,
+    "netdebt_ebitda": 5.76,
+    "verlagingen": 4,
+    "diepste_verlaging": -0.786
+   },
+   "upside": -0.1997,
+   "korting_tov_koop": -0.4814,
+   "yield_nu": 0.0525,
+   "yoc_koop": 0.1012,
+   "d0_norm": 0.5,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     0.5004
+    ],
+    [
+     2027,
+     0.5008
+    ],
+    [
+     2028,
+     0.5012
+    ],
+    [
+     2029,
+     0.5016
+    ],
+    [
+     2030,
+     0.502
+    ],
+    [
+     2031,
+     0.5043
+    ],
+    [
+     2032,
+     0.5086
+    ],
+    [
+     2033,
+     0.5149
+    ],
+    [
+     2034,
+     0.5232
+    ],
+    [
+     2035,
+     0.5337
+    ]
+   ],
+   "guidance_type": null,
+   "guidance_bron": "Sligro persbericht jaarcijfers 2025 (05-02-2026), dividendpagina en halfjaarcijfers 2026 (23-07-2026)",
+   "guidance_notitie": "Boekjaar 2025: 0,50 per aandeel (interim 0,40 plus slot 0,10), gelijk aan het voorgaande boekjaar qua slotdeel. Beleid van de eigen site: een regulier dividend van circa 60% van de winst na belasting exclusief bijzondere posten, in contanten, in twee termijnen, waarbij het interim in principe de helft is van het reguliere dividend van het jaar ervoor; daarnaast kan een variabel dividend volgen als kapitaalratio en liquiditeit dat toelaten. Uit het jaarbericht: omzet 2,67 mld, ebit 54 mln (+11 mln), nettowinst 30 mln (+6 mln). Bij circa 44,3 mln aandelen komt de winst per aandeel op circa 0,68, waarmee de payout op 74% ligt - boven het eigen beleid van 60%. Halfjaar 2026 is zwak: omzet vrijwel vlak, ebit gezakt naar 2 mln en een NETTOVERLIES van 2 mln (verlies per aandeel 0,05, tegen +0,03 vorig jaar). Sligro wint wel marktaandeel, maar volumes dalen door voorzichtige consumenten terwijl loon- en transportkosten circa 4% stijgen. Het interim-dividend over 2026 is VERLAAGD van 0,40 naar 0,30. Er loopt een inkoopprogramma van 26 mln (5% van de aandelen, worden ingetrokken) tot 14 november 2026; dat verhoogt het dividend per aandeel en zit als opslag in de groeivoet. Mijn eigen basisaanname is 0% groei: de richting van het dividend is nu omlaag, niet omhoog.",
+   "agenda": {
+    "laatste_cijfers": null,
+    "laatste_soort": null,
+    "volgende_cijfers": "2027-02-04",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 58,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "Sligro persbericht jaarcijfers 2025 (05-02-2026), dividendpagina en halfjaarcijfers 2026 (23-07-2026)",
+    "status": "vers"
+   },
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0008,
+   "netto_inkoop": 333333,
+   "g1_kaal": 0.0,
+   "houdbare_groei": 0.0144,
+   "roe": 0.05702,
+   "fair_laag": 6.18,
+   "fair_hoog": 9.67,
+   "payout_stabiel": 0.6492,
+   "land": "NL",
+   "bron_tarief": 0.15,
+   "bron_verlies": 0.0,
+   "bron_notitie": null,
+   "d0_netto": 0.5,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": false,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.678,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 7.627,
+   "waardering_bron": "dividendmodel",
+   "bvps": 11.125,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 0.6294,
+   "beta_r2": 0.1091,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 0.68,
+   "eps_fwd": 0.68,
+   "dekking_wpa": 1.36
+  },
+  {
    "ticker": "HEIJM.AS",
    "naam": "Koninklijke Heijmans N.V.",
    "sector": "Industrials",
-   "koers": 84.5,
+   "koers": 83.2,
    "valuta": "EUR",
    "d0": 1.64,
    "g3": 0.2306,
@@ -4511,14 +4511,14 @@
     "2025": 1.64,
     "2026": 2.37
    },
-   "mcap": 2321891584,
-   "opgehaald": "2026-12-05T00:04:04+00:00",
-   "r": 0.0876,
+   "mcap": 2286170112,
+   "opgehaald": "2026-12-08T05:46:24+00:00",
+   "r": 0.0877,
    "g1": 0.02,
-   "fair": 47.297,
-   "pv_div": 16.933,
-   "pv_terminal": 30.364,
-   "koopprijs": 42.567,
+   "fair": 47.289,
+   "pv_div": 16.932,
+   "pv_terminal": 30.356,
+   "koopprijs": 42.56,
    "mos": 0.1,
    "kwaliteit": 100,
    "checks": {
@@ -4527,9 +4527,9 @@
     "netdebt_ebitda": -0.25,
     "verlagingen": 0
    },
-   "upside": -0.4403,
-   "korting_tov_koop": -0.4962,
-   "yield_nu": 0.028,
+   "upside": -0.4316,
+   "korting_tov_koop": -0.4885,
+   "yield_nu": 0.0285,
    "yoc_koop": 0.0557,
    "d0_norm": 2.37,
    "special_div": false,
@@ -4585,19 +4585,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-19",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 76,
+    "dagen_tot": 73,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Heijmans jaarcijfers 2025 (13-02-2026) en AVA-besluit dividend (29-04-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.02,
    "houdbare_groei": 0.1399,
    "roe": 0.28027,
-   "fair_laag": 37.372,
-   "fair_hoog": 61.588,
+   "fair_laag": 37.366,
+   "fair_hoog": 61.575,
    "payout_stabiel": 0.9286,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -4606,13 +4606,13 @@
    "d0_netto": 2.37,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.096,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 47.297,
+   "fair_ddm": 47.289,
    "waardering_bron": "dividendmodel",
    "bvps": 20.223,
    "ri_afwijking": null,
@@ -4630,7 +4630,7 @@
    "ticker": "AALB.AS",
    "naam": "Aalberts N.V.",
    "sector": "Industrials",
-   "koers": 41.06,
+   "koers": 40.8,
    "valuta": "EUR",
    "d0": 1.13,
    "g3": -0.1185,
@@ -4666,14 +4666,14 @@
     "2025": 1.13,
     "2026": 1.15
    },
-   "mcap": 4351032832,
-   "opgehaald": "2026-12-05T00:03:42+00:00",
+   "mcap": 4323481088,
+   "opgehaald": "2026-12-08T05:45:56+00:00",
    "r": 0.0968,
    "g1": 0.0267,
-   "fair": 22.295,
+   "fair": 22.291,
    "pv_div": 8.112,
-   "pv_terminal": 14.182,
-   "koopprijs": 19.865,
+   "pv_terminal": 14.179,
+   "koopprijs": 19.861,
    "mos": 0.109,
    "kwaliteit": 97,
    "checks": {
@@ -4682,9 +4682,9 @@
     "netdebt_ebitda": 2.08,
     "verlagingen": 0
    },
-   "upside": -0.457,
-   "korting_tov_koop": -0.5162,
-   "yield_nu": 0.028,
+   "upside": -0.4537,
+   "korting_tov_koop": -0.5132,
+   "yield_nu": 0.0282,
    "yoc_koop": 0.0579,
    "d0_norm": 1.15,
    "special_div": false,
@@ -4740,19 +4740,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-23",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 80,
+    "dagen_tot": 77,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Aalberts persbericht jaarcijfers 2025 (26-02-2026) en halfjaarcijfers 2026 (23-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0065,
    "netto_inkoop": 28233333,
    "g1_kaal": 0.02,
-   "houdbare_groei": 0.0228,
+   "houdbare_groei": 0.0231,
    "roe": 0.06217,
-   "fair_laag": 17.658,
-   "fair_hoog": 28.964,
+   "fair_laag": 17.655,
+   "fair_hoog": 28.958,
    "payout_stabiel": 0.6783,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -4761,13 +4761,13 @@
    "d0_netto": 1.15,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.279,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 22.295,
+   "fair_ddm": 22.291,
    "waardering_bron": "dividendmodel",
    "bvps": 22.505,
    "ri_afwijking": null,
@@ -4785,7 +4785,7 @@
    "ticker": "VLK.AS",
    "naam": "Van Lanschot Kempen NV",
    "sector": "Financial Services",
-   "koers": 61.95,
+   "koers": 61.6,
    "valuta": "EUR",
    "d0": 2.75,
    "g3": -0.0772,
@@ -4819,14 +4819,14 @@
     "2025": 2.75,
     "2026": 3.8
    },
-   "mcap": 2615719680,
-   "opgehaald": "2026-12-05T00:04:22+00:00",
+   "mcap": 2600941312,
+   "opgehaald": "2026-12-08T05:46:48+00:00",
    "r": 0.0784,
    "g1": 0.03,
-   "fair": 40.482,
-   "pv_div": 23.375,
-   "pv_terminal": 29.708,
-   "koopprijs": 28.418,
+   "fair": 40.48,
+   "pv_div": 23.373,
+   "pv_terminal": 29.7,
+   "koopprijs": 28.417,
    "mos": 0.298,
    "kwaliteit": 34,
    "checks": {
@@ -4835,9 +4835,9 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.429
    },
-   "upside": -0.3465,
-   "korting_tov_koop": -0.5413,
-   "yield_nu": 0.0484,
+   "upside": -0.3429,
+   "korting_tov_koop": -0.5387,
+   "yield_nu": 0.0487,
    "yoc_koop": 0.1056,
    "d0_norm": 3.0,
    "special_div": false,
@@ -4893,19 +4893,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-24",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 81,
+    "dagen_tot": 78,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Van Lanschot Kempen jaarcijfers 2025 (26-02-2026) en de eigen pagina 'Het aandeel'",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.002,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0021,
    "netto_inkoop": 5351667,
    "g1_kaal": 0.03,
    "houdbare_groei": 0.0149,
    "roe": 0.13789,
-   "fair_laag": 42.773,
-   "fair_hoog": 67.706,
+   "fair_laag": 42.767,
+   "fair_hoog": 67.693,
    "payout_stabiel": 0.855,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -4914,13 +4914,13 @@
    "d0_netto": 3.0,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.911,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": true,
-   "fair_ri": 40.482,
-   "ri_overwinst": 9.95,
-   "fair_ddm": 53.082,
+   "fair_ri": 40.48,
+   "ri_overwinst": 9.948,
+   "fair_ddm": 53.074,
    "waardering_bron": "residual income (laagste van twee)",
    "bvps": 30.532,
    "ri_afwijking": 0.0,
@@ -4938,7 +4938,7 @@
    "ticker": "ARCAD.AS",
    "naam": "Arcadis NV",
    "sector": "Industrials",
-   "koers": 48.68,
+   "koers": 48.52,
    "valuta": "EUR",
    "d0": 1.0,
    "g3": -0.0837,
@@ -4975,14 +4975,14 @@
     "2025": 1.0,
     "2026": 1.05
    },
-   "mcap": 4180000512,
-   "opgehaald": "2026-12-05T00:03:50+00:00",
+   "mcap": 4166261760,
+   "opgehaald": "2026-12-08T05:46:05+00:00",
    "r": 0.078,
-   "g1": 0.0455,
-   "fair": 26.255,
-   "pv_div": 8.773,
-   "pv_terminal": 17.482,
-   "koopprijs": 22.054,
+   "g1": 0.0456,
+   "fair": 26.267,
+   "pv_div": 8.777,
+   "pv_terminal": 17.49,
+   "koopprijs": 22.064,
    "mos": 0.16,
    "kwaliteit": 80,
    "checks": {
@@ -4992,8 +4992,8 @@
     "verlagingen": 1,
     "diepste_verlaging": -0.283
    },
-   "upside": -0.4607,
-   "korting_tov_koop": -0.547,
+   "upside": -0.4586,
+   "korting_tov_koop": -0.5453,
    "yield_nu": 0.0216,
    "yoc_koop": 0.0476,
    "d0_norm": 1.05,
@@ -5003,43 +5003,43 @@
    "pad": [
     [
      2026,
-     1.0977
+     1.0979
     ],
     [
      2027,
-     1.1477
+     1.1479
     ],
     [
      2028,
-     1.1999
+     1.2002
     ],
     [
      2029,
-     1.2544
+     1.2549
     ],
     [
      2030,
-     1.3115
+     1.3121
     ],
     [
      2031,
-     1.3644
+     1.3652
     ],
     [
      2032,
-     1.4126
+     1.4135
     ],
     [
      2033,
-     1.4552
+     1.4562
     ],
     [
      2034,
-     1.4917
+     1.4928
     ],
     [
      2035,
-     1.5215
+     1.5226
     ]
    ],
    "guidance_type": "groei",
@@ -5050,19 +5050,19 @@
     "laatste_soort": "jaarcijfers",
     "volgende_cijfers": "2027-02-18",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 75,
+    "dagen_tot": 72,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Arcadis persbericht Q4/jaarcijfers 2025 (19-02-2026) en Q2/halfjaarcijfers 2026 (30-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0148,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0149,
    "netto_inkoop": 62000000,
    "g1_kaal": 0.03,
-   "houdbare_groei": 0.0578,
+   "houdbare_groei": 0.0571,
    "roe": 0.19146,
-   "fair_laag": 20.654,
-   "fair_hoog": 34.327,
+   "fair_laag": 20.663,
+   "fair_hoog": 34.341,
    "payout_stabiel": 0.8955,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -5071,13 +5071,13 @@
    "d0_netto": 1.05,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.903,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 26.255,
+   "fair_ddm": 26.267,
    "waardering_bron": "dividendmodel",
    "bvps": 12.382,
    "ri_afwijking": null,
@@ -5092,164 +5092,10 @@
    "dekking_wpa": 2.55
   },
   {
-   "ticker": "BAMNB.AS",
-   "naam": "Koninklijke BAM Groep nv",
-   "sector": "Industrials",
-   "koers": 14.0,
-   "valuta": "EUR",
-   "d0": 0.25,
-   "g3": null,
-   "g5": null,
-   "payout": 0.32970002,
-   "beta": 0.649,
-   "cuts_sinds_2010": 1,
-   "div_hist": {
-    "2001": 0.18189,
-    "2002": 0.24515,
-    "2003": 0.24515,
-    "2004": 0.24515,
-    "2005": 0.24515,
-    "2006": 0.55357,
-    "2007": 1.5421,
-    "2008": 2.29338,
-    "2009": 0.39541,
-    "2010": 0.07908,
-    "2011": 0.03,
-    "2012": 0.16,
-    "2013": 0.1,
-    "2014": 0.05,
-    "2016": 0.02,
-    "2017": 0.09,
-    "2018": 0.2,
-    "2019": 0.14,
-    "2023": 0.15,
-    "2024": 0.2,
-    "2025": 0.25,
-    "2026": 0.3
-   },
-   "mcap": 3636133632,
-   "opgehaald": "2026-12-05T00:03:53+00:00",
-   "r": 0.083,
-   "g1": 0.0531,
-   "fair": 7.544,
-   "pv_div": 2.529,
-   "pv_terminal": 5.015,
-   "koopprijs": 5.998,
-   "mos": 0.205,
-   "kwaliteit": 65,
-   "checks": {
-    "payout": 0.37,
-    "fcf_dekking": 5.24,
-    "netdebt_ebitda": -0.9,
-    "verlagingen": 1,
-    "diepste_verlaging": -0.5,
-    "plafond": "dividend ooit gehalveerd",
-    "zonder_plafond": 80
-   },
-   "upside": -0.4611,
-   "korting_tov_koop": -0.5716,
-   "yield_nu": 0.0214,
-   "yoc_koop": 0.05,
-   "d0_norm": 0.3,
-   "special_div": false,
-   "vlag": null,
-   "handmatig": true,
-   "pad": [
-    [
-     2026,
-     0.3159
-    ],
-    [
-     2027,
-     0.3327
-    ],
-    [
-     2028,
-     0.3503
-    ],
-    [
-     2029,
-     0.3689
-    ],
-    [
-     2030,
-     0.3885
-    ],
-    [
-     2031,
-     0.4065
-    ],
-    [
-     2032,
-     0.4227
-    ],
-    [
-     2033,
-     0.4368
-    ],
-    [
-     2034,
-     0.4484
-    ],
-    [
-     2035,
-     0.4574
-    ]
-   ],
-   "guidance_type": "groei",
-   "guidance_bron": "BAM persbericht jaarcijfers 2025 (19-02-2026) en halfjaarcijfers 2026 (30-07-2026)",
-   "guidance_notitie": "Uit het jaarbericht zelf: nettoresultaat 211 mln (2024: 82 mln), winst per aandeel 0,81 (2024: 0,31), dividendvoorstel 0,30 (+20%) plus een inkoopprogramma van 40 mln - samen circa 55% van het nettoresultaat. Beleid: 30-50% van het nettoresultaat, getoetst aan de balansstructuur. Gecorrigeerde ebitda 400 mln (+20%) bij 9% omzetgroei tot 7,0 mld. Halfjaar 2026: omzet 3,49 mld (+3%), gecorrigeerde ebitda 240 mln (+36%), marge 6,9% tegen 5,2%, nettowinst 127 mln (+25%), winst per aandeel 0,49 tegen 0,39; kaspositie 715 mln, solvabiliteit 22,9%. De outlook is bij de halfjaarcijfers VERHOOGD naar een gecorrigeerde ebitda-marge van minstens 6,5% over heel 2026; het inkoopprogramma van 40 mln is in juli afgerond. Groei 4% is mijn eigen aanname en ligt ver onder het tempo van de winst - bewust, want dit blijft een bouwer met projectrisico. Historie: tussen 2019 en 2021 werd er niets uitgekeerd, en het dividend is ooit gehalveerd; daarom een plafond op de kwaliteitsscore.",
-   "agenda": {
-    "laatste_cijfers": "2014-08-21",
-    "laatste_soort": "halfjaarcijfers",
-    "volgende_cijfers": "2027-02-18",
-    "volgende_soort": "jaarcijfers",
-    "dagen_tot": 75,
-    "guidance_gecheckt": "2026-08-15",
-    "guidance_bron": "BAM persbericht jaarcijfers 2025 (19-02-2026) en halfjaarcijfers 2026 (30-07-2026)",
-    "status": "vers"
-   },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0124,
-   "netto_inkoop": 45132000,
-   "g1_kaal": 0.04,
-   "houdbare_groei": 0.1106,
-   "roe": 0.25308,
-   "fair_laag": 5.941,
-   "fair_hoog": 9.853,
-   "payout_stabiel": 0.921,
-   "land": "NL",
-   "bron_tarief": 0.15,
-   "bron_verlies": 0.0,
-   "bron_notitie": null,
-   "d0_netto": 0.3,
-   "model_ongeschikt": false,
-   "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 1.004,
-   "beta_herkomst": "gemengd",
-   "ri_van_toepassing": false,
-   "fair_ri": null,
-   "ri_overwinst": null,
-   "fair_ddm": 7.544,
-   "waardering_bron": "dividendmodel",
-   "bvps": 3.777,
-   "ri_afwijking": null,
-   "ri_conflict": false,
-   "beta_regressie": 1.0673,
-   "beta_r2": 0.1784,
-   "op_rendementsvloer": false,
-   "onhoudbaar": false,
-   "gespannen": false,
-   "eps_nu": 0.81,
-   "eps_fwd": 0.81,
-   "dekking_wpa": 2.7
-  },
-  {
    "ticker": "HOLCO.AS",
    "naam": "Holland Colours N.V.",
    "sector": "Basic Materials",
-   "koers": 61.5,
+   "koers": 60.5,
    "valuta": "EUR",
    "d0": 6.85,
    "g3": 0.0504,
@@ -5279,14 +5125,14 @@
     "2025": 6.85,
     "2026": 2.02
    },
-   "mcap": 52911588,
-   "opgehaald": "2026-12-05T00:04:05+00:00",
+   "mcap": 52051236,
+   "opgehaald": "2026-12-08T05:46:25+00:00",
    "r": 0.0787,
    "g1": 0.0,
-   "fair": 34.831,
+   "fair": 34.825,
    "pv_div": 13.78,
-   "pv_terminal": 21.051,
-   "koopprijs": 26.123,
+   "pv_terminal": 21.045,
+   "koopprijs": 26.119,
    "mos": 0.25,
    "kwaliteit": 50,
    "checks": {
@@ -5297,9 +5143,9 @@
     "plafond": "kasstroom dekt dividend niet",
     "zonder_plafond": 75
    },
-   "upside": -0.4336,
-   "korting_tov_koop": -0.5752,
-   "yield_nu": 0.0328,
+   "upside": -0.4244,
+   "korting_tov_koop": -0.5683,
+   "yield_nu": 0.0334,
    "yoc_koop": 0.0773,
    "d0_norm": 2.02,
    "special_div": false,
@@ -5360,14 +5206,14 @@
     "guidance_bron": "Holland Colours persbericht jaarcijfers boekjaar 2025/2026 (28-05-2026), dividend vastgesteld op de AVA van juli 2026",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.0,
    "houdbare_groei": 0.0281,
    "roe": 0.056149997,
-   "fair_laag": 27.722,
-   "fair_hoog": 45.025,
+   "fair_laag": 27.718,
+   "fair_hoog": 45.015,
    "payout_stabiel": 0.6438,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -5376,13 +5222,13 @@
    "d0_netto": 2.02,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.917,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 34.831,
+   "fair_ddm": 34.825,
    "waardering_bron": "dividendmodel",
    "bvps": 70.933,
    "ri_afwijking": null,
@@ -5395,6 +5241,160 @@
    "eps_nu": 4.05,
    "eps_fwd": 4.05,
    "dekking_wpa": 2.0
+  },
+  {
+   "ticker": "BAMNB.AS",
+   "naam": "Koninklijke BAM Groep nv",
+   "sector": "Industrials",
+   "koers": 13.92,
+   "valuta": "EUR",
+   "d0": 0.25,
+   "g3": null,
+   "g5": null,
+   "payout": 0.32970002,
+   "beta": 0.649,
+   "cuts_sinds_2010": 1,
+   "div_hist": {
+    "2001": 0.18189,
+    "2002": 0.24515,
+    "2003": 0.24515,
+    "2004": 0.24515,
+    "2005": 0.24515,
+    "2006": 0.55357,
+    "2007": 1.5421,
+    "2008": 2.29338,
+    "2009": 0.39541,
+    "2010": 0.07908,
+    "2011": 0.03,
+    "2012": 0.16,
+    "2013": 0.1,
+    "2014": 0.05,
+    "2016": 0.02,
+    "2017": 0.09,
+    "2018": 0.2,
+    "2019": 0.14,
+    "2023": 0.15,
+    "2024": 0.2,
+    "2025": 0.25,
+    "2026": 0.3
+   },
+   "mcap": 3615355648,
+   "opgehaald": "2026-12-08T05:46:09+00:00",
+   "r": 0.083,
+   "g1": 0.0532,
+   "fair": 7.548,
+   "pv_div": 2.53,
+   "pv_terminal": 5.017,
+   "koopprijs": 6.0,
+   "mos": 0.205,
+   "kwaliteit": 65,
+   "checks": {
+    "payout": 0.37,
+    "fcf_dekking": 5.24,
+    "netdebt_ebitda": -0.9,
+    "verlagingen": 1,
+    "diepste_verlaging": -0.5,
+    "plafond": "dividend ooit gehalveerd",
+    "zonder_plafond": 80
+   },
+   "upside": -0.4578,
+   "korting_tov_koop": -0.5689,
+   "yield_nu": 0.0216,
+   "yoc_koop": 0.05,
+   "d0_norm": 0.3,
+   "special_div": false,
+   "vlag": null,
+   "handmatig": true,
+   "pad": [
+    [
+     2026,
+     0.3159
+    ],
+    [
+     2027,
+     0.3327
+    ],
+    [
+     2028,
+     0.3504
+    ],
+    [
+     2029,
+     0.3691
+    ],
+    [
+     2030,
+     0.3887
+    ],
+    [
+     2031,
+     0.4068
+    ],
+    [
+     2032,
+     0.423
+    ],
+    [
+     2033,
+     0.4371
+    ],
+    [
+     2034,
+     0.4487
+    ],
+    [
+     2035,
+     0.4577
+    ]
+   ],
+   "guidance_type": "groei",
+   "guidance_bron": "BAM persbericht jaarcijfers 2025 (19-02-2026) en halfjaarcijfers 2026 (30-07-2026)",
+   "guidance_notitie": "Uit het jaarbericht zelf: nettoresultaat 211 mln (2024: 82 mln), winst per aandeel 0,81 (2024: 0,31), dividendvoorstel 0,30 (+20%) plus een inkoopprogramma van 40 mln - samen circa 55% van het nettoresultaat. Beleid: 30-50% van het nettoresultaat, getoetst aan de balansstructuur. Gecorrigeerde ebitda 400 mln (+20%) bij 9% omzetgroei tot 7,0 mld. Halfjaar 2026: omzet 3,49 mld (+3%), gecorrigeerde ebitda 240 mln (+36%), marge 6,9% tegen 5,2%, nettowinst 127 mln (+25%), winst per aandeel 0,49 tegen 0,39; kaspositie 715 mln, solvabiliteit 22,9%. De outlook is bij de halfjaarcijfers VERHOOGD naar een gecorrigeerde ebitda-marge van minstens 6,5% over heel 2026; het inkoopprogramma van 40 mln is in juli afgerond. Groei 4% is mijn eigen aanname en ligt ver onder het tempo van de winst - bewust, want dit blijft een bouwer met projectrisico. Historie: tussen 2019 en 2021 werd er niets uitgekeerd, en het dividend is ooit gehalveerd; daarom een plafond op de kwaliteitsscore.",
+   "agenda": {
+    "laatste_cijfers": "2014-08-21",
+    "laatste_soort": "halfjaarcijfers",
+    "volgende_cijfers": "2027-02-18",
+    "volgende_soort": "jaarcijfers",
+    "dagen_tot": 72,
+    "guidance_gecheckt": "2026-08-15",
+    "guidance_bron": "BAM persbericht jaarcijfers 2025 (19-02-2026) en halfjaarcijfers 2026 (30-07-2026)",
+    "status": "vers"
+   },
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0125,
+   "netto_inkoop": 45132000,
+   "g1_kaal": 0.04,
+   "houdbare_groei": 0.1112,
+   "roe": 0.25308,
+   "fair_laag": 5.944,
+   "fair_hoog": 9.857,
+   "payout_stabiel": 0.921,
+   "land": "NL",
+   "bron_tarief": 0.15,
+   "bron_verlies": 0.0,
+   "bron_notitie": null,
+   "d0_netto": 0.3,
+   "model_ongeschikt": false,
+   "groei_boven_houdbaar": false,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 1.004,
+   "beta_herkomst": "gemengd",
+   "ri_van_toepassing": false,
+   "fair_ri": null,
+   "ri_overwinst": null,
+   "fair_ddm": 7.548,
+   "waardering_bron": "dividendmodel",
+   "bvps": 3.777,
+   "ri_afwijking": null,
+   "ri_conflict": false,
+   "beta_regressie": 1.0673,
+   "beta_r2": 0.1784,
+   "op_rendementsvloer": false,
+   "onhoudbaar": false,
+   "gespannen": false,
+   "eps_nu": 0.81,
+   "eps_fwd": 0.81,
+   "dekking_wpa": 2.7
   },
   {
    "ticker": "PORF.AS",
@@ -5418,12 +5418,12 @@
     "2026": 0.6
    },
    "mcap": 14622589,
-   "opgehaald": "2026-12-05T00:04:15+00:00",
+   "opgehaald": "2026-12-08T05:46:38+00:00",
    "r": 0.065,
    "g1": 0.0,
    "fair": 9.868,
    "pv_div": 4.362,
-   "pv_terminal": 5.507,
+   "pv_terminal": 5.506,
    "koopprijs": 5.921,
    "mos": 0.4,
    "kwaliteit": 0,
@@ -5434,7 +5434,7 @@
     "netdebt_ebitda": 7.86,
     "verlagingen": 0
    },
-   "upside": -0.3001,
+   "upside": -0.3002,
    "korting_tov_koop": -0.5801,
    "yield_nu": 0.0426,
    "yoc_koop": 0.1013,
@@ -5497,14 +5497,14 @@
     "guidance_bron": "Royal Delft Group jaarverslag 2025 (23-03-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.0,
    "houdbare_groei": 0.4414,
    "roe": 0.04013,
-   "fair_laag": 7.935,
-   "fair_hoog": 12.617,
+   "fair_laag": 7.934,
+   "fair_hoog": 12.616,
    "payout_stabiel": 0.5016,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -5513,7 +5513,7 @@
    "d0_netto": 0.6,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.613,
    "beta_herkomst": "sector",
    "ri_van_toepassing": false,
@@ -5537,7 +5537,7 @@
    "ticker": "APAM.AS",
    "naam": "Aperam S.A.",
    "sector": "Basic Materials",
-   "koers": 32.7,
+   "koers": 32.8,
    "valuta": "EUR",
    "d0": 2.0,
    "g3": 0.0,
@@ -5546,10 +5546,10 @@
    "beta": 1.788,
    "cuts_sinds_2010": 0,
    "div_hist": {
-    "2011": 0.69255,
-    "2012": 0.69255,
-    "2016": 1.15425,
-    "2017": 1.32253,
+    "2011": 0.68993,
+    "2012": 0.68993,
+    "2016": 1.14988,
+    "2017": 1.32121,
     "2018": 1.53541,
     "2019": 1.75,
     "2020": 1.75,
@@ -5560,14 +5560,14 @@
     "2025": 2.0,
     "2026": 2.0
    },
-   "mcap": 2369565696,
-   "opgehaald": "2026-12-05T00:03:49+00:00",
+   "mcap": 2376812032,
+   "opgehaald": "2026-12-08T05:46:04+00:00",
    "r": 0.0938,
    "g1": 0.0,
-   "fair": 19.78,
+   "fair": 19.778,
    "pv_div": 12.751,
-   "pv_terminal": 7.029,
-   "koopprijs": 13.174,
+   "pv_terminal": 7.027,
+   "koopprijs": 13.172,
    "mos": 0.334,
    "kwaliteit": 22,
    "checks": {
@@ -5576,9 +5576,9 @@
     "netdebt_ebitda": 4.41,
     "verlagingen": 0
    },
-   "upside": -0.3951,
-   "korting_tov_koop": -0.5971,
-   "yield_nu": 0.0612,
+   "upside": -0.397,
+   "korting_tov_koop": -0.5984,
+   "yield_nu": 0.061,
    "yoc_koop": 0.1518,
    "d0_norm": 2.0,
    "special_div": false,
@@ -5634,19 +5634,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-05",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 62,
+    "dagen_tot": 59,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "aperam.com/investors/equity-investors/dividend - dividendschema 6 februari 2026",
     "status": "verouderd"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": 0,
    "g1_kaal": 0.0,
    "houdbare_groei": -0.6896,
    "roe": 0.04794,
-   "fair_laag": 16.709,
-   "fair_hoog": 23.953,
+   "fair_laag": 16.707,
+   "fair_hoog": 23.95,
    "payout_stabiel": 0.5828,
    "land": "LU",
    "bron_tarief": 0.15,
@@ -5655,13 +5655,13 @@
    "d0_netto": 2.0,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.219,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 19.78,
+   "fair_ddm": 19.778,
    "waardering_bron": "dividendmodel",
    "bvps": 45.305,
    "ri_afwijking": null,
@@ -5679,7 +5679,7 @@
    "ticker": "AKZA.AS",
    "naam": "Akzo Nobel N.V.",
    "sector": "Basic Materials",
-   "koers": 67.88,
+   "koers": 67.1,
    "valuta": "EUR",
    "d0": 1.98,
    "g3": 0.0,
@@ -5717,14 +5717,14 @@
     "2025": 1.98,
     "2026": 1.98
    },
-   "mcap": 11634631680,
-   "opgehaald": "2026-12-05T00:03:47+00:00",
+   "mcap": 11500939264,
+   "opgehaald": "2026-12-08T05:46:01+00:00",
    "r": 0.0814,
    "g1": 0.0,
-   "fair": 36.726,
-   "pv_div": 13.34,
-   "pv_terminal": 23.386,
-   "koopprijs": 25.672,
+   "fair": 36.72,
+   "pv_div": 13.339,
+   "pv_terminal": 23.381,
+   "koopprijs": 25.667,
    "mos": 0.301,
    "kwaliteit": 33,
    "checks": {
@@ -5734,9 +5734,9 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.708
    },
-   "upside": -0.459,
-   "korting_tov_koop": -0.6218,
-   "yield_nu": 0.0292,
+   "upside": -0.4528,
+   "korting_tov_koop": -0.6175,
+   "yield_nu": 0.0295,
    "yoc_koop": 0.0771,
    "d0_norm": 1.98,
    "special_div": false,
@@ -5792,7 +5792,7 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-03",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 60,
+    "dagen_tot": 57,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "akzonobel.com/en/investors/dividend - slotdividend 1,54 betaalbaar 6 mei 2026",
     "status": "verouderd"
@@ -5803,8 +5803,8 @@
    "g1_kaal": 0.0,
    "houdbare_groei": 0.0676,
    "roe": 0.14863,
-   "fair_laag": 29.007,
-   "fair_hoog": 47.853,
+   "fair_laag": 29.002,
+   "fair_hoog": 47.843,
    "payout_stabiel": 0.8654,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -5813,13 +5813,13 @@
    "d0_netto": 1.98,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.972,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 36.726,
+   "fair_ddm": 36.72,
    "waardering_bron": "dividendmodel",
    "bvps": 28.314,
    "ri_afwijking": null,
@@ -5837,7 +5837,7 @@
    "ticker": "CRBN.AS",
    "naam": "Corbion N.V.",
    "sector": "Basic Materials",
-   "koers": 26.12,
+   "koers": 26.08,
    "valuta": "EUR",
    "d0": 0.64,
    "g3": 0.0455,
@@ -5874,14 +5874,14 @@
     "2025": 0.64,
     "2026": 1.0
    },
-   "mcap": 1505866496,
-   "opgehaald": "2026-12-05T00:03:57+00:00",
+   "mcap": 1503560448,
+   "opgehaald": "2026-12-08T05:46:15+00:00",
    "r": 0.0834,
    "g1": 0.0303,
-   "fair": 14.021,
+   "fair": 14.018,
    "pv_div": 4.876,
-   "pv_terminal": 9.144,
-   "koopprijs": 9.464,
+   "pv_terminal": 9.142,
+   "koopprijs": 9.462,
    "mos": 0.325,
    "kwaliteit": 25,
    "checks": {
@@ -5893,8 +5893,8 @@
     "plafond": "negatieve vrije kasstroom",
     "zonder_plafond": 30
    },
-   "upside": -0.4632,
-   "korting_tov_koop": -0.6377,
+   "upside": -0.4625,
+   "korting_tov_koop": -0.6372,
    "yield_nu": 0.0245,
    "yoc_koop": 0.0676,
    "d0_norm": 0.64,
@@ -5951,19 +5951,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-03-04",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 89,
+    "dagen_tot": 86,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Corbion persbericht jaarcijfers 2025 (26-02-2026) en halfjaarcijfers 2026 (31-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.01,
    "netto_inkoop": 15000000,
    "g1_kaal": 0.02,
    "houdbare_groei": 0.0217,
    "roe": 0.083950005,
-   "fair_laag": 11.057,
-   "fair_hoog": 18.29,
+   "fair_laag": 11.055,
+   "fair_hoog": 18.286,
    "payout_stabiel": 0.7618,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -5972,13 +5972,13 @@
    "d0_netto": 0.64,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.012,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 14.021,
+   "fair_ddm": 14.018,
    "waardering_bron": "dividendmodel",
    "bvps": 13.108,
    "ri_afwijking": null,
@@ -5996,7 +5996,7 @@
    "ticker": "FAGR.BR",
    "naam": "Fagron NV",
    "sector": "Healthcare",
-   "koers": 26.35,
+   "koers": 26.2,
    "valuta": "EUR",
    "d0": 0.35,
    "g3": 0.2051,
@@ -6023,14 +6023,14 @@
     "2025": 0.35,
     "2026": 0.4
    },
-   "mcap": 1933843584,
-   "opgehaald": "2026-12-05T00:04:01+00:00",
-   "r": 0.0724,
+   "mcap": 1922835072,
+   "opgehaald": "2026-12-08T05:46:19+00:00",
+   "r": 0.0728,
    "g1": 0.05,
-   "fair": 10.736,
-   "pv_div": 3.503,
-   "pv_terminal": 7.232,
-   "koopprijs": 8.277,
+   "fair": 10.704,
+   "pv_div": 3.497,
+   "pv_terminal": 7.207,
+   "koopprijs": 8.253,
    "mos": 0.229,
    "kwaliteit": 57,
    "checks": {
@@ -6040,10 +6040,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.85
    },
-   "upside": -0.5926,
-   "korting_tov_koop": -0.6859,
-   "yield_nu": 0.0152,
-   "yoc_koop": 0.0483,
+   "upside": -0.5915,
+   "korting_tov_koop": -0.685,
+   "yield_nu": 0.0153,
+   "yoc_koop": 0.0485,
    "d0_norm": 0.4,
    "special_div": false,
    "vlag": null,
@@ -6098,19 +6098,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-11",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 68,
+    "dagen_tot": 65,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Fagron persbericht jaarresultaten 2025 (12-02-2026) en halfjaarresultaten 2026 (30-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": -0.0004,
    "netto_inkoop": -794333,
    "g1_kaal": 0.05,
    "houdbare_groei": 0.1136,
    "roe": 0.16701001,
-   "fair_laag": 8.43,
-   "fair_hoog": 14.06,
+   "fair_laag": 8.406,
+   "fair_hoog": 14.017,
    "payout_stabiel": 0.8802,
    "land": "BE",
    "bron_tarief": 0.3,
@@ -6119,13 +6119,13 @@
    "d0_netto": 0.34,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
-   "beta_gebruikt": 0.791,
+   "r_stabiel": 0.0829,
+   "beta_gebruikt": 0.798,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 10.736,
+   "fair_ddm": 10.704,
    "waardering_bron": "dividendmodel",
    "bvps": 8.107,
    "ri_afwijking": null,
@@ -6143,7 +6143,7 @@
    "ticker": "HAL.AS",
    "naam": "HAL Trust",
    "sector": "Financial Services",
-   "koers": 184.0,
+   "koers": 188.6,
    "valuta": "EUR",
    "d0": 2.9,
    "g3": 0.0197,
@@ -6152,8 +6152,8 @@
    "beta": 0.606,
    "cuts_sinds_2010": 3,
    "div_hist": {
-    "1999": 1.04393,
-    "2000": 1.04393,
+    "1999": 1.03997,
+    "2000": 1.03997,
     "2001": 1.21749,
     "2002": 1.21749,
     "2003": 1.55664,
@@ -6181,14 +6181,14 @@
     "2025": 2.9,
     "2026": 3.5
    },
-   "mcap": 16617796608,
-   "opgehaald": "2026-12-05T00:04:02+00:00",
+   "mcap": 17033241600,
+   "opgehaald": "2026-12-08T05:46:22+00:00",
    "r": 0.0675,
    "g1": 0.0179,
-   "fair": 66.687,
-   "pv_div": 22.555,
-   "pv_terminal": 44.132,
-   "koopprijs": 50.615,
+   "fair": 66.674,
+   "pv_div": 22.554,
+   "pv_terminal": 44.12,
+   "koopprijs": 50.606,
    "mos": 0.241,
    "kwaliteit": 53,
    "checks": {
@@ -6198,9 +6198,9 @@
     "verlagingen": 3,
     "diepste_verlaging": -0.374
    },
-   "upside": -0.6376,
-   "korting_tov_koop": -0.7249,
-   "yield_nu": 0.0158,
+   "upside": -0.6465,
+   "korting_tov_koop": -0.7317,
+   "yield_nu": 0.0154,
    "yoc_koop": 0.0573,
    "d0_norm": 2.9,
    "special_div": false,
@@ -6256,7 +6256,7 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-03-25",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 110,
+    "dagen_tot": 107,
     "guidance_gecheckt": null,
     "guidance_bron": null,
     "status": "nooit"
@@ -6267,8 +6267,8 @@
    "g1_kaal": 0.0179,
    "houdbare_groei": 0.0751,
    "roe": 0.09681,
-   "fair_laag": 52.381,
-   "fair_hoog": 87.338,
+   "fair_laag": 52.372,
+   "fair_hoog": 87.319,
    "payout_stabiel": 0.7934,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -6277,13 +6277,13 @@
    "d0_netto": 2.9,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.694,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": true,
-   "fair_ri": 215.566,
-   "ri_overwinst": 35.338,
-   "fair_ddm": 66.687,
+   "fair_ri": 215.552,
+   "ri_overwinst": 35.324,
+   "fair_ddm": 66.674,
    "waardering_bron": "dividendmodel (laagste van twee)",
    "bvps": 180.228,
    "ri_afwijking": 2.233,
@@ -6293,15 +6293,15 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 15.66,
+   "eps_nu": 15.83,
    "eps_fwd": 11.71,
-   "dekking_wpa": 5.4
+   "dekking_wpa": 5.46
   },
   {
    "ticker": "IMCD.AS",
    "naam": "IMCD N.V.",
    "sector": "Basic Materials",
-   "koers": 107.4,
+   "koers": 107.15,
    "valuta": "EUR",
    "d0": 2.15,
    "g3": 0.0989,
@@ -6323,14 +6323,14 @@
     "2025": 2.15,
     "2026": 1.81
    },
-   "mcap": 6341428736,
-   "opgehaald": "2026-12-05T00:04:06+00:00",
+   "mcap": 6325367808,
+   "opgehaald": "2026-12-08T05:46:27+00:00",
    "r": 0.0891,
    "g1": 0.0,
-   "fair": 31.706,
+   "fair": 31.7,
    "pv_div": 11.782,
-   "pv_terminal": 19.923,
-   "koopprijs": 28.06,
+   "pv_terminal": 19.918,
+   "koopprijs": 28.055,
    "mos": 0.115,
    "kwaliteit": 95,
    "checks": {
@@ -6339,8 +6339,8 @@
     "netdebt_ebitda": 3.02,
     "verlagingen": 0
    },
-   "upside": -0.7048,
-   "korting_tov_koop": -0.7387,
+   "upside": -0.7041,
+   "korting_tov_koop": -0.7382,
    "yield_nu": 0.0169,
    "yoc_koop": 0.0645,
    "d0_norm": 1.81,
@@ -6397,19 +6397,19 @@
     "laatste_soort": "Q1",
     "volgende_cijfers": "2027-02-19",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 76,
+    "dagen_tot": 73,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "imcdgroup.com/investors - jaarcijfers 2025, dividendvoorstel AVA 30 april 2026",
     "status": "vers"
    },
    "override_gewijzigd": "2026-08-15T19:33:40+00:00",
-   "inkoop_rend": -0.0147,
+   "inkoop_rend": -0.0148,
    "netto_inkoop": -93520000,
    "g1_kaal": 0.0,
    "houdbare_groei": 0.0731,
    "roe": 0.11225,
-   "fair_laag": 25.103,
-   "fair_hoog": 41.213,
+   "fair_laag": 25.099,
+   "fair_hoog": 41.205,
    "payout_stabiel": 0.8218,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -6418,13 +6418,13 @@
    "d0_netto": 1.81,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.125,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 31.706,
+   "fair_ddm": 31.7,
    "waardering_bron": "dividendmodel",
    "bvps": 35.955,
    "ri_afwijking": null,
@@ -6442,7 +6442,7 @@
    "ticker": "BESI.AS",
    "naam": "BE Semiconductor Industries N.V.",
    "sector": "Technology",
-   "koers": 142.45,
+   "koers": 139.85,
    "valuta": "EUR",
    "d0": 2.18,
    "g3": -0.1317,
@@ -6468,14 +6468,14 @@
     "2025": 2.18,
     "2026": 1.58
    },
-   "mcap": 11260729344,
-   "opgehaald": "2026-12-05T00:03:54+00:00",
+   "mcap": 11055199232,
+   "opgehaald": "2026-12-08T05:46:10+00:00",
    "r": 0.1115,
    "g1": 0.0173,
-   "fair": 35.921,
-   "pv_div": 13.851,
-   "pv_terminal": 22.07,
-   "koopprijs": 29.204,
+   "fair": 35.915,
+   "pv_div": 13.85,
+   "pv_terminal": 22.064,
+   "koopprijs": 29.199,
    "mos": 0.187,
    "kwaliteit": 71,
    "checks": {
@@ -6485,10 +6485,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.246
    },
-   "upside": -0.7478,
-   "korting_tov_koop": -0.795,
-   "yield_nu": 0.0153,
-   "yoc_koop": 0.0746,
+   "upside": -0.7432,
+   "korting_tov_koop": -0.7912,
+   "yield_nu": 0.0156,
+   "yoc_koop": 0.0747,
    "d0_norm": 2.18,
    "special_div": false,
    "vlag": null,
@@ -6543,19 +6543,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-25",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 82,
+    "dagen_tot": 79,
     "guidance_gecheckt": null,
     "guidance_bron": null,
     "status": "nooit"
    },
    "override_gewijzigd": null,
-   "inkoop_rend": 0.0111,
+   "inkoop_rend": 0.0113,
    "netto_inkoop": 125062333,
    "g1_kaal": 0.0173,
-   "houdbare_groei": 0.0734,
+   "houdbare_groei": 0.078,
    "roe": 0.56796,
-   "fair_laag": 28.604,
-   "fair_hoog": 46.423,
+   "fair_laag": 28.6,
+   "fair_hoog": 46.414,
    "payout_stabiel": 0.9648,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -6564,13 +6564,13 @@
    "d0_netto": 2.18,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.573,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 35.921,
+   "fair_ddm": 35.915,
    "waardering_bron": "dividendmodel",
    "bvps": 8.195,
    "ri_afwijking": null,
@@ -6580,7 +6580,7 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 3.63,
+   "eps_nu": 3.7,
    "eps_fwd": 6.53827,
    "dekking_wpa": 3.0
   },
@@ -6588,7 +6588,7 @@
    "ticker": "FUR.AS",
    "naam": "Fugro N.V.",
    "sector": "Energy",
-   "koers": 8.47,
+   "koers": 8.38,
    "valuta": "EUR",
    "d0": 0.75,
    "g3": null,
@@ -6613,9 +6613,9 @@
     "2025": 0.75,
     "2026": 0.15
    },
-   "mcap": 943002048,
-   "opgehaald": "2026-12-05T00:04:02+00:00",
-   "r": 0.0717,
+   "mcap": 932981952,
+   "opgehaald": "2026-12-08T05:46:21+00:00",
+   "r": 0.0718,
    "g1": 0.0,
    "fair": 2.349,
    "pv_div": 1.057,
@@ -6630,10 +6630,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.821
    },
-   "upside": -0.7227,
-   "korting_tov_koop": -0.807,
-   "yield_nu": 0.0177,
-   "yoc_koop": 0.0917,
+   "upside": -0.7197,
+   "korting_tov_koop": -0.8049,
+   "yield_nu": 0.0179,
+   "yoc_koop": 0.0918,
    "d0_norm": 0.15,
    "special_div": false,
    "vlag": null,
@@ -6688,19 +6688,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-03-04",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 89,
+    "dagen_tot": 86,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Fugro dividendbeleidspagina, jaarcijfers 2025 (27-02-2026) en halfjaarcijfers 2026 (31-07-2026)",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0338,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0342,
    "netto_inkoop": 31900000,
    "g1_kaal": 0.0,
    "houdbare_groei": -0.0359,
    "roe": -0.04972,
    "fair_laag": 1.893,
-   "fair_hoog": 2.997,
+   "fair_hoog": 2.996,
    "payout_stabiel": null,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -6709,7 +6709,7 @@
    "d0_netto": 0.15,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.778,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
@@ -6733,7 +6733,7 @@
    "ticker": "AMG.AS",
    "naam": "AMG Critical Materials N.V.",
    "sector": "Basic Materials",
-   "koers": 21.82,
+   "koers": 21.52,
    "valuta": "EUR",
    "d0": 0.4,
    "g3": -0.1264,
@@ -6755,14 +6755,14 @@
     "2025": 0.4,
     "2026": 0.4
    },
-   "mcap": 776488704,
-   "opgehaald": "2026-12-05T00:03:49+00:00",
+   "mcap": 765812864,
+   "opgehaald": "2026-12-08T05:46:03+00:00",
    "r": 0.0951,
-   "g1": 0.0033,
-   "fair": 4.904,
-   "pv_div": 2.572,
-   "pv_terminal": 2.332,
-   "koopprijs": 4.045,
+   "g1": 0.0034,
+   "fair": 4.906,
+   "pv_div": 2.573,
+   "pv_terminal": 2.333,
+   "koopprijs": 4.047,
    "mos": 0.175,
    "kwaliteit": 75,
    "checks": {
@@ -6772,10 +6772,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.333
    },
-   "upside": -0.7753,
-   "korting_tov_koop": -0.8146,
-   "yield_nu": 0.0183,
-   "yoc_koop": 0.0989,
+   "upside": -0.772,
+   "korting_tov_koop": -0.8119,
+   "yield_nu": 0.0186,
+   "yoc_koop": 0.0988,
    "d0_norm": 0.4,
    "special_div": false,
    "vlag": null,
@@ -6783,7 +6783,7 @@
    "pad": [
     [
      2026,
-     0.4013
+     0.4014
     ],
     [
      2027,
@@ -6791,35 +6791,35 @@
     ],
     [
      2028,
-     0.404
+     0.4041
     ],
     [
      2029,
-     0.4053
+     0.4055
     ],
     [
      2030,
-     0.4067
+     0.4069
     ],
     [
      2031,
-     0.4094
+     0.4096
     ],
     [
      2032,
-     0.4135
+     0.4137
     ],
     [
      2033,
-     0.419
+     0.4193
     ],
     [
      2034,
-     0.4259
+     0.4262
     ],
     [
      2035,
-     0.4345
+     0.4348
     ]
    ],
    "guidance_type": null,
@@ -6830,19 +6830,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-24",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 81,
+    "dagen_tot": 78,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "AMG persbericht jaarcijfers 2025 (25-02-2026) en Q2 2026 (29-07-2026)",
     "status": "verouderd"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0033,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0034,
    "netto_inkoop": 2589333,
    "g1_kaal": 0.0,
    "houdbare_groei": 0.0089,
    "roe": 0.031089999,
-   "fair_laag": 4.029,
-   "fair_hoog": 6.128,
+   "fair_laag": 4.031,
+   "fair_hoog": 6.13,
    "payout_stabiel": 0.3567,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -6851,13 +6851,13 @@
    "d0_netto": 0.4,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.245,
    "beta_herkomst": "gemengd",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 4.904,
+   "fair_ddm": 4.906,
    "waardering_bron": "dividendmodel",
    "bvps": 18.600346,
    "ri_afwijking": null,
@@ -6875,7 +6875,7 @@
    "ticker": "ASML.AS",
    "naam": "ASML Holding N.V.",
    "sector": "Technology",
-   "koers": 1235.0,
+   "koers": 1222.6,
    "valuta": "EUR",
    "d0": 6.56,
    "g3": 0.0062,
@@ -6905,14 +6905,14 @@
     "2025": 6.56,
     "2026": 8.06
    },
-   "mcap": 475990884352,
-   "opgehaald": "2026-12-05T00:03:51+00:00",
-   "r": 0.1148,
+   "mcap": 471211704320,
+   "opgehaald": "2026-12-08T05:46:06+00:00",
+   "r": 0.1149,
    "g1": 0.0854,
-   "fair": 178.718,
-   "pv_div": 62.555,
-   "pv_terminal": 116.163,
-   "koopprijs": 160.846,
+   "fair": 178.686,
+   "pv_div": 62.552,
+   "pv_terminal": 116.134,
+   "koopprijs": 160.818,
    "mos": 0.1,
    "kwaliteit": 100,
    "checks": {
@@ -6921,8 +6921,8 @@
     "netdebt_ebitda": -0.67,
     "verlagingen": 0
    },
-   "upside": -0.8553,
-   "korting_tov_koop": -0.8698,
+   "upside": -0.8538,
+   "korting_tov_koop": -0.8685,
    "yield_nu": 0.0061,
    "yoc_koop": 0.0466,
    "d0_norm": 7.5,
@@ -6979,19 +6979,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-01-27",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 53,
+    "dagen_tot": 50,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "asml.com/en/investors/why-invest-in-asml/capital-return-and-financing + jaarverslag 2025 (Form 20-F)",
     "status": "verouderd"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.005,
    "netto_inkoop": 2361433333,
    "g1_kaal": 0.08,
-   "houdbare_groei": 0.3478,
+   "houdbare_groei": 0.3375,
    "roe": 0.65636003,
-   "fair_laag": 141.744,
-   "fair_hoog": 231.753,
+   "fair_laag": 141.722,
+   "fair_hoog": 231.704,
    "payout_stabiel": 0.9695,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -7000,13 +7000,13 @@
    "d0_netto": 7.5,
    "model_ongeschikt": true,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.64,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 178.718,
+   "fair_ddm": 178.686,
    "waardering_bron": "dividendmodel",
    "bvps": 57.593,
    "ri_afwijking": null,
@@ -7024,9 +7024,9 @@
    "ticker": "MT.AS",
    "naam": "ArcelorMittal S.A.",
    "sector": "Basic Materials",
-   "koers": 56.68,
+   "koers": 57.02,
    "valuta": "EUR",
-   "d0": 0.50787,
+   "d0": 0.50594,
    "g3": 0.1312,
    "g5": null,
    "payout": 0.52889997,
@@ -7034,32 +7034,32 @@
    "cuts_sinds_2010": 4,
    "div_hist": {
     "2006": 3.76956,
-    "2007": 5.72387,
-    "2008": 2.82228,
-    "2009": 1.41114,
-    "2010": 1.41114,
-    "2011": 1.1482,
-    "2012": 1.25363,
-    "2013": 0.3763,
-    "2014": 0.3763,
-    "2015": 0.3763,
+    "2007": 5.70217,
+    "2008": 2.81158,
+    "2009": 1.40579,
+    "2010": 1.40579,
+    "2011": 1.14587,
+    "2012": 1.24887,
+    "2013": 0.37488,
+    "2014": 0.37488,
+    "2015": 0.37488,
     "2018": 0.08415,
-    "2019": 0.18468,
+    "2019": 0.18398,
     "2021": 0.24588,
-    "2022": 0.35089,
-    "2023": 0.4063,
-    "2024": 0.4617,
-    "2025": 0.50787,
-    "2026": 0.54557
+    "2022": 0.34956,
+    "2023": 0.40476,
+    "2024": 0.45995,
+    "2025": 0.50594,
+    "2026": 0.54399
    },
-   "mcap": 42619674624,
-   "opgehaald": "2026-12-05T00:04:09+00:00",
+   "mcap": 42875334656,
+   "opgehaald": "2026-12-08T05:46:31+00:00",
    "r": 0.0915,
-   "g1": 0.0631,
-   "fair": 10.132,
-   "pv_div": 4.399,
-   "pv_terminal": 5.733,
-   "koopprijs": 6.839,
+   "g1": 0.0629,
+   "fair": 10.118,
+   "pv_div": 4.395,
+   "pv_terminal": 5.723,
+   "koopprijs": 6.83,
    "mos": 0.325,
    "kwaliteit": 25,
    "checks": {
@@ -7069,10 +7069,10 @@
     "verlagingen": 4,
     "diepste_verlaging": -0.776
    },
-   "upside": -0.8212,
-   "korting_tov_koop": -0.8793,
-   "yield_nu": 0.0092,
-   "yoc_koop": 0.0761,
+   "upside": -0.8226,
+   "korting_tov_koop": -0.8802,
+   "yield_nu": 0.0091,
+   "yoc_koop": 0.0762,
    "d0_norm": 0.5202,
    "special_div": false,
    "vlag": null,
@@ -7080,43 +7080,43 @@
    "pad": [
     [
      2026,
-     0.553
+     0.5529
     ],
     [
      2027,
-     0.5879
+     0.5876
     ],
     [
      2028,
-     0.625
+     0.6246
     ],
     [
      2029,
-     0.6644
+     0.6638
     ],
     [
      2030,
-     0.7063
+     0.7056
     ],
     [
      2031,
-     0.7447
+     0.7439
     ],
     [
      2032,
-     0.7789
+     0.7779
     ],
     [
      2033,
-     0.8079
+     0.8067
     ],
     [
      2034,
-     0.831
+     0.8298
     ],
     [
      2035,
-     0.8476
+     0.8464
     ]
    ],
    "guidance_type": "groei",
@@ -7127,19 +7127,19 @@
     "laatste_soort": "Q3",
     "volgende_cijfers": "2027-02-04",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 61,
+    "dagen_tot": 58,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "corporate.arcelormittal.com/investors/equity-investors/dividends + jaarverslag 2025 (Form 20-F)",
     "status": "verouderd"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
-   "inkoop_rend": 0.0217,
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
+   "inkoop_rend": 0.0215,
    "netto_inkoop": 923333333,
    "g1_kaal": 0.04,
-   "houdbare_groei": -0.0053,
+   "houdbare_groei": -0.0055,
    "roe": 0.018339999,
-   "fair_laag": 8.174,
-   "fair_hoog": 12.905,
+   "fair_laag": 8.163,
+   "fair_hoog": 12.887,
    "payout_stabiel": null,
    "land": "LU",
    "bron_tarief": 0.15,
@@ -7148,13 +7148,13 @@
    "d0_netto": 0.5202,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.173,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 10.132,
+   "fair_ddm": 10.118,
    "waardering_bron": "dividendmodel",
    "bvps": 63.979633,
    "ri_afwijking": null,
@@ -7172,7 +7172,7 @@
    "ticker": "ASM.AS",
    "naam": "ASM International NV",
    "sector": "Technology",
-   "koers": 633.0,
+   "koers": 624.6,
    "valuta": "EUR",
    "d0": 3.0,
    "g3": 0.0627,
@@ -7199,14 +7199,14 @@
     "2025": 3.0,
     "2026": 3.25
    },
-   "mcap": 30876751872,
-   "opgehaald": "2026-12-05T00:03:51+00:00",
+   "mcap": 30467012608,
+   "opgehaald": "2026-12-08T05:46:06+00:00",
    "r": 0.1147,
    "g1": 0.0747,
-   "fair": 72.911,
-   "pv_div": 25.924,
-   "pv_terminal": 46.986,
-   "koopprijs": 65.62,
+   "fair": 72.898,
+   "pv_div": 25.923,
+   "pv_terminal": 46.974,
+   "koopprijs": 65.608,
    "mos": 0.1,
    "kwaliteit": 100,
    "checks": {
@@ -7215,9 +7215,9 @@
     "netdebt_ebitda": -0.96,
     "verlagingen": 0
    },
-   "upside": -0.8848,
-   "korting_tov_koop": -0.8963,
-   "yield_nu": 0.0051,
+   "upside": -0.8833,
+   "korting_tov_koop": -0.895,
+   "yield_nu": 0.0052,
    "yoc_koop": 0.0495,
    "d0_norm": 3.25,
    "special_div": false,
@@ -7273,7 +7273,7 @@
     "laatste_soort": "halfjaarcijfers",
     "volgende_cijfers": "2027-02-23",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 80,
+    "dagen_tot": 77,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "asm.com/investors/dividends-share-buybacks - AVA 11 mei 2026",
     "status": "vers"
@@ -7282,10 +7282,10 @@
    "inkoop_rend": 0.0044,
    "netto_inkoop": 134521667,
    "g1_kaal": 0.07,
-   "houdbare_groei": 0.1511,
+   "houdbare_groei": 0.1515,
    "roe": 0.23452999,
-   "fair_laag": 57.862,
-   "fair_hoog": 94.497,
+   "fair_laag": 57.854,
+   "fair_hoog": 94.477,
    "payout_stabiel": 0.9147,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -7294,13 +7294,13 @@
    "d0_netto": 3.25,
    "model_ongeschikt": true,
    "groei_boven_houdbaar": false,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.638,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
    "fair_ri": null,
    "ri_overwinst": null,
-   "fair_ddm": 72.911,
+   "fair_ddm": 72.898,
    "waardering_bron": "dividendmodel",
    "bvps": 95.76,
    "ri_afwijking": null,
@@ -7318,7 +7318,7 @@
    "ticker": "PRX.AS",
    "naam": "Prosus N.V.",
    "sector": "Consumer Cyclical",
-   "koers": 30.56,
+   "koers": 31.12,
    "valuta": "EUR",
    "d0": 0.2,
    "g3": 0.4603,
@@ -7335,13 +7335,13 @@
     "2025": 0.2,
     "2026": 0.28
    },
-   "mcap": 63597379584,
-   "opgehaald": "2026-12-05T00:04:15+00:00",
+   "mcap": 64762777600,
+   "opgehaald": "2026-12-08T05:46:39+00:00",
    "r": 0.0958,
    "g1": 0.12,
    "fair": 3.756,
    "pv_div": 1.186,
-   "pv_terminal": 2.571,
+   "pv_terminal": 2.57,
    "koopprijs": 2.817,
    "mos": 0.25,
    "kwaliteit": 50,
@@ -7353,9 +7353,9 @@
     "plafond": "kasstroom dekt dividend niet",
     "zonder_plafond": 60
    },
-   "upside": -0.8771,
-   "korting_tov_koop": -0.9078,
-   "yield_nu": 0.0037,
+   "upside": -0.8793,
+   "korting_tov_koop": -0.9095,
+   "yield_nu": 0.0036,
    "yoc_koop": 0.0398,
    "d0_norm": 0.112,
    "special_div": true,
@@ -7411,7 +7411,7 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-06-30",
     "volgende_soort": "halfjaarcijfers",
-    "dagen_tot": 207,
+    "dagen_tot": 204,
     "guidance_gecheckt": null,
     "guidance_bron": null,
     "status": "nooit"
@@ -7420,10 +7420,10 @@
    "inkoop_rend": 0.1,
    "netto_inkoop": 7702333333,
    "g1_kaal": 0.12,
-   "houdbare_groei": 0.0232,
+   "houdbare_groei": 0.0042,
    "roe": 0.17764,
-   "fair_laag": 2.96,
-   "fair_hoog": 4.901,
+   "fair_laag": 2.959,
+   "fair_hoog": 4.9,
    "payout_stabiel": 0.8874,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -7432,7 +7432,7 @@
    "d0_netto": 0.112,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 1.26,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
@@ -7440,7 +7440,7 @@
    "ri_overwinst": null,
    "fair_ddm": 3.756,
    "waardering_bron": "dividendmodel",
-   "bvps": 22.300653,
+   "bvps": 24.505527,
    "ri_afwijking": null,
    "ri_conflict": false,
    "beta_regressie": 1.3888,
@@ -7448,15 +7448,15 @@
    "op_rendementsvloer": false,
    "onhoudbaar": false,
    "gespannen": false,
-   "eps_nu": 4.51,
+   "eps_nu": 3.99,
    "eps_fwd": 4.18694,
-   "dekking_wpa": 40.27
+   "dekking_wpa": 37.38
   },
   {
    "ticker": "BRNL.AS",
    "naam": "Brunel International N.V.",
    "sector": "Industrials",
-   "koers": 6.85,
+   "koers": 6.77,
    "valuta": "EUR",
    "d0": 0.55,
    "g3": 0.0692,
@@ -7493,8 +7493,8 @@
     "2025": 0.55,
     "2026": 0.35
    },
-   "mcap": 344780224,
-   "opgehaald": "2026-12-05T00:03:55+00:00",
+   "mcap": 340753600,
+   "opgehaald": "2026-12-08T05:46:12+00:00",
    "r": 0.0782,
    "g1": 0.03,
    "fair": 0.767,
@@ -7510,10 +7510,10 @@
     "verlagingen": 2,
     "diepste_verlaging": -0.786
    },
-   "upside": -0.888,
-   "korting_tov_koop": -0.9288,
-   "yield_nu": 0.0088,
-   "yoc_koop": 0.1229,
+   "upside": -0.8867,
+   "korting_tov_koop": -0.9279,
+   "yield_nu": 0.0089,
+   "yoc_koop": 0.123,
    "d0_norm": 0.06,
    "special_div": false,
    "vlag": "controleer",
@@ -7568,19 +7568,19 @@
     "laatste_soort": null,
     "volgende_cijfers": "2027-02-19",
     "volgende_soort": "jaarcijfers",
-    "dagen_tot": 76,
+    "dagen_tot": 73,
     "guidance_gecheckt": "2026-08-15",
     "guidance_bron": "Brunel jaarresultaten 2025 (20-02-2026) en Q1-update 2026",
     "status": "vers"
    },
-   "override_gewijzigd": "2026-12-05T00:05:38+00:00",
+   "override_gewijzigd": "2026-12-08T05:48:30+00:00",
    "inkoop_rend": 0.0,
    "netto_inkoop": null,
    "g1_kaal": 0.03,
    "houdbare_groei": 0.0,
    "roe": 0.03669,
    "fair_laag": 0.643,
-   "fair_hoog": 0.938,
+   "fair_hoog": 0.937,
    "payout_stabiel": 0.4549,
    "land": "NL",
    "bron_tarief": 0.15,
@@ -7589,7 +7589,7 @@
    "d0_netto": 0.06,
    "model_ongeschikt": false,
    "groei_boven_houdbaar": true,
-   "r_stabiel": 0.0828,
+   "r_stabiel": 0.0829,
    "beta_gebruikt": 0.907,
    "beta_herkomst": "eigen",
    "ri_van_toepassing": false,
