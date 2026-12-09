@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-08T05:49:48+00:00",
+ "gescand": "2026-12-09T02:54:44+00:00",
  "signalen": {
   "AF.PA": {
    "naam": "Air France-KLM SA",
@@ -31,16 +31,9 @@
   },
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
-    {
-     "titel": "Update: Deutsche Bank verlaagt koersdoelen voor Nederlandse chippers - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmh6b1RHSkp4U0VGRU5LaW8zamFQdFdleXRKRWVKMXJvdmF4ZzNmNk5xd0lhWnNIUld2TWRxMHl4ZUlzSHZQRlI0MFJyT2xLcmJDMjFmajQ5Q1h3RnBhd3ZUQUEybkFmaXZEZG5CTm5hVWNoZFVpbG9PeXZoYzRnZHFuN3BISTRIVk1GVUtkLU9KUEN2Y3drcG1lS0NWSGNFaDFUbWVnNTBJVFlqNWowUmR2eEM2MTNW?oc=5",
-     "datum": "Fri, 04 Dec 2026 08:49:28 GMT",
-     "bron": "De AandeelHouder",
-     "gewicht": 3
-    },
     {
      "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
@@ -126,10 +119,24 @@
    "niveau": "laag",
    "items": [
     {
-     "titel": "OUTLOOK THERAPEUTICS (OTLK): $ 0,43 · 4 dec 22:00 - www.debelegger.nl",
+     "titel": "OUTLOOK THERAPEUTICS (OTLK): $ 0,42 · 8 dec 16:07 - www.debelegger.nl",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SaHRrdE1tU1hCd0g2Si0xV3gyOUw3ck4wX1U3Z1BYWFF5d3J2NkNUZld4ZmR4dktSN01IeGhXd2pMOUdrQ1VzMTRIVGt3dF9K?oc=5",
-     "datum": "Mon, 07 Dec 2026 13:20:12 GMT",
+     "datum": "Tue, 08 Dec 2026 15:22:31 GMT",
      "bron": "www.debelegger.nl",
+     "gewicht": 3
+    }
+   ]
+  },
+  "PHIA.AS": {
+   "naam": "Koninklijke Philips N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Philips in het rood, UBS verlaagt advies - MarketScreener Nederland",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVFlQ2FEOTlIWGJoc2VEUWI3anF5YnZTaWFGUEFjSkRuNWl3bXRlTk5uQU9CRk1yeFhCd0pPbDZrTVppRTItMXNBTXZZUG9DRkN3V2pBNUluc0gza1lWNG9OQ3ItelFlNUR6MndXbHNIRmE5R3F0SHNRVDB1RURZTzdpa0dXbHhVd0JlQXBPSTBCcnhtaGwtUV9aQ0o4SGc?oc=5",
+     "datum": "Tue, 08 Dec 2026 10:00:22 GMT",
+     "bron": "MarketScreener Nederland",
      "gewicht": 3
     }
    ]
@@ -164,9 +171,16 @@
   },
   "WKL.AS": {
    "naam": "Wolters Kluwer N.V.",
-   "score": 9,
+   "score": 12,
    "niveau": "hoog",
    "items": [
+    {
+     "titel": "Onderzoek: bijna helft Nederlandse accountantskantoren heeft overnameplannen - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHhDTzFrMktLMzl3YmM4a3N2R2tvR0xfdy14c3J6UngzNWd0TkVGZDRJbEZja05McUttS2x0anFRdkV2ekx2RnhpLUx4TFEzV0sxU3pvTDQ5T3V5SnRHM0ItUUNCdjg4bVd1WHpQSGpzSmpEZ0hRNnpiaExWUjBmM2RFNzJOTm9Sa2FqZmN1d3ROLXprR0ViT0JYbTlxbE16YTFzT2F3dmpINWFpRTM5SVVLN1c2VXZBVEFSUER0MWE?oc=5",
+     "datum": "Tue, 08 Dec 2026 15:58:49 GMT",
+     "bron": "Accountancy Vanmorgen ·",
+     "gewicht": 3
+    },
     {
      "titel": "Beste dividend aandelen voor december 2026 | Advies van experts - Beleggers Belangen",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UMExaVFQxZTBoNURSM1FIQkdzbk12bk90TDU0aFlzTUVwRHcwZWVBcHZEU1VmWmlGNlRUNTZTUU9zcXZRb2ZjNUZIOUFBdTBqUlhWYWUxa2djR3hWTzI5dF9QVE8yM0dKVjc3Y2ZYODg0bDROY21hS3BR?oc=5",
