@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-11T08:41:05+00:00",
+ "gescand": "2026-12-12T08:58:41+00:00",
  "signalen": {
   "ABN.AS": {
    "naam": "ABN AMRO Bank N.V.",
@@ -12,6 +12,20 @@
      "datum": "Wed, 09 Dec 2026 12:43:00 GMT",
      "bron": "Belegger.nl",
      "gewicht": 3
+    }
+   ]
+  },
+  "AF.PA": {
+   "naam": "Air France-KLM SA",
+   "score": 4,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "KLM schrapt 92 kerstvluchten en legt een zwakke plek in de vloot bloot - www.debelegger.nl",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVNKcGtORC1Hc1hCTklXbWxsY3ljZmo2WFg4T1pPN0tyM2dwcjhjejliUVMydktiQjBaaGc5YW41Vk04RWtMTDJGVV95a1QzeG5wWE9QTW1DZ0xNaFZGNW1aVUFIOEdudmVaZnhEeFc3Tm9hRnk2bTZpUEJTRVZmNS1JSnF3VmY1TUU5aw?oc=5",
+     "datum": "Sat, 05 Dec 2026 14:55:04 GMT",
+     "bron": "www.debelegger.nl",
+     "gewicht": 4
     }
    ]
   },
@@ -36,76 +50,6 @@
     }
    ]
   },
-  "ASM.AS": {
-   "naam": "ASM International NV",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
-     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "ASML.AS": {
-   "naam": "ASML Holding N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
-     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "ASRNL.AS": {
-   "naam": "ASR Nederland N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
-     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "BFIT.AS": {
-   "naam": "Basic-Fit N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "5 favoriete aandelen: ‘Dit vastgoedbedrijf biedt een dividendrendement van 7,5 procent’ - De Tijd",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUcxVjZGRUprY0xqWXBtR2cydE5iQ1pNd1dnb1ZaMV9SVWlEa1dEX2hWRko5UnhzYXVXajNVc3NvSzNsallGc0hRcVdZMjVXOEdNRUswQVA5V284c0tTZ3E5UnljV0k5SFd4UDJTTnFjX1lCekJuUTFtWko5cDdyS1RCY0JBZEM4THVadFRfOEN2eUtEUmRZN3p4cEJBaWQ4cUU0c3JqS3JpSjdNTEFzNWFtTUZ3MEQ4R2k0MXNmWUVMXzdncGpoeWdSSlhEbUVHVWk4b3NtNGZqZS1fWVc1MzRkcw?oc=5",
-     "datum": "Fri, 04 Dec 2026 18:00:00 GMT",
-     "bron": "De Tijd",
-     "gewicht": 3
-    }
-   ]
-  },
-  "CRBN.AS": {
-   "naam": "Corbion N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
-     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
   "DSFIR.AS": {
    "naam": "DSM-Firmenich AG",
    "score": 8,
@@ -120,58 +64,16 @@
     }
    ]
   },
-  "ECMPA.AS": {
-   "naam": "Eurocommercial Properties N.V.",
+  "INGA.AS": {
+   "naam": "ING Groep N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "5 favoriete aandelen: ‘Dit vastgoedbedrijf biedt een dividendrendement van 7,5 procent’ - De Tijd",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUcxVjZGRUprY0xqWXBtR2cydE5iQ1pNd1dnb1ZaMV9SVWlEa1dEX2hWRko5UnhzYXVXajNVc3NvSzNsallGc0hRcVdZMjVXOEdNRUswQVA5V284c0tTZ3E5UnljV0k5SFd4UDJTTnFjX1lCekJuUTFtWko5cDdyS1RCY0JBZEM4THVadFRfOEN2eUtEUmRZN3p4cEJBaWQ4cUU0c3JqS3JpSjdNTEFzNWFtTUZ3MEQ4R2k0MXNmWUVMXzdncGpoeWdSSlhEbUVHVWk4b3NtNGZqZS1fWVc1MzRkcw?oc=5",
-     "datum": "Fri, 04 Dec 2026 18:00:00 GMT",
-     "bron": "De Tijd",
-     "gewicht": 3
-    }
-   ]
-  },
-  "NN.AS": {
-   "naam": "NN Group N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Dividendportefeuille nadert 30% rendement: 18 van 19 aandelen op winst - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUNtNXpGd3hYUS1LZVJkd1FOaTI2eFZ6cXhhYXlzWHN6WFRkdU1tWVc5QzI0SHh3cjlJdVBKN1owMFNSaGFGckQ0b2pfb1I1ZUc5OHZrcm51NlpUNFpSTUxxWENGTElGak5hRzZXaVljMVdyNjc5M0hRc09kOS14X3V4TVdrRmdFSkxpZGZIdlI?oc=5",
-     "datum": "Mon, 07 Dec 2026 06:30:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "PHARM.AS": {
-   "naam": "Pharming Group N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "OUTLOOK THERAPEUTICS (OTLK): $ 0,42 · 8 dec 16:07 - www.debelegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SaHRrdE1tU1hCd0g2Si0xV3gyOUw3ck4wX1U3Z1BYWFF5d3J2NkNUZld4ZmR4dktSN01IeGhXd2pMOUdrQ1VzMTRIVGt3dF9K?oc=5",
-     "datum": "Tue, 08 Dec 2026 15:22:31 GMT",
-     "bron": "www.debelegger.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "PHIA.AS": {
-   "naam": "Koninklijke Philips N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Philips in het rood, UBS verlaagt advies - MarketScreener Nederland",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVFlQ2FEOTlIWGJoc2VEUWI3anF5YnZTaWFGUEFjSkRuNWl3bXRlTk5uQU9CRk1yeFhCd0pPbDZrTVppRTItMXNBTXZZUG9DRkN3V2pBNUluc0gza1lWNG9OQ3ItelFlNUR6MndXbHNIRmE5R3F0SHNRVDB1RURZTzdpa0dXbHhVd0JlQXBPSTBCcnhtaGwtUV9aQ0o4SGc?oc=5",
-     "datum": "Tue, 08 Dec 2026 10:00:22 GMT",
-     "bron": "MarketScreener Nederland",
+     "titel": "Adobe-aandelen dalen na tegenvallende FY27-outlook Door Investing.com - Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3cwZ3MzTGhRYmxnaTRnOXdKVEFqMVNSbGs2V085a3JsYWo2VDFQY25sNWJHSUFHLUN2UTVvSEVWRUNfR292U203X2pEV3N2bzZ2WkFOMXpSMmdmb0YzaTlEdUlZalRDZEZEYm1aNE01SV80V0xobGpXYXl1aEJwUkxMTlQ2aGZIekhKa19XeF9weDh3MlBXQUR3SmtCT0ExUTJzZnMwZ2E0aDBfLXZqYm1NQ1ZrUQ?oc=5",
+     "datum": "Wed, 09 Dec 2026 21:56:41 GMT",
+     "bron": "Investing.com",
      "gewicht": 3
     }
    ]
@@ -200,6 +102,34 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzd0LUx2NUJIWjhxcFFRVElHdGx5WEN0TE5SV0FiSTA0aUEyYUl3UVdTbUJWYnNiTnhXZXhKRzN4SHFSX0ppZkRrMjNNVmlqMjlWYTFtckRiVDdsWjJfZDVQTVpWclphOGxyZjRuRWU1clI2SGhCbUMzVGd6QUVxY1lzNUEyWXZnUWlhWjBGSGFEQmVUVmpDNTdDNlJubUsyUHVCeXNpRUdETUFrZEE?oc=5",
      "datum": "Tue, 08 Dec 2026 02:33:23 GMT",
      "bron": "Investing.com",
+     "gewicht": 3
+    }
+   ]
+  },
+  "WHA.AS": {
+   "naam": "Wereldhave N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Hoogste dividenden België (5% of meer) - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CMFdBSlJ3V0RjREQ5bVZ0V19aTEtZdEFKMVYweFg5VzF0RGZJbFVkWERBYnJINzdjRk1kYTJfZGdvcWptMEtuT252emNnMFR1VFU2YWZJY1RSVWh2RWFJ?oc=5",
+     "datum": "Wed, 09 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "WKL.AS": {
+   "naam": "Wolters Kluwer N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Onderzoek: bijna helft Nederlandse accountantskantoren heeft overnameplannen - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHhDTzFrMktLMzl3YmM4a3N2R2tvR0xfdy14c3J6UngzNWd0TkVGZDRJbEZja05McUttS2x0anFRdkV2ekx2RnhpLUx4TFEzV0sxU3pvTDQ5T3V5SnRHM0ItUUNCdjg4bVd1WHpQSGpzSmpEZ0hRNnpiaExWUjBmM2RFNzJOTm9Sa2FqZmN1d3ROLXprR0ViT0JYbTlxbE16YTFzT2F3dmpINWFpRTM5SVVLN1c2VXZBVEFSUER0MWE?oc=5",
+     "datum": "Tue, 08 Dec 2026 15:58:49 GMT",
+     "bron": "Accountancy Vanmorgen ·",
      "gewicht": 3
     }
    ]
