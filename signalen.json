@@ -1,51 +1,65 @@
 {
- "gescand": "2026-12-12T08:58:41+00:00",
+ "gescand": "2026-12-15T13:29:33+00:00",
  "signalen": {
-  "ABN.AS": {
-   "naam": "ABN AMRO Bank N.V.",
+  "AGN.AS": {
+   "naam": "Aegon Ltd.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Campbell's handhaaft outlook na forse winstdaling - Belegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXJJOFRZMUtyQXNqc29manB4WHp5bXcxTDFxeThudjlvSng1YnYtbWZUSnN0aW10VFFlM2VxaDZlQjRhRU1xbl9uT2tQVzNGMVB3VmlkU2JMZ1dkTGl0MVdOTUQzb3B5UTlBTzBsbjNUWXlJRmdqY1FXY2dZS0IwalVTbTFjZ2gxWjBPc2h1eWVUT1dpUVE?oc=5",
-     "datum": "Wed, 09 Dec 2026 12:43:00 GMT",
-     "bron": "Belegger.nl",
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
-    }
-   ]
-  },
-  "AF.PA": {
-   "naam": "Air France-KLM SA",
-   "score": 4,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "KLM schrapt 92 kerstvluchten en legt een zwakke plek in de vloot bloot - www.debelegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVNKcGtORC1Hc1hCTklXbWxsY3ljZmo2WFg4T1pPN0tyM2dwcjhjejliUVMydktiQjBaaGc5YW41Vk04RWtMTDJGVV95a1QzeG5wWE9QTW1DZ0xNaFZGNW1aVUFIOEdudmVaZnhEeFc3Tm9hRnk2bTZpUEJTRVZmNS1JSnF3VmY1TUU5aw?oc=5",
-     "datum": "Sat, 05 Dec 2026 14:55:04 GMT",
-     "bron": "www.debelegger.nl",
-     "gewicht": 4
     }
    ]
   },
   "AMG.AS": {
    "naam": "AMG Critical Materials N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Degroof Petercam verlaagt koersdoel AMG - Belegger.nl",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVpiUm9vUnhmdVd0RWF6azZfUlN1SUVoQXUzMUtjT3ZPUUg3WTlzc2xBMW9Gd1dGSnFVVkx2LXVKa1dzSGJpSmtQeUlLNHY2Mm5odmxLUjhDUnFCdzFBU29WUmlSV0FXS2lVWDRNUWFra0FIbVl5UUFwM29VdmUyWXBVd3YwQzRFanc?oc=5",
+     "datum": "Wed, 09 Dec 2026 09:06:00 GMT",
+     "bron": "Belegger.nl",
+     "gewicht": 3
+    }
+   ]
+  },
+  "BRNL.AS": {
+   "naam": "Brunel International N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "CTPNV.AS": {
+   "naam": "CTP N.V.",
    "score": 6,
    "niveau": "midden",
    "items": [
     {
-     "titel": "Update: Degroof Petercam verlaagt koersdoel AMG - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGdKVkxxUVpIQWk4YXNqdnhWRWRjakNRd1BPa2pVWFY4SEx3LXVGZURBaFFpMElkdjgxemNjanpEMW1TQ0FRT29LSnIyRFJCMjluSldVY2tqRHNCajM2NGhBMjIzaUlXQmtOemt3UXE4NVFvYURZWlJZMWliblllYmVPMVZLdWhpdEZRNl96U1FGYXFzVUhKcw?oc=5",
-     "datum": "Wed, 09 Dec 2026 11:05:19 GMT",
+     "titel": "Degroof Petercam verlaagt adviezen NSI en CTP - Beursgorilla.nl",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlJLbGFfdlpzZ0FjRjRxa1laSDN0MTB4bUlOTjZPZHFSNUdralE5eGMteEZiekFPZ0lCa29Ld2JaeUFLME5CYXlZZk9uRER2bHAwUTd4NFBhRnplMkF0UG5DZFoxQXN4VERZYjBidU8xaFBFVXFfTEh1M2NlV2Z1dy1vajR5dVk5Wl93MkRydmVxcG8yNEZB?oc=5",
+     "datum": "Tue, 15 Dec 2026 08:19:36 GMT",
      "bron": "Beursgorilla.nl",
      "gewicht": 3
     },
     {
-     "titel": "Beursblik: Degroof Petercam verlaagt koersdoel AMG - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzRzQnFRZTVhcWZocVlmU3N0MWEzT1dyTFY5dGZCY2FqSk14dXFDR1ZHcW5SdDZ5d0RPVnlmNkQtWUFaTkVlZlFEdHN0QnkzOTlFVS1RbWNUOGtzOEpOMGNjUjRxVHNUQnJXU2NHMGI0YjRIQnRwSWs0cGVKbDFHNnZQT1hRT0dJNERON2JnZw?oc=5",
-     "datum": "Wed, 09 Dec 2026 09:15:19 GMT",
-     "bron": "Beursgorilla.nl",
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
@@ -64,53 +78,109 @@
     }
    ]
   },
-  "INGA.AS": {
-   "naam": "ING Groep N.V.",
+  "ECMPA.AS": {
+   "naam": "Eurocommercial Properties N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Adobe-aandelen dalen na tegenvallende FY27-outlook Door Investing.com - Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3cwZ3MzTGhRYmxnaTRnOXdKVEFqMVNSbGs2V085a3JsYWo2VDFQY25sNWJHSUFHLUN2UTVvSEVWRUNfR292U203X2pEV3N2bzZ2WkFOMXpSMmdmb0YzaTlEdUlZalRDZEZEYm1aNE01SV80V0xobGpXYXl1aEJwUkxMTlQ2aGZIekhKa19XeF9weDh3MlBXQUR3SmtCT0ExUTJzZnMwZ2E0aDBfLXZqYm1NQ1ZrUQ?oc=5",
-     "datum": "Wed, 09 Dec 2026 21:56:41 GMT",
-     "bron": "Investing.com",
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
   },
-  "SBMO.AS": {
-   "naam": "SBM Offshore N.V.",
+  "FAGR.BR": {
+   "naam": "Fagron NV",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Mooie groeivooruitzichten SBM Offshore - Beleggers Belangen",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORWRtMjVjSl9SMjdIdlE4cWtYVnpYWGJMYV9tbUpGYWI4bFhBVFZiajE2WnZaY19Qd1p6S1pka1VQWGVnWG5tb1Y1Umx1eWw1NnFZWFMyQ1ROZ1JINnJBS1ZWbjUxaGV5VDRVa1dNc0dodEJFbEVQZk1aQ1IyRVozTmI3bUNQZw?oc=5",
-     "datum": "Tue, 08 Dec 2026 19:38:11 GMT",
-     "bron": "Beleggers Belangen",
+     "titel": "BEL 20 op een nieuwe jaarpiek: deze 8 Belgische aandelen bereiken ook hun hoogste jaarkoers - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDJCX0xXdDR0WDhIOS15R3BUeDUzX3RHZDR1QWZTMTVHc3ZTR3ZhWW5KaXhlUy1nc0tDd2hvZ2lUZExBWFphbERlTXZtM09qR2hNMFQxcHBxOUloamVTWE9KVjVKUUtEblZrNDNzWER6bGJzeDNjSHZTRXhmMVZocE51TjJhUG12OU9oZHRvMW5sNFlNQ3JIbw?oc=5",
+     "datum": "Tue, 15 Dec 2026 13:10:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
   },
-  "SHELL.AS": {
-   "naam": "Shell plc",
+  "NN.AS": {
+   "naam": "NN Group N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Shell stelt Q3-dividend vast op $ 0,3906 per aandeel Door Investing.com - Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzd0LUx2NUJIWjhxcFFRVElHdGx5WEN0TE5SV0FiSTA0aUEyYUl3UVdTbUJWYnNiTnhXZXhKRzN4SHFSX0ppZkRrMjNNVmlqMjlWYTFtckRiVDdsWjJfZDVQTVpWclphOGxyZjRuRWU1clI2SGhCbUMzVGd6QUVxY1lzNUEyWXZnUWlhWjBGSGFEQmVUVmpDNTdDNlJubUsyUHVCeXNpRUdETUFrZEE?oc=5",
-     "datum": "Tue, 08 Dec 2026 02:33:23 GMT",
-     "bron": "Investing.com",
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "NSI.AS": {
+   "naam": "NSI N.V.",
+   "score": 6,
+   "niveau": "midden",
+   "items": [
+    {
+     "titel": "Degroof Petercam verlaagt adviezen NSI en CTP - Beursgorilla.nl",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlJLbGFfdlpzZ0FjRjRxa1laSDN0MTB4bUlOTjZPZHFSNUdralE5eGMteEZiekFPZ0lCa29Ld2JaeUFLME5CYXlZZk9uRER2bHAwUTd4NFBhRnplMkF0UG5DZFoxQXN4VERZYjBidU8xaFBFVXFfTEh1M2NlV2Z1dy1vajR5dVk5Wl93MkRydmVxcG8yNEZB?oc=5",
+     "datum": "Tue, 15 Dec 2026 08:19:36 GMT",
+     "bron": "Beursgorilla.nl",
+     "gewicht": 3
+    },
+    {
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "PNL.AS": {
+   "naam": "PostNL N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "VLK.AS": {
+   "naam": "Van Lanschot Kempen NV",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
      "gewicht": 3
     }
    ]
   },
   "WHA.AS": {
    "naam": "Wereldhave N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 6,
+   "niveau": "midden",
    "items": [
+    {
+     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
+     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    },
     {
      "titel": "Hoogste dividenden België (5% of meer) - DividendNieuws.be",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CMFdBSlJ3V0RjREQ5bVZ0V19aTEtZdEFKMVYweFg5VzF0RGZJbFVkWERBYnJINzdjRk1kYTJfZGdvcWptMEtuT252emNnMFR1VFU2YWZJY1RSVWh2RWFJ?oc=5",
