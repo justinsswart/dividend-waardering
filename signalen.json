@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-15T13:29:33+00:00",
+ "gescand": "2026-12-16T08:11:26+00:00",
  "signalen": {
   "AGN.AS": {
    "naam": "Aegon Ltd.",
@@ -21,10 +21,24 @@
    "niveau": "laag",
    "items": [
     {
-     "titel": "Degroof Petercam verlaagt koersdoel AMG - Belegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVpiUm9vUnhmdVd0RWF6azZfUlN1SUVoQXUzMUtjT3ZPUUg3WTlzc2xBMW9Gd1dGSnFVVkx2LXVKa1dzSGJpSmtQeUlLNHY2Mm5odmxLUjhDUnFCdzFBU29WUmlSV0FXS2lVWDRNUWFra0FIbVl5UUFwM29VdmUyWXBVd3YwQzRFanc?oc=5",
-     "datum": "Wed, 09 Dec 2026 09:06:00 GMT",
-     "bron": "Belegger.nl",
+     "titel": "Update: Degroof Petercam verlaagt koersdoel AMG - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzhfQzItd2FyZUUzOVFhV1VXNlE3NnRNOFl4RTJtTXk3RUNZN1EwblVjM3FKTnA4Z05hQ09EMGtIQk01bUd2UmVOX3psZm5RQ0ppNzFXRzRnYk9ONkVlMTVTQnA2QklOUl9yTFNGRnVXSzdpQnJmd2xzS1FZVDdXdmpsOEViMTJhZXF6SkliVDJlbV9kZ1pSTzZqcnQ?oc=5",
+     "datum": "Wed, 09 Dec 2026 11:00:58 GMT",
+     "bron": "De AandeelHouder",
+     "gewicht": 3
+    }
+   ]
+  },
+  "ASML.AS": {
+   "naam": "ASML Holding N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
+     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "bron": "Traders Union",
      "gewicht": 3
     }
    ]
@@ -64,20 +78,6 @@
     }
    ]
   },
-  "DSFIR.AS": {
-   "naam": "DSM-Firmenich AG",
-   "score": 8,
-   "niveau": "hoog",
-   "items": [
-    {
-     "titel": "TUI haalt outlook en verhoogt dividend - Belegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWFWUTNKTHdGMVhxVjFaVmFLNXVqNEdFQW9tT2l2c0t2Rk5VdnFPdkliUHJvTlUxTy1aTWpJTHY3X3NneDZpVWY1M0lsSHVhSmZpNkpZWE5BWkZXTEN2eGlOMVhfc1IwdUE4SGVzLTFQbDloN0JBMS1nV2diajU1U29qdEhjb0Y4?oc=5",
-     "datum": "Wed, 09 Dec 2026 06:54:00 GMT",
-     "bron": "Belegger.nl",
-     "gewicht": 8
-    }
-   ]
-  },
   "ECMPA.AS": {
    "naam": "Eurocommercial Properties N.V.",
    "score": 3,
@@ -106,16 +106,16 @@
     }
    ]
   },
-  "NN.AS": {
-   "naam": "NN Group N.V.",
+  "INGA.AS": {
+   "naam": "ING Groep N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
-     "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
-     "bron": "DividendNieuws.be",
+     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
+     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "bron": "Traders Union",
      "gewicht": 3
     }
    ]
@@ -137,6 +137,20 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
      "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
      "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "PHIA.AS": {
+   "naam": "Koninklijke Philips N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
+     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "bron": "Traders Union",
      "gewicht": 3
     }
    ]
@@ -171,35 +185,14 @@
   },
   "WHA.AS": {
    "naam": "Wereldhave N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
     {
      "titel": "15 aandelen op de Amsterdamse beurs met meer dan 5% dividendrendement - DividendNieuws.be",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3hIRlFDdmxmVXVjYjVoSnRON004ZEI5b2JfWmxuNUdfa3VYcklRVTRvanNJU29OdW5yd2hrblprYmtXVGJqNGdFNm1WVW9ackY2UHpyLU13SEZiaU9lZFlIT1owY3V2akR5LVBvRFJwbzBCWTU5RzZqLUJUc1llcE5ucno0YnVRVXgtMkU5V1dGX0l3dmw1azV3?oc=5",
      "datum": "Fri, 11 Dec 2026 08:00:00 GMT",
      "bron": "DividendNieuws.be",
-     "gewicht": 3
-    },
-    {
-     "titel": "Hoogste dividenden België (5% of meer) - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CMFdBSlJ3V0RjREQ5bVZ0V19aTEtZdEFKMVYweFg5VzF0RGZJbFVkWERBYnJINzdjRk1kYTJfZGdvcWptMEtuT252emNnMFR1VFU2YWZJY1RSVWh2RWFJ?oc=5",
-     "datum": "Wed, 09 Dec 2026 08:00:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "WKL.AS": {
-   "naam": "Wolters Kluwer N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Onderzoek: bijna helft Nederlandse accountantskantoren heeft overnameplannen - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHhDTzFrMktLMzl3YmM4a3N2R2tvR0xfdy14c3J6UngzNWd0TkVGZDRJbEZja05McUttS2x0anFRdkV2ekx2RnhpLUx4TFEzV0sxU3pvTDQ5T3V5SnRHM0ItUUNCdjg4bVd1WHpQSGpzSmpEZ0hRNnpiaExWUjBmM2RFNzJOTm9Sa2FqZmN1d3ROLXprR0ViT0JYbTlxbE16YTFzT2F3dmpINWFpRTM5SVVLN1c2VXZBVEFSUER0MWE?oc=5",
-     "datum": "Tue, 08 Dec 2026 15:58:49 GMT",
-     "bron": "Accountancy Vanmorgen ·",
      "gewicht": 3
     }
    ]
