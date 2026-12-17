@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-16T23:33:51+00:00",
+ "gescand": "2026-12-17T21:30:57+00:00",
  "signalen": {
   "AGN.AS": {
    "naam": "Aegon Ltd.",
@@ -78,30 +78,16 @@
     }
    ]
   },
-  "FAGR.BR": {
-   "naam": "Fagron NV",
+  "HEIA.AS": {
+   "naam": "Heineken N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "BEL 20 op een nieuwe jaarpiek: deze 8 Belgische aandelen bereiken ook hun hoogste jaarkoers - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDJCX0xXdDR0WDhIOS15R3BUeDUzX3RHZDR1QWZTMTVHc3ZTR3ZhWW5KaXhlUy1nc0tDd2hvZ2lUZExBWFphbERlTXZtM09qR2hNMFQxcHBxOUloamVTWE9KVjVKUUtEblZrNDNzWER6bGJzeDNjSHZTRXhmMVZocE51TjJhUG12OU9oZHRvMW5sNFlNQ3JIbw?oc=5",
-     "datum": "Tue, 15 Dec 2026 13:10:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "INGA.AS": {
-   "naam": "ING Groep N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
-     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
-     "bron": "Traders Union",
+     "titel": "Jefferies verlaagt koersdoel Heineken - Beursgorilla.nl",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlRpR21BalNBMDdKeTI0Z2ZDekFHM2JvbnJkSlp4MXl0MnlBeGhjYjVHdGpfWWM1eWVfMVY2ZnFfeThsbXdIQ0ZvSnRmN3ExYU5DMmVncnlWbHhVQ2h6bC05TlJkY2c3Qk92aGUyWmtKRTF1cGJPSDBwZkFGU3BOYmJTYngzUnVGRVUxMA?oc=5",
+     "datum": "Thu, 17 Dec 2026 14:59:23 GMT",
+     "bron": "Beursgorilla.nl",
      "gewicht": 3
     }
    ]
