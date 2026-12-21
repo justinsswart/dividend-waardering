@@ -1,11 +1,18 @@
 {
- "gescand": "2026-12-18T21:20:27+00:00",
+ "gescand": "2026-12-21T23:48:18+00:00",
  "signalen": {
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 6,
+   "niveau": "midden",
    "items": [
+    {
+     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
+     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
+     "bron": "Traders Union",
+     "gewicht": 3
+    },
     {
      "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
@@ -15,46 +22,67 @@
     }
    ]
   },
-  "CMCOM.AS": {
-   "naam": "CM.com N.V.",
-   "score": 6,
-   "niveau": "midden",
-   "items": [
-    {
-     "titel": "CSG verlaagt outlook voor 2026 - Beleggen.nl",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BWnJITjM3ajNkWXdodG9leTBKNG9CWDk1cndtdlF1YnJRSlgyY2E3NmZFa29jNXFPR2dCRXRCUDlLVzhLbWRHZzNSblNnNnlERTFzR0ZDdlVVSjN4M0RqQ0tEQU5uWFYyeklBMkRnQWJaeWNLaE5XTWV2NHBDQQ?oc=5",
-     "datum": "Fri, 18 Dec 2026 13:27:58 GMT",
-     "bron": "Beleggen.nl",
-     "gewicht": 6
-    }
-   ]
-  },
   "CTPNV.AS": {
    "naam": "CTP N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVRzcjd5X1NOUDRYOWF2Tzc2UVlHeVhUSjhaLUpTQWFZSlNBSHhBTXJaV2c2cUhxNmdrRXRUUWFaQlNDSHBuN1FzLWdPZHBwTGQwaTY5NFRRcXpvY2E0UlhOX1JTYW5uazBmRDdHRHdKSDJrcm03TXdFMXJKWGxYZ3JJTFFmNFA5Q2JTVTE0OWZJZGZ1Q1lHMFdHR1R5MHZhWl90MA?oc=5",
-     "datum": "Tue, 15 Dec 2026 07:54:40 GMT",
-     "bron": "Beursgorilla.nl",
+     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjZab2RnUDR2alVGSWtsTE9nSzR1TEl6UzZibm1WMHpoejRiTTJRVkVNRHF0NHpCb1hHQXVCMno5TWk5SUczWEluZEJGN2U0Vl91NTg3cXJ2OFBVb094akxGb29OOS1KSG5WU1UtWHlIX3RpSnBjczVEbVlaOXRDVWlfQlU2V2ExZ3ZxcGN3NGRweTc3X3pOZzJNcXRMV1ZVWnNoR0VQV0w?oc=5",
+     "datum": "Tue, 15 Dec 2026 07:46:39 GMT",
+     "bron": "De AandeelHouder",
      "gewicht": 3
+    }
+   ]
+  },
+  "FAGR.BR": {
+   "naam": "Fagron NV",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "BEL 20 op een nieuwe jaarpiek: deze 8 Belgische aandelen bereiken ook hun hoogste jaarkoers - DividendNieuws.be",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDJCX0xXdDR0WDhIOS15R3BUeDUzX3RHZDR1QWZTMTVHc3ZTR3ZhWW5KaXhlUy1nc0tDd2hvZ2lUZExBWFphbERlTXZtM09qR2hNMFQxcHBxOUloamVTWE9KVjVKUUtEblZrNDNzWER6bGJzeDNjSHZTRXhmMVZocE51TjJhUG12OU9oZHRvMW5sNFlNQ3JIbw?oc=5",
+     "datum": "Tue, 15 Dec 2026 13:10:00 GMT",
+     "bron": "DividendNieuws.be",
+     "gewicht": 3
+    }
+   ]
+  },
+  "FUR.AS": {
+   "naam": "Fugro N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Koers Fugro | Advies, nieuws, dividend en koersdoelen - IEX.nl",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kRzNCLW1ubk92RXVLbFVJZGZycS1qSU9iVVpLSm9xbVlWbTBBOWJKd2ttZVpPTU5Udk14WnpWd0FGR3djb01OaGdhWlFLNnRlVGgtdm9YdTJaWGpVWWc?oc=5",
+     "datum": "Fri, 18 Dec 2026 08:00:00 GMT",
+     "bron": "IEX.nl",
+     "gewicht": 3
+    }
+   ]
+  },
+  "HAL.AS": {
+   "naam": "HAL Holding N.V",
+   "score": 6,
+   "niveau": "midden",
+   "items": [
+    {
+     "titel": "CSG verlaagt outlook voor 2026 - IEX.nl",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrOFFlZGtMSkdFYW1WZTYyOG9HX0xEUlRHSWI5VmtBTWZmVThBXzU0dG5Ca2oxczVSTkV5UEN2ejNidW5oQl9yY3ZJM28weFhyNVhOWGFiaUpzWEU1TXRWNEhKN1Q3YzNPVEx2aklVTFVZSE50QnY0?oc=5",
+     "datum": "Fri, 18 Dec 2026 13:19:00 GMT",
+     "bron": "IEX.nl",
+     "gewicht": 6
     }
    ]
   },
   "HEIA.AS": {
    "naam": "Heineken N.V.",
-   "score": 9,
-   "niveau": "hoog",
+   "score": 6,
+   "niveau": "midden",
    "items": [
-    {
-     "titel": "Deutsche Bank verlaagt koersdoel Heineken - Headliner.nl",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHdXM29Xcy1GVmlTbUI5RkdJUVRyeVM4Nm9obEFORU9BNmFfZUkzWXItSHM4QmtGZllRYTk3TVplRXJUNWpIeVlhNGVWWkZhbXFQcmJZWTRuTHAtMXZRbWJQSk5PZmJmYU1vZUpxYjZCRU5PVHZSS2xEck5FOGhjN1hUbml5XzZwejlOM3ZHNXl5OHFVTUFjNTN1R3BqWFRY?oc=5",
-     "datum": "Fri, 18 Dec 2026 07:46:00 GMT",
-     "bron": "Headliner.nl",
-     "gewicht": 3
-    },
     {
      "titel": "Deutsche Bank verlaagt koersdoel Heineken - CashCow.nl",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mVDVKa2lMTGl1dUI2YUdhNnY3dk5oNGlSdnIyZV9HSWZaM3pDdndWVGF5ZGdqMTRtU0tKQzl6aDFxeWdOZzgyYlpvUkxyMm8wR1l6Rkd5dW9nUkx2U0xkQVYxTDVBNWtWbTVlVDk1S0JvSXJGMVo5ckJPUQ?oc=5",
@@ -73,13 +101,20 @@
   },
   "INGA.AS": {
    "naam": "ING Groep N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 6,
+   "niveau": "midden",
    "items": [
     {
-     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
-     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
+     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
+     "bron": "Traders Union",
+     "gewicht": 3
+    },
+    {
+     "titel": "Stretch boekte het afgelopen jaar een rendement van 9%, inclusief dividend, en presteerde beter dan alle zeven ETF's, merkt Michael Saylor op - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
+     "datum": "Sat, 19 Dec 2026 17:40:36 GMT",
      "bron": "Traders Union",
      "gewicht": 3
     }
@@ -91,33 +126,26 @@
    "niveau": "laag",
    "items": [
     {
-     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVRzcjd5X1NOUDRYOWF2Tzc2UVlHeVhUSjhaLUpTQWFZSlNBSHhBTXJaV2c2cUhxNmdrRXRUUWFaQlNDSHBuN1FzLWdPZHBwTGQwaTY5NFRRcXpvY2E0UlhOX1JTYW5uazBmRDdHRHdKSDJrcm03TXdFMXJKWGxYZ3JJTFFmNFA5Q2JTVTE0OWZJZGZ1Q1lHMFdHR1R5MHZhWl90MA?oc=5",
-     "datum": "Tue, 15 Dec 2026 07:54:40 GMT",
-     "bron": "Beursgorilla.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "PHARM.AS": {
-   "naam": "Pharming Group N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "OUTLOOK THERAPEUTICS (OTLK): $ 0,41 · 17 dec 22:00 - www.debelegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SaHRrdE1tU1hCd0g2Si0xV3gyOUw3ck4wX1U3Z1BYWFF5d3J2NkNUZld4ZmR4dktSN01IeGhXd2pMOUdrQ1VzMTRIVGt3dF9K?oc=5",
-     "datum": "Thu, 17 Dec 2026 22:47:11 GMT",
-     "bron": "www.debelegger.nl",
+     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - De AandeelHouder",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjZab2RnUDR2alVGSWtsTE9nSzR1TEl6UzZibm1WMHpoejRiTTJRVkVNRHF0NHpCb1hHQXVCMno5TWk5SUczWEluZEJGN2U0Vl91NTg3cXJ2OFBVb094akxGb29OOS1KSG5WU1UtWHlIX3RpSnBjczVEbVlaOXRDVWlfQlU2V2ExZ3ZxcGN3NGRweTc3X3pOZzJNcXRMV1ZVWnNoR0VQV0w?oc=5",
+     "datum": "Tue, 15 Dec 2026 07:46:39 GMT",
+     "bron": "De AandeelHouder",
      "gewicht": 3
     }
    ]
   },
   "PHIA.AS": {
    "naam": "Koninklijke Philips N.V.",
-   "score": 3,
-   "niveau": "laag",
+   "score": 6,
+   "niveau": "midden",
    "items": [
+    {
+     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
+     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
+     "bron": "Traders Union",
+     "gewicht": 3
+    },
     {
      "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
