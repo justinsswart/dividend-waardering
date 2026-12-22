@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-21T23:48:18+00:00",
+ "gescand": "2026-12-22T22:23:29+00:00",
  "signalen": {
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
@@ -14,67 +14,25 @@
      "gewicht": 3
     },
     {
-     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
-     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "titel": "Stretch boekte het afgelopen jaar een rendement van 9%, inclusief dividend, en presteerde beter dan alle zeven ETF's, merkt Michael Saylor op - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
+     "datum": "Sat, 19 Dec 2026 17:40:36 GMT",
      "bron": "Traders Union",
      "gewicht": 3
     }
    ]
   },
-  "CTPNV.AS": {
-   "naam": "CTP N.V.",
+  "ECMPA.AS": {
+   "naam": "Eurocommercial Properties N.V.",
    "score": 3,
    "niveau": "laag",
    "items": [
     {
-     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjZab2RnUDR2alVGSWtsTE9nSzR1TEl6UzZibm1WMHpoejRiTTJRVkVNRHF0NHpCb1hHQXVCMno5TWk5SUczWEluZEJGN2U0Vl91NTg3cXJ2OFBVb094akxGb29OOS1KSG5WU1UtWHlIX3RpSnBjczVEbVlaOXRDVWlfQlU2V2ExZ3ZxcGN3NGRweTc3X3pOZzJNcXRMV1ZVWnNoR0VQV0w?oc=5",
-     "datum": "Tue, 15 Dec 2026 07:46:39 GMT",
-     "bron": "De AandeelHouder",
+     "titel": "Eurocommercial doet Belgische overname - Beursgorilla.nl",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGFtajZjeVd6U2l1QXRVRlRLM3ZhZGk1TTFSRmt2NzQwU2thdnJyM0ZnQjB5QmxVVGRLeEdrelZVS3p0SFZfYk1haG9ibnk1dFVFdkl0TDUtUTZDT3RCRWE1bS1DeEREZEQ4aE05ZlFzQjctT0NXcGN5d1JmQjlzT0FIVlhvX0hWdlpHVDl3?oc=5",
+     "datum": "Tue, 22 Dec 2026 17:18:58 GMT",
+     "bron": "Beursgorilla.nl",
      "gewicht": 3
-    }
-   ]
-  },
-  "FAGR.BR": {
-   "naam": "Fagron NV",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "BEL 20 op een nieuwe jaarpiek: deze 8 Belgische aandelen bereiken ook hun hoogste jaarkoers - DividendNieuws.be",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDJCX0xXdDR0WDhIOS15R3BUeDUzX3RHZDR1QWZTMTVHc3ZTR3ZhWW5KaXhlUy1nc0tDd2hvZ2lUZExBWFphbERlTXZtM09qR2hNMFQxcHBxOUloamVTWE9KVjVKUUtEblZrNDNzWER6bGJzeDNjSHZTRXhmMVZocE51TjJhUG12OU9oZHRvMW5sNFlNQ3JIbw?oc=5",
-     "datum": "Tue, 15 Dec 2026 13:10:00 GMT",
-     "bron": "DividendNieuws.be",
-     "gewicht": 3
-    }
-   ]
-  },
-  "FUR.AS": {
-   "naam": "Fugro N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Koers Fugro | Advies, nieuws, dividend en koersdoelen - IEX.nl",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kRzNCLW1ubk92RXVLbFVJZGZycS1qSU9iVVpLSm9xbVlWbTBBOWJKd2ttZVpPTU5Udk14WnpWd0FGR3djb01OaGdhWlFLNnRlVGgtdm9YdTJaWGpVWWc?oc=5",
-     "datum": "Fri, 18 Dec 2026 08:00:00 GMT",
-     "bron": "IEX.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "HAL.AS": {
-   "naam": "HAL Holding N.V",
-   "score": 6,
-   "niveau": "midden",
-   "items": [
-    {
-     "titel": "CSG verlaagt outlook voor 2026 - IEX.nl",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrOFFlZGtMSkdFYW1WZTYyOG9HX0xEUlRHSWI5VmtBTWZmVThBXzU0dG5Ca2oxczVSTkV5UEN2ejNidW5oQl9yY3ZJM28weFhyNVhOWGFiaUpzWEU1TXRWNEhKN1Q3YzNPVEx2aklVTFVZSE50QnY0?oc=5",
-     "datum": "Fri, 18 Dec 2026 13:19:00 GMT",
-     "bron": "IEX.nl",
-     "gewicht": 6
     }
    ]
   },
@@ -120,20 +78,6 @@
     }
    ]
   },
-  "NSI.AS": {
-   "naam": "NSI N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Beursblik: Degroof Petercam verlaagt adviezen NSI en CTP - De AandeelHouder",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjZab2RnUDR2alVGSWtsTE9nSzR1TEl6UzZibm1WMHpoejRiTTJRVkVNRHF0NHpCb1hHQXVCMno5TWk5SUczWEluZEJGN2U0Vl91NTg3cXJ2OFBVb094akxGb29OOS1KSG5WU1UtWHlIX3RpSnBjczVEbVlaOXRDVWlfQlU2V2ExZ3ZxcGN3NGRweTc3X3pOZzJNcXRMV1ZVWnNoR0VQV0w?oc=5",
-     "datum": "Tue, 15 Dec 2026 07:46:39 GMT",
-     "bron": "De AandeelHouder",
-     "gewicht": 3
-    }
-   ]
-  },
   "PHIA.AS": {
    "naam": "Koninklijke Philips N.V.",
    "score": 6,
@@ -147,9 +91,9 @@
      "gewicht": 3
     },
     {
-     "titel": "Meer dan alleen aandelenkoersen: Traders Union lanceert Dividend Analytics - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFFcVZFcEFwemYzUzNfVWZRVDhiRldfN3BMelBjUXFYZzFmNlRUVU44Mms4NF9MUll5WW01MHp1Mk5rM3RfMERmZ09FSjZYYmNyU2VZT1k2UHl5d2F3eWZkaTZCTEs3R2lZaDZlVWttQkJnS1R1NmNJWHZ6NU1CVGtXTmtRaXBTZmc?oc=5",
-     "datum": "Tue, 15 Dec 2026 14:34:57 GMT",
+     "titel": "Stretch boekte het afgelopen jaar een rendement van 9%, inclusief dividend, en presteerde beter dan alle zeven ETF's, merkt Michael Saylor op - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
+     "datum": "Sat, 19 Dec 2026 17:40:36 GMT",
      "bron": "Traders Union",
      "gewicht": 3
     }
