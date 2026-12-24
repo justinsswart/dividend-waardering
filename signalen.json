@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-23T22:07:47+00:00",
+ "gescand": "2026-12-24T22:11:25+00:00",
  "signalen": {
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
@@ -7,10 +7,10 @@
    "niveau": "midden",
    "items": [
     {
-     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
-     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
-     "bron": "Traders Union",
+     "titel": "Koers ASML Holding | Advies, nieuws, dividend en koersdoelen - IEX.nl",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUaDdmdFN1NkVnTHZKSW5SMm1URVdIUld6ckhEalFfT1plT2lmNjBnSmJzWGJpaWxDMERXeXBIOE8yREVZUjB3cnJMSURnWnEtWHNyVzhGazB1d1ZOdlhiTWdfWW5fdGs?oc=5",
+     "datum": "Tue, 22 Dec 2026 13:30:00 GMT",
+     "bron": "IEX.nl",
      "gewicht": 3
     },
     {
@@ -38,8 +38,8 @@
   },
   "HEIA.AS": {
    "naam": "Heineken N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
     {
      "titel": "Deutsche Bank verlaagt koersdoel Heineken - Beursgorilla.nl",
@@ -47,28 +47,14 @@
      "datum": "Fri, 18 Dec 2026 08:45:20 GMT",
      "bron": "Beursgorilla.nl",
      "gewicht": 3
-    },
-    {
-     "titel": "Jefferies verlaagt koersdoel Heineken - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlRpR21BalNBMDdKeTI0Z2ZDekFHM2JvbnJkSlp4MXl0MnlBeGhjYjVHdGpfWWM1eWVfMVY2ZnFfeThsbXdIQ0ZvSnRmN3ExYU5DMmVncnlWbHhVQ2h6bC05TlJkY2c3Qk92aGUyWmtKRTF1cGJPSDBwZkFGU3BOYmJTYngzUnVGRVUxMA?oc=5",
-     "datum": "Thu, 17 Dec 2026 14:59:23 GMT",
-     "bron": "Beursgorilla.nl",
-     "gewicht": 3
     }
    ]
   },
   "INGA.AS": {
    "naam": "ING Groep N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
-    {
-     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
-     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
-     "bron": "Traders Union",
-     "gewicht": 3
-    },
     {
      "titel": "Stretch boekte het afgelopen jaar een rendement van 9%, inclusief dividend, en presteerde beter dan alle zeven ETF's, merkt Michael Saylor op - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
@@ -80,16 +66,9 @@
   },
   "PHIA.AS": {
    "naam": "Koninklijke Philips N.V.",
-   "score": 6,
-   "niveau": "midden",
+   "score": 3,
+   "niveau": "laag",
    "items": [
-    {
-     "titel": "Kan het handhaven van het dividend van 12% op preferente aandelen het aandeel Strategy een impuls geven? - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdUT25vUW0wX3F1WW9NVnBHOTBFdnA1ckJSekRKUFVzNDl3Z2Y3alFadmwtT1VmNjdtYTlmbkRwWDllWnJqS0s0eXZaT2I0eVk4WEp6dU90NkxWRTVsRy1SbHMxaHpRd0x5R0J2ai1JVlAtU2pLSWwySVRjX19yYU1NSjJ6VXZfR3lwRW1oRk9JbDJBWHBz?oc=5",
-     "datum": "Thu, 17 Dec 2026 16:48:54 GMT",
-     "bron": "Traders Union",
-     "gewicht": 3
-    },
     {
      "titel": "Stretch boekte het afgelopen jaar een rendement van 9%, inclusief dividend, en presteerde beter dan alle zeven ETF's, merkt Michael Saylor op - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
