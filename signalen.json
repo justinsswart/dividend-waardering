@@ -1,5 +1,5 @@
 {
- "gescand": "2026-12-24T22:11:25+00:00",
+ "gescand": "2026-12-25T22:08:48+00:00",
  "signalen": {
   "ASML.AS": {
    "naam": "ASML Holding N.V.",
@@ -18,34 +18,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
      "datum": "Sat, 19 Dec 2026 17:40:36 GMT",
      "bron": "Traders Union",
-     "gewicht": 3
-    }
-   ]
-  },
-  "ECMPA.AS": {
-   "naam": "Eurocommercial Properties N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Eurocommercial doet Belgische overname - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGFtajZjeVd6U2l1QXRVRlRLM3ZhZGk1TTFSRmt2NzQwU2thdnJyM0ZnQjB5QmxVVGRLeEdrelZVS3p0SFZfYk1haG9ibnk1dFVFdkl0TDUtUTZDT3RCRWE1bS1DeEREZEQ4aE05ZlFzQjctT0NXcGN5d1JmQjlzT0FIVlhvX0hWdlpHVDl3?oc=5",
-     "datum": "Tue, 22 Dec 2026 17:30:29 GMT",
-     "bron": "Beursgorilla.nl",
-     "gewicht": 3
-    }
-   ]
-  },
-  "HEIA.AS": {
-   "naam": "Heineken N.V.",
-   "score": 3,
-   "niveau": "laag",
-   "items": [
-    {
-     "titel": "Deutsche Bank verlaagt koersdoel Heineken - Beursgorilla.nl",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekcwd2ozblJSRmU3eXdQcVZOcWdVWGVyQnVmVF9mM2VmbTVOTWlpTXY0TjlKQXBTVjVoRVFJRFczZDBfdi1IaWFqVGMyR0R6VW0zWXowSkNBMllkS1ZHdWNhYjRKZ2JzNnUzVDNVcmN2Uzd1S3JQb0k3bmdNNHZlYnkyUkpSOFBPbkQxY1VLSkJ4UQ?oc=5",
-     "datum": "Fri, 18 Dec 2026 08:45:20 GMT",
-     "bron": "Beursgorilla.nl",
      "gewicht": 3
     }
    ]
@@ -74,6 +46,20 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlZMTDBEYTVkV3VhejNqS0MzM0JCQ2x5aFlQV1F0cW5oZHNpS2FrNEJxa1UzSkNMa1paUkMyRGZ5WDJSdDZfd1lVUGRSYnQ3UlZOZG9BeG5qNlowX1VYekpSQy1Jc1h0YmtPZzdCbm0yTmFvMDFWTUV6ZTJrSVZ4aHJoYzVFRFA3NmpfcQ?oc=5",
      "datum": "Sat, 19 Dec 2026 17:40:36 GMT",
      "bron": "Traders Union",
+     "gewicht": 3
+    }
+   ]
+  },
+  "SIFG.AS": {
+   "naam": "Sif Holding N.V.",
+   "score": 3,
+   "niveau": "laag",
+   "items": [
+    {
+     "titel": "Koers Sif Holding | Advies, nieuws, dividend en koersdoelen - IEX.nl",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rd2tqWkxfV19YTVdVVVEwUUlRWVB4azFhV1pfRXJvY1FVUTJld21kWU9VQmlOU2VsMFQ1dUMyal9jZVB5ak1fbVdZdnpGZUNyTTNuMF9odzgwZlRNYmhxM0JwaHRoV1RZVVdF?oc=5",
+     "datum": "Wed, 23 Dec 2026 16:50:00 GMT",
+     "bron": "IEX.nl",
      "gewicht": 3
     }
    ]
